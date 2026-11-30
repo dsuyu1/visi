@@ -24,6 +24,7 @@ intro: "Indicators of compromise and threat reporting, collected and reviewed in
 <section class="panel ti-panel" aria-labelledby="daily-digests">
   <div class="card-head"><h2 id="daily-digests">Daily IoC digests</h2><span class="status green">TLP:CLEAR</span></div>
   <p>Each digest covers the 24 hours ending at 7:00 a.m. Central: high-scoring indicators from public feeds, the most common malware tags, and the sectors those families have targeted before. Added here automatically every morning. Free to share.</p>
+  <p>Each digest comes as a PDF to read, plus CSV and STIX 2.1 files with every indicator it counts, for spreadsheets, SIEM lookups and threat intelligence platforms. CSV and STIX files stay up for the last 30 digests. <a class="text-link" href="/threat-intelligence/feed.xml">Follow by RSS</a></p>
   {% if digests.size > 0 %}
   <div class="event-list post-list">
     {% for d in digests limit: 14 %}{% include ioc-digest.html digest=d %}{% endfor %}

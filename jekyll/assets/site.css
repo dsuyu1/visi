@@ -1008,6 +1008,9 @@ strong { font-weight: 600; color: var(--ink); }
 .post-row h3 { font-size: 1.05rem; line-height: 1.35; letter-spacing: -.015em; }
 .post-row h3 a { color: inherit; text-decoration: none; }
 .post-row h3 a:hover, .post-row h3 a:focus-visible { text-decoration: underline; }
+.ti-downloads { margin-top: 8px; font-size: 14px; font-weight: 500; }
+.ti-downloads a { color: var(--link); text-decoration: none; }
+.ti-downloads a:hover, .ti-downloads a:focus-visible { text-decoration: underline; }
 .ti-older summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
 .ti-credit { display: flex; align-items: flex-start; gap: 20px; margin-bottom: 24px; }
 .ti-credit-photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--line); }
