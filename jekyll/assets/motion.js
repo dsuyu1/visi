@@ -2,11 +2,15 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
 const nav = document.querySelector(".site-nav");
 const indicator = nav.querySelector(".nav-indicator");
-const active = nav.querySelector('[aria-current="page"]');
+// Top-level items only: a link, or the button that opens a dropdown. Focus or
+// hover inside an open dropdown keeps the highlight on its button.
+const TOP_ITEM = ".site-nav > a, .nav-trigger";
+const topItem = (el) => el?.closest(".nav-menu")?.querySelector(".nav-trigger") || el?.closest(TOP_ITEM);
+const active = nav.querySelector("[data-current]");
 let hoveredLink = null;
 
 function positionIndicator() {
-  const focusedLink = nav.contains(document.activeElement) ? document.activeElement : null;
+  const focusedLink = nav.contains(document.activeElement) ? topItem(document.activeElement) : null;
   const target = hoveredLink || focusedLink || active;
   nav.toggleAttribute("data-motion-ready", Boolean(target) && !reducedMotion.matches);
 
@@ -20,7 +24,7 @@ function positionIndicator() {
 }
 
 nav.addEventListener("pointerover", (event) => {
-  const link = event.target.closest("a");
+  const link = topItem(event.target);
   if (!link || !finePointer.matches || event.pointerType === "touch") return;
   hoveredLink = link;
   positionIndicator();

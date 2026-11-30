@@ -7,12 +7,14 @@
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)">
-  {% if page.permalink == '/threat-intelligence/' %}<link rel="alternate" type="application/atom+xml" title="VISI Threat Intelligence" href="/threat-intelligence/feed.xml">{% endif %}
+  {% if page.permalink == '/threat-intelligence/' %}<link rel="alternate" type="application/atom+xml" title="VISI Threat Intelligence" href="/threat-intelligence/feed.xml">
+  <script src="/assets/ti-archive.js" defer></script>{% endif %}
   <link rel="icon" href="/final_finished_visilogo.png">
   <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/motion.js" defer></script>
+  <script src="/assets/nav-menu.js" defer></script>
   {% if page.layout == 'post' %}
   <link rel="stylesheet" href="{{ '/assets/post.css' | relative_url }}">
   <script src="{{ '/assets/post.js' | relative_url }}" defer></script>
@@ -37,7 +39,22 @@
       <nav class="site-nav" aria-label="Main navigation">
         <span class="nav-indicator" aria-hidden="true"></span>
         {% for item in site.data.navigation %}
-        <a href="{{ item.url }}"{% if current_url == item.url or page.section == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+        {% assign here = false %}{% if current_url == item.url or page.section == item.url %}{% assign here = true %}{% endif %}
+        {% if item.children %}
+        <div class="nav-menu" data-nav-menu>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-{{ forloop.index }}"{% if here %} data-current{% endif %}>{{ item.label }}{% include icon.html name="chevron-down" px=16 class="nav-chevron" %}</button>
+          <div class="nav-panel" id="nav-menu-{{ forloop.index }}" hidden>
+            <ul>
+              {% for child in item.children %}
+              <li><a href="{{ child.url }}"{% if current_url == child.url %} aria-current="page"{% endif %}><span class="nav-panel-icon">{% include icon.html name=child.icon %}</span><span class="nav-panel-copy"><strong>{{ child.label }}</strong><small>{{ child.text }}</small></span></a></li>
+              {% endfor %}
+            </ul>
+            <a class="nav-panel-all" href="{{ item.url }}"{% if current_url == item.url %} aria-current="page"{% endif %}>{% include icon.html name="grid" px=16 %}All {{ item.label | downcase }}</a>
+          </div>
+        </div>
+        {% else %}
+        <a href="{{ item.url }}"{% if here %} aria-current="page" data-current{% endif %}>{{ item.label }}</a>
+        {% endif %}
         {% endfor %}
       </nav>
       <div class="header-actions">

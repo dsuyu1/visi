@@ -3,61 +3,135 @@ title: Threat Intelligence
 permalink: /threat-intelligence/
 section: /resources/
 parent: { title: Resources, url: /resources/ }
-banner: /assets/photos/prism-lines.webp
-intro: "Indicators of compromise and threat reporting, collected and reviewed in OpenCTI."
+wide: true
+description: "Daily indicators of compromise and analyst reports from VISI, collected and reviewed in OpenCTI. TLP:CLEAR, free to share."
 ---
-{% assign highlights = site.posts | where_exp: "p", "p.tags contains 'highlighted-report'" %}
-{% if highlights.size > 0 %}
-<section class="panel ti-panel" aria-labelledby="highlighted-reports">
-  <div class="card-head"><h2 id="highlighted-reports">Highlighted reports</h2><span class="status green">TLP:CLEAR</span></div>
-  <p>Weekly reports written by VISI student analysts and reviewed by an experienced analyst. Each one has a PDF you can download and share.</p>
-  <div class="event-list post-list">
-    {% for post in highlights limit: 6 %}
-    <article class="event-row post-row">
-      <div class="date-tile pastel" aria-hidden="true"><span>{{ post.date | date: "%b" }}</span><strong>{{ post.date | date: "%-d" }}</strong></div>
-      <div class="event-copy">
-        <h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3>
-        <p class="meta meta-parts"><span>{{ post.date | date: "%b %d, %Y" }}</span>{% if post.author %}<span>{{ post.author | escape }}</span>{% endif %}</p>
-        {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
-      </div>
-      {% if post.image %}<img src="{{ post.image | escape }}" alt="" class="event-image" width="160" loading="lazy">{% endif %}
-    </article>
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
-{% assign digests = site.data.ioc_digests | sort: "date" | reverse %}
-<section class="panel ti-credit" aria-labelledby="ti-credit-name">
-  <img class="ti-credit-photo" src="{{ site.hub_url }}/api/public/authors/damian/avatar" alt="" width="64" height="64" loading="lazy">
-  <div class="ti-credit-copy">
-    <p class="meta">Created and maintained by</p>
-    <h2 id="ti-credit-name">Damian Villarreal</h2>
-    <p class="meta">Founder &amp; Executive Director, VISI</p>
-    <p>Damian built and runs VISI's threat intelligence work: collection and analysis in OpenCTI, the daily IoC digests, and their publishing to this page.</p>
-    <div class="links">
-      <a class="text-link" href="https://damianvillarreal.com/">Website {% include arrow.html %}</a>
-      <a class="text-link" href="https://www.linkedin.com/in/dsuyu">LinkedIn {% include arrow.html %}</a>
-      <a class="text-link" href="https://github.com/dsuyu1">GitHub {% include arrow.html %}</a>
+{%- assign digests = site.data.ioc_digests | sort: "date" | reverse -%}
+{%- assign highlights = site.posts | where_exp: "p", "p.tags contains 'highlighted-report'" -%}
+{%- assign latest = digests.first -%}
+{%- assign recent_total = 0 -%}{%- assign recent_days = 0 -%}
+{%- for d in digests limit: 30 -%}{%- assign recent_total = recent_total | plus: d.indicators -%}{%- assign recent_days = recent_days | plus: 1 -%}{%- endfor -%}
+{%- if recent_days > 0 -%}{%- assign recent_avg = recent_total | divided_by: recent_days -%}{%- else -%}{%- assign recent_avg = 0 -%}{%- endif -%}
+{%- capture month_list -%}{%- for d in digests -%}{{ d.date | date: "%Y-%m" }},{%- endfor -%}{%- for p in highlights -%}{{ p.date | date: "%Y-%m" }},{%- endfor -%}{%- endcapture -%}
+{%- assign months = month_list | split: "," | uniq | sort | reverse -%}
+{%- assign archive_size = digests.size | plus: highlights.size -%}
+
+<section class="hero ti-hero" aria-labelledby="page-title">
+  <img class="ti-hero-photo" src="/assets/photos/prism-lines.webp" alt="" fetchpriority="high">
+  <div class="wrap ti-hero-copy">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">VISI</a><span aria-hidden="true">/</span><a href="/resources/">Resources</a><span aria-hidden="true">/</span><span aria-current="page">Threat Intelligence</span></nav>
+    <h1 id="page-title">VISI Threat Intelligence</h1>
+    <p class="lead">Indicators of compromise and analyst reports, collected and reviewed in OpenCTI and published every morning. TLP:CLEAR, free to share.</p>
+    <div class="actions">
+      {% if latest %}<a class="button" href="{{ latest.pdf | escape }}">Read the latest digest {% include arrow.html %}</a>{% endif %}
+      <a class="button ti-hero-ghost" href="#archive">{% include icon.html name="search" px=18 %}Search the archive</a>
     </div>
   </div>
 </section>
-<section class="panel ti-panel" aria-labelledby="daily-digests">
-  <div class="card-head"><h2 id="daily-digests">Daily IoC digests</h2><span class="status green">TLP:CLEAR</span></div>
-  <p>Each digest covers the 24 hours ending at 7:00 a.m. Central: high-scoring indicators from public feeds, the most common malware tags, and the sectors those families have targeted before. Added here automatically every morning. Free to share.</p>
-  <p>Each digest comes as a PDF to read, plus CSV and STIX 2.1 files with every indicator it counts, for spreadsheets, SIEM lookups and threat intelligence platforms. CSV and STIX files stay up for the last 30 digests. <a class="text-link" href="/threat-intelligence/feed.xml">Follow by RSS</a></p>
-  {% if digests.size > 0 %}
-  <div class="event-list post-list">
-    {% for d in digests limit: 14 %}{% include ioc-digest.html digest=d %}{% endfor %}
-  </div>
-  {% if digests.size > 14 %}
-  <details class="ti-older">
-    <summary>Older digests</summary>
-    <div class="event-list post-list">
-      {% for d in digests offset: 14 %}{% include ioc-digest.html digest=d %}{% endfor %}
+
+<div class="wrap ti-page">
+  <section class="ti-intro" aria-labelledby="ti-intro-title">
+    <h2 id="ti-intro-title" class="ti-statement">Indicators you can act on, every morning</h2>
+    <p>Each daily digest covers the 24 hours ending at 7:00 a.m. Central: high-scoring indicators from public feeds, the most common malware tags, and the sectors those families have targeted before. Highlighted reports add analysis from VISI student analysts, reviewed by an experienced analyst.</p>
+  </section>
+
+  {% if latest %}
+  <dl class="ti-stats">
+    <div><dt>{% include number.html n=latest.indicators %}</dt><dd>Indicators in the latest digest, {{ latest.date | date: "%b %-d" }}</dd></div>
+    <div><dt>{% include number.html n=recent_total %}</dt><dd>High-scoring indicators across the last {{ recent_days }} digests</dd></div>
+    <div><dt>{% include number.html n=recent_avg %}</dt><dd>Average indicators per day over the same period</dd></div>
+    <div><dt>{{ archive_size }}</dt><dd>Digests and reports in the archive, all TLP:CLEAR</dd></div>
+  </dl>
+  {% endif %}
+
+  <div class="ti-layout">
+    <nav class="ti-toc" aria-label="On this page">
+      <p class="meta">On this page</p>
+      <ul>
+        {% if highlights.size > 0 %}<li><a href="#highlighted-reports">Highlighted reports</a></li>{% endif %}
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#feeds">Feeds and downloads</a></li>
+        <li><a href="#about">About this work</a></li>
+      </ul>
+    </nav>
+
+    <div class="ti-main">
+      {% if highlights.size > 0 %}
+      <section class="ti-section" id="highlighted-reports" aria-labelledby="highlighted-reports-title">
+        <div class="card-head"><h2 id="highlighted-reports-title">Highlighted reports</h2><span class="status green">TLP:CLEAR</span></div>
+        <p>Weekly reports written by VISI student analysts and reviewed by an experienced analyst. Each one has a PDF you can download and share.</p>
+        <div class="event-list post-list">
+          {% for post in highlights limit: 3 %}{% include ti-report.html post=post %}{% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      <section class="ti-section" id="archive" aria-labelledby="archive-title">
+        <div class="card-head"><h2 id="archive-title">Archive</h2><span class="status green">TLP:CLEAR</span></div>
+        <p>Every digest and report published here. Search by malware family, feed tag, date or author.</p>
+        <form class="ti-filters" role="search" data-ti-filters hidden>
+          <label class="ti-search">
+            <span class="sr-only">Search the archive</span>
+            {% include icon.html name="search" px=18 %}
+            <input type="search" name="q" placeholder="Search, e.g. mirai, SmartLoader, Nov 28" autocomplete="off">
+          </label>
+          <label>
+            <span class="sr-only">Type</span>
+            <select name="type">
+              <option value="">All types</option>
+              <option value="digest">Daily digests</option>
+              <option value="report">Highlighted reports</option>
+            </select>
+          </label>
+          <label>
+            <span class="sr-only">Month</span>
+            <select name="month">
+              <option value="">All months</option>
+              {% for m in months %}{% if m != "" %}<option value="{{ m }}">{{ m | append: "-01" | date: "%B %Y" }}</option>{% endif %}{% endfor %}
+            </select>
+          </label>
+        </form>
+        <p class="meta ti-count" data-ti-count aria-live="polite"></p>
+        {% if archive_size > 0 %}
+        <div class="event-list post-list" data-ti-archive>
+          {% for post in highlights %}{% include ti-report.html post=post %}{% endfor %}
+          {% for d in digests %}{% include ioc-digest.html digest=d %}{% endfor %}
+        </div>
+        <p class="empty" data-ti-empty hidden>Nothing matches that search. Try a malware family, a feed tag or a date.</p>
+        <button class="button ghost ti-more" type="button" data-ti-more hidden>Show more</button>
+        {% else %}
+        <p class="empty">The first digest appears here after 7:00 a.m. Central.</p>
+        {% endif %}
+      </section>
+
+      <section class="ti-section" id="feeds" aria-labelledby="feeds-title">
+        <h2 id="feeds-title">Feeds and downloads</h2>
+        <div class="ti-feeds">
+          <a class="ti-feed" href="/threat-intelligence/feed.xml">
+            <span class="nav-panel-icon">{% include icon.html name="rss" %}</span>
+            <span><strong>RSS feed</strong><small>New digests in your feed reader as they are published.</small></span>
+          </a>
+          <div class="ti-feed">
+            <span class="nav-panel-icon">{% include icon.html name="shield" %}</span>
+            <span><strong>CSV and STIX 2.1</strong><small>Every indicator a digest counts, for spreadsheets, SIEM lookups and threat intelligence platforms. Linked on each digest, kept for the last 30.</small></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="ti-section ti-credit" id="about" aria-labelledby="ti-credit-name">
+        <img class="ti-credit-photo" src="{{ site.hub_url }}/api/public/authors/damian/avatar" alt="" width="64" height="64" loading="lazy">
+        <div class="ti-credit-copy">
+          <p class="meta">Created and maintained by</p>
+          <h2 id="ti-credit-name">Damian Villarreal</h2>
+          <p class="meta">Founder &amp; Executive Director, VISI</p>
+          <p>Damian built and runs VISI's threat intelligence work: collection and analysis in OpenCTI, the daily IoC digests, and their publishing to this page.</p>
+          <div class="links">
+            <a class="text-link" href="https://damianvillarreal.com/">Website {% include arrow.html %}</a>
+            <a class="text-link" href="https://www.linkedin.com/in/dsuyu">LinkedIn {% include arrow.html %}</a>
+            <a class="text-link" href="https://github.com/dsuyu1">GitHub {% include arrow.html %}</a>
+          </div>
+        </div>
+      </section>
     </div>
-  </details>
-  {% endif %}
-  {% else %}
-  <p class="empty">The first digest appears here after 7:00 a.m. Central.</p>
-  {% endif %}
-</section>
+  </div>
+</div>
