@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "IoC digest Nov. 30, 2026",
+    "summary": "Sources reported 642 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Nov. 30. Mozi, mirai and SmartLoader were the most common feed tags. The Highlights section lists 25 URLs for review.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-11-30.pdf",
+    "size_kb": 415,
+    "indicators": 642
+  },
+  {
     "date": "2026-11-29",
     "title": "IoC digest Nov. 29, 2026",
     "summary": "Sources reported 1750 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Nov. 29. botnetdomain, Heyiwei and mirai were the most common feed tags. The Highlights section lists 25 URLs for review.",
