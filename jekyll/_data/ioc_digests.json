@@ -47,7 +47,13 @@
     "summary": "Sources reported 679 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Nov. 27. SmartLoader, luajit and mirai were the most common feed tags. The Highlights section lists 25 URLs for review.",
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-27.pdf",
     "size_kb": 62,
-    "indicators": 679
+    "indicators": 679,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-11-27.csv",
+    "csv_kb": 199,
+    "stix": "/assets/threat-intel/ioc-digest-2026-11-27.stix.json",
+    "stix_kb": 432,
+    "exported": 678
   },
   {
     "date": "2026-11-26",
