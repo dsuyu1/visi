@@ -1068,7 +1068,7 @@ strong { font-weight: 600; color: var(--ink); }
 /* Threat Intelligence: hero, numbers, an "on this page" rail and the
    searchable archive. The hero borrows .hero's dark tokens. */
 .ti-hero { overflow: hidden; }
-.ti-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 50%; }
+.ti-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 55%; }
 .ti-hero::after {
   content: "";
   position: absolute;
