@@ -19,7 +19,13 @@
     "summary": "Sources reported 1750 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Nov. 29. botnetdomain, Heyiwei and mirai were the most common feed tags. The Highlights section lists 25 URLs for review.",
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-29.pdf",
     "size_kb": 63,
-    "indicators": 1750
+    "indicators": 1750,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-11-29.csv",
+    "csv_kb": 396,
+    "stix": "/assets/threat-intel/ioc-digest-2026-11-29.stix.json",
+    "stix_kb": 996,
+    "exported": 1749
   },
   {
     "date": "2026-11-28",
