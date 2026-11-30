@@ -72,3 +72,43 @@ if (toc && "IntersectionObserver" in window) {
   }, { rootMargin: "-20% 0px -70% 0px" });
   links.forEach((_, id) => { const el = document.getElementById(id); if (el) observer.observe(el); });
 }
+
+// Stats count up from zero when they come into view. Screen readers get the
+// final number from a hidden copy; the moving one is aria-hidden. Skipped for
+// reduced motion, so the page shows the plain numbers.
+const stats = [...document.querySelectorAll(".ti-stats dt")];
+if (stats.length && !window.matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+  const format = new Intl.NumberFormat("en-US");
+  const DURATION = 1400;
+  const easeOut = (t) => 1 - (1 - t) ** 4;
+
+  const run = (dt) => {
+    const target = Number(dt.dataset.target);
+    const shown = dt.querySelector("[data-count]");
+    const start = performance.now();
+    const step = (now) => {
+      const t = Math.min(1, (now - start) / DURATION);
+      shown.textContent = format.format(Math.round(target * easeOut(t)));
+      if (t < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      observer.unobserve(entry.target);
+      run(entry.target);
+    }
+  }, { threshold: 0.6 });
+
+  for (const dt of stats) {
+    const final = dt.textContent.trim();
+    const target = Number(final.replace(/,/g, ""));
+    if (!Number.isFinite(target)) continue;
+    dt.dataset.target = String(target);
+    dt.innerHTML = `<span class="sr-only"></span><span aria-hidden="true" data-count>0</span>`;
+    dt.firstChild.textContent = final;
+    observer.observe(dt);
+  }
+}
