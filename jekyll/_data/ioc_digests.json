@@ -5,7 +5,13 @@
     "summary": "Sources reported 642 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Nov. 30. Mozi, mirai and SmartLoader were the most common feed tags. The Highlights section lists 25 URLs for review.",
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-30.pdf",
     "size_kb": 415,
-    "indicators": 642
+    "indicators": 642,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-11-30.csv",
+    "csv_kb": 184,
+    "stix": "/assets/threat-intel/ioc-digest-2026-11-30.stix.json",
+    "stix_kb": 404,
+    "exported": 642
   },
   {
     "date": "2026-11-29",
