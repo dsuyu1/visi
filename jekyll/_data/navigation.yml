@@ -6,6 +6,15 @@
   url: /events/
 - label: Resources
   url: /resources/
+  children:
+    - label: Blog
+      url: /blog/
+      icon: blog
+      text: Workshop write-ups, lab notes and research from members.
+    - label: Threat Intelligence
+      url: /threat-intelligence/
+      icon: shield
+      text: Daily IoC digests and reports, free to share.
 - label: Our work
   url: /our-work/
 - label: Shop

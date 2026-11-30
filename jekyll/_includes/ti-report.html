@@ -1,0 +1,11 @@
+{%- assign post = include.post -%}
+{%- capture search -%}{{ post.title }} {{ post.description }} {{ post.author }} {{ post.date | date: "%Y-%m-%d" }} {{ post.date | date: "%B %-d %Y" }} {{ post.tags | join: " " }} highlighted report weekly{%- endcapture -%}
+<article class="event-row post-row" data-archive-item data-kind="report" data-date="{{ post.date | date: '%Y-%m-%d' }}" data-month="{{ post.date | date: '%Y-%m' }}" data-search="{{ search | downcase | strip_newlines | escape }}">
+  <div class="date-tile pastel lavender" aria-hidden="true"><span>{{ post.date | date: "%b" }}</span><strong>{{ post.date | date: "%-d" }}</strong></div>
+  <div class="event-copy">
+    <h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3>
+    <p class="meta meta-parts"><span class="ti-kind report">Highlighted report</span><span>{{ post.date | date: "%b %-d, %Y" }}</span>{% if post.author %}<span>{% include author.html name=post.author %}</span>{% endif %}</p>
+    {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+  </div>
+  {% if post.image %}<img src="{{ post.image | escape }}" alt="" class="event-image" width="160" loading="lazy">{% endif %}
+</article>

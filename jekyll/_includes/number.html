@@ -1,0 +1,6 @@
+{%- comment -%}A whole number with thousands separators: 12345 -> 12,345.{%- endcomment -%}
+{%- assign n = include.n | default: 0 | plus: 0 -%}
+{%- if n >= 1000 -%}
+{%- assign head = n | divided_by: 1000 -%}{%- assign tail = n | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
+{%- if head >= 1000 -%}{%- assign top = head | divided_by: 1000 -%}{%- assign mid = head | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}{{ top }},{{ mid }},{{ tail }}{%- else -%}{{ head }},{{ tail }}{%- endif -%}
+{%- else -%}{{ n }}{%- endif -%}
