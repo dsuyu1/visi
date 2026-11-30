@@ -1009,3 +1009,10 @@ strong { font-weight: 600; color: var(--ink); }
 .post-row h3 a { color: inherit; text-decoration: none; }
 .post-row h3 a:hover, .post-row h3 a:focus-visible { text-decoration: underline; }
 .ti-older summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
+.ti-credit { display: flex; align-items: flex-start; gap: 20px; margin-bottom: 24px; }
+.ti-credit-photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--line); }
+.ti-credit-copy { display: grid; gap: 4px; min-width: 0; }
+.ti-credit-copy h2 { font-size: 1.17rem; line-height: 1.25; letter-spacing: -.025em; }
+.ti-credit-copy p:not(.meta) { margin-top: 6px; }
+.ti-credit .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; }
+@media (max-width: 560px) { .ti-credit { flex-direction: column; } }

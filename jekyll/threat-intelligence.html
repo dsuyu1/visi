@@ -7,6 +7,20 @@ banner: /assets/photos/prism-lines.webp
 intro: "Indicators of compromise and threat reporting, collected and reviewed in OpenCTI."
 ---
 {% assign digests = site.data.ioc_digests | sort: "date" | reverse %}
+<section class="panel ti-credit" aria-labelledby="ti-credit-name">
+  <img class="ti-credit-photo" src="{{ site.hub_url }}/api/public/authors/damian/avatar" alt="" width="64" height="64" loading="lazy">
+  <div class="ti-credit-copy">
+    <p class="meta">Created and maintained by</p>
+    <h2 id="ti-credit-name">Damian Villarreal</h2>
+    <p class="meta">Founder &amp; Executive Director, VISI</p>
+    <p>Damian built and runs VISI's threat intelligence work: collection and analysis in OpenCTI, the daily IoC digests, and their publishing to this page.</p>
+    <div class="links">
+      <a class="text-link" href="https://damianvillarreal.com/">Website {% include arrow.html %}</a>
+      <a class="text-link" href="https://www.linkedin.com/in/dsuyu">LinkedIn {% include arrow.html %}</a>
+      <a class="text-link" href="https://github.com/dsuyu1">GitHub {% include arrow.html %}</a>
+    </div>
+  </div>
+</section>
 <section class="panel ti-panel" aria-labelledby="daily-digests">
   <div class="card-head"><h2 id="daily-digests">Daily IoC digests</h2><span class="status green">TLP:CLEAR</span></div>
   <p>Each digest covers the 24 hours ending at 7:00 a.m. Central: high-scoring indicators from public feeds, the most common malware tags, and the sectors those families have targeted before. Added here automatically every morning. Free to share.</p>
