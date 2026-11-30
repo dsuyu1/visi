@@ -13,7 +13,7 @@
       text: Workshop write-ups, lab notes and research from members.
     - label: Threat Intelligence
       url: /threat-intelligence/
-      icon: shield
+      icon: eye
       text: Daily IoC digests and reports, free to share.
 - label: Our work
   url: /our-work/
