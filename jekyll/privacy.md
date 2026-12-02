@@ -27,6 +27,16 @@ The emails have no tracking pixels and no tracked links, so we don't know whethe
 
 We send the emails through Amazon Simple Email Service (Amazon SES), which handles your address only to deliver them.
 
+## Threat feed API keys
+
+When you ask for an API key for our [threat intelligence feed]({{ site.hub_url }}/feed), we keep:
+
+- your email address
+- a one-way hash (SHA-256) of your key, never the key itself
+- when the key was issued, and the hour it was last used
+
+We count requests per key for an hour, in memory, to enforce the rate limit. Key links we email work once, for three days; if one isn't used, we delete the request. To delete your key, use the revoke command on the feed page or email us.
+
 ## Contact and support requests
 
 When you use the [contact and support form](/support/), we keep your name, email address and message so we can answer you. The requests go into our help desk, Atlassian Jira Service Management. The form uses Cloudflare Turnstile to block spam.
