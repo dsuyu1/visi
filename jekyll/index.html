@@ -41,6 +41,18 @@ home_features: true
     <img class="photo" src="/assets/photos/vaqueros-clubs.webp" width="1080" height="810" alt="UTRGV students gathered beneath a Vaqueros Clubs banner" loading="lazy">
   </div>
 </section>
+<section class="home-section home-section-muted" aria-labelledby="feed-title">
+  <div class="wrap split" data-reveal>
+    <div>
+      <h2 id="feed-title">Threat intelligence<br>for your defenses.</h2>
+      <a class="text-link" href="/threat-intelligence/">Read the daily IoC digest {% include arrow.html %}</a>
+    </div>
+    <div>
+      <p>Pull the indicators from our daily IoC digest into your SIEM, threat intelligence platform or firewall, over TAXII 2.1 or as blocklists. Free and TLP:CLEAR. Enter your email, verify it, and copy your key.</p>
+      {% capture key_url %}{{ site.hub_url }}/feed/key{% endcapture %}{% include round-link.html url=key_url label="Get an API key" %}
+    </div>
+  </div>
+</section>
 <section class="home-section" aria-labelledby="faq-title">
   <div class="wrap split faq" data-reveal>
     <div><h2 id="faq-title">Getting involved</h2><a class="text-link" href="/support/?topic=general">Ask a question {% include arrow.html %}</a></div>
