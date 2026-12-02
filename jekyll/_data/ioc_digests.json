@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "IoC digest Dec. 2, 2026",
+    "summary": "Sources reported 1054 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 2. Mozi, mirai and dakkatoni were the most common feed tags. 7 of the 25 highlighted URLs are on legitimate services (GitHub). Today's threat reports most often named Azerbaijani government-linked actor, DarkSword and PromptSpy.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-02.pdf",
+    "size_kb": 419,
+    "indicators": 1054,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-02.csv",
+    "csv_kb": 282,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-02.stix.json",
+    "stix_kb": 643,
+    "exported": 1054
+  },
+  {
     "date": "2026-12-01",
     "title": "IoC digest Dec. 1, 2026",
     "summary": "Sources reported 2505 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 1. SalatStealer, mirai and Mozi were the most common feed tags. 9 of the 25 highlighted URLs are on legitimate services (GitHub). Today's threat reports most often named KREMLIN, AdPlugin and AdService. 2 CVEs in today's reports are on CISA's exploited list, the most severe in Dasan Gigabit Passive Optical Network (GPON) Routers (CVSS 9.8). CISA added 2 CVEs to its exploited list.",
