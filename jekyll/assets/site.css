@@ -783,6 +783,24 @@ strong { font-weight: 600; color: var(--ink); }
 .form-status::before { content: ""; flex-shrink: 0; width: 8px; height: 8px; border-radius: 50%; background: var(--red); transform: translateY(-1px); }
 .support-submit { justify-self: start; }
 .support-submit:disabled { opacity: .6; cursor: progress; }
+/* IoC digest sign-up: a dialog on the Threat Intelligence page, opened on a first visit */
+.ti-signup {
+  width: min(520px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--page);
+  color: var(--ink);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, .24);
+}
+.ti-signup::backdrop { background: rgba(0, 0, 0, .45); }
+.ti-signup-body { display: grid; gap: 16px; padding: 24px; }
+.ti-signup-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.ti-signup-head h2 { margin: 0; }
+.ti-signup p { margin: 0; }
+.ti-signup .form-status[data-ok] { background: var(--panel); }
+.ti-signup .form-status[data-ok]::before { background: var(--green); }
 .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
 /* ---------------------------------------------------------------- footer */
