@@ -571,6 +571,8 @@ strong { font-weight: 600; color: var(--ink); }
 .photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--panel); }
 
 .mission p { margin-bottom: 24px; }
+.feed-cta p { margin-bottom: 24px; }
+.feed-cta h2 + .text-link { margin-top: 12px; }
 
 .hub-showcase-inner {
   display: grid;
