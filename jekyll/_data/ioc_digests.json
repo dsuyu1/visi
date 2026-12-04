@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "IoC digest Dec. 4, 2026",
+    "summary": "Sources reported 2,750 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 4. vshell, mirai and China were the most common feed tags. 7 of the 25 highlighted URLs are on legitimate services (GitHub and Cloudflare). Today's threat reports named BADNEWS - S0128, CJDoor and DOGLEASH and 9 more, each in one report. CISA added 1 entry to the catalog on Dec. 3, affecting Acronis Backup.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-04.pdf",
+    "size_kb": 417,
+    "indicators": 2,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-04.csv",
+    "csv_kb": 777,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-04.stix.json",
+    "stix_kb": 1720,
+    "exported": 2750
+  },
+  {
     "date": "2026-12-03",
     "title": "IoC digest Dec. 3, 2026",
     "summary": "Sources reported 1,245 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 3. Mozi, hajime and dakkatoni were the most common feed tags. 8 of the 25 highlighted URLs are on legitimate services (GitHub and Discord). Today's threat reports named BIBIL0DAY, Chaos - S0220 and CoughingDown and 15 more, each in one report. 6 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affect SAP NetWeaver, Oracle PeopleSoft Enterprise PeopleTools, Dasan Gigabit Passive Optical Network (GPON) Routers and Drupal Core.",
