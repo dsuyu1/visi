@@ -4,7 +4,7 @@ One stacked bar of services by key-exchange result.
   include.label  the text on the left
   include.note   optional small text under the label
 {%- endcomment -%}
-{%- assign r = include.row -%}
+{%- assign r = include.row -%}{%- comment -%}Names here are prefixed: includes share the page's variables.{%- endcomment -%}
 {%- assign total = r.hybrid | plus: r.classical | plus: r.no_tls | plus: r.same_host | plus: r.unknown -%}
 <div class="pqc-row">
   <div class="pqc-row-label">{{ include.label | escape }}{% if include.note %}<span class="meta">{{ include.note | escape }}</span>{% endif %}</div>
@@ -12,8 +12,8 @@ One stacked bar of services by key-exchange result.
     {%- if total > 0 -%}
     {%- assign keys = "hybrid,classical,no_tls,same_host,unknown" | split: "," -%}
     {%- for k in keys -%}
-      {%- assign n = r[k] | default: 0 -%}
-      {%- if n > 0 -%}<span class="pqc-seg pqc-{{ k }}" style="flex-grow: {{ n }}" title="{{ n }}">{{ n }}</span>{%- endif -%}
+      {%- assign pqc_seg_n = r[k] | default: 0 -%}
+      {%- if pqc_seg_n > 0 -%}<span class="pqc-seg pqc-{{ k }}" style="flex-grow: {{ pqc_seg_n }}" title="{{ pqc_seg_n }}">{{ pqc_seg_n }}</span>{%- endif -%}
     {%- endfor -%}
     {%- endif -%}
   </div>

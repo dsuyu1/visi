@@ -47,7 +47,7 @@ description: "VISI's post-quantum cryptography inventory: hybrid key exchange ac
       <div class="card-head"><h2 id="journey-title">How we got here</h2></div>
       <p>The first bar is the inventory before we changed anything; after that, one bar per night. Most services were already hybrid on day one, because current OpenSSH, OpenSSL 3.5 and Cloudflare turn it on by default. The inventory's job was finding the ones that weren't.</p>
       <div class="panel pqc-chart">
-        {% for n in d.nights %}{% capture lbl %}{{ n.date | date: "%b %-d" }}{% endcapture %}{% if n.baseline %}{% include pqc-bar.html row=n label=lbl note="before any change" %}{% else %}{% include pqc-bar.html row=n label=lbl %}{% endif %}{% endfor %}
+        {% for night in d.nights %}{% capture lbl %}{{ night.date | date: "%b %-d" }}{% endcapture %}{% if night.baseline %}{% include pqc-bar.html row=night label=lbl note="before any change" %}{% else %}{% include pqc-bar.html row=night label=lbl %}{% endif %}{% endfor %}
         {% include pqc-legend.html %}
       </div>
       {% if d.changes.size > 0 %}
