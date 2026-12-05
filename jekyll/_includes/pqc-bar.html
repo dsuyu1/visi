@@ -10,7 +10,8 @@ One stacked bar of services by key-exchange result.
   <div class="pqc-row-label">{{ include.label | escape }}{% if include.note %}<span class="meta">{{ include.note | escape }}</span>{% endif %}</div>
   <div class="pqc-bar" role="img" aria-label="{{ include.label | escape }}: {{ r.hybrid }} hybrid, {{ r.classical }} classical, {{ r.no_tls }} no TLS{% if r.same_host > 0 %}, {{ r.same_host }} no TLS on the same host{% endif %}{% if r.unknown > 0 %}, {{ r.unknown }} unknown{% endif %}">
     {%- if total > 0 -%}
-    {%- for k in "hybrid,classical,no_tls,same_host,unknown" | split: "," -%}
+    {%- assign keys = "hybrid,classical,no_tls,same_host,unknown" | split: "," -%}
+    {%- for k in keys -%}
       {%- assign n = r[k] | default: 0 -%}
       {%- if n > 0 -%}<span class="pqc-seg pqc-{{ k }}" style="flex-grow: {{ n }}" title="{{ n }}">{{ n }}</span>{%- endif -%}
     {%- endfor -%}

@@ -15,10 +15,10 @@ description: "VISI's post-quantum cryptography inventory: hybrid key exchange ac
 {%- assign latest = d.nights | last -%}
 
 <dl class="ti-stats pqc-stats">
-  <div><dt>{% if cap.of > 0 %}{{ cap.n | times: 100 | divided_by: cap.of }}%{% else %}n/a{% endif %}</dt><dd>Of the {{ cap.of }} encrypted services we probe, the share that agree a hybrid post-quantum key with a post-quantum client</dd></div>
-  <div><dt>{% if obs.of > 0 %}{{ obs.n | times: 100 | divided_by: obs.of }}%{% else %}n/a{% endif %}</dt><dd>Of {% include number.html n=obs.of %} real handshakes on our network in the last 7 days, the share that used a hybrid key</dd></div>
+  <div><dt>{% if cap.of > 0 %}{{ cap.n | times: 100.0 | divided_by: cap.of | round }}%{% else %}n/a{% endif %}</dt><dd>Of the {{ cap.of }} encrypted services we probe, the share that agree a hybrid post-quantum key with a post-quantum client</dd></div>
+  <div><dt>{% if obs.of > 0 %}{{ obs.n | times: 100.0 | divided_by: obs.of | round }}%{% else %}n/a{% endif %}</dt><dd>Of {% include number.html n=obs.of %} real handshakes on our network in the last 7 days, the share that used a hybrid key</dd></div>
   <div><dt>{{ latest.no_tls }}</dt><dd>Services that still talk plain HTTP across a network: the work that's left</dd></div>
-  <div><dt>{% if cov.of > 0 %}{{ cov.n | times: 100 | divided_by: cov.of }}%{% else %}n/a{% endif %}</dt><dd>Of {{ cov.of }} known services, the share with fresh evidence this week</dd></div>
+  <div><dt>{% if cov.of > 0 %}{{ cov.n | times: 100.0 | divided_by: cov.of | round }}%{% else %}n/a{% endif %}</dt><dd>Of {{ cov.of }} known services, the share with fresh evidence this week</dd></div>
 </dl>
 
 <div class="ti-layout">
