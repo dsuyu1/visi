@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "IoC digest Dec. 6, 2026",
+    "summary": "Sources reported 3,907 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 6. DEVPOPPER, TxDataHiding and Mozi were the most common feed tags. 8 of the 25 highlighted URLs are on legitimate services (GitHub and Google Drive).",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-06.pdf",
+    "size_kb": 55,
+    "indicators": 3907,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-06.csv",
+    "csv_kb": 1260,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-06.stix.json",
+    "stix_kb": 2604,
+    "exported": 3907
+  },
+  {
     "date": "2026-12-05",
     "title": "IoC digest Dec. 5, 2026",
     "summary": "Sources reported 1,330 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 5. mirai, Mozi and vshell were the most common feed tags. 2 of the 25 highlighted URLs are on legitimate services (GitHub). Today's threat reports named BloxShade, CookieDump and Copy Games and 28 more, each in one report. 2 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affect PHP Group PHP and Apache Axis. CISA added 3 entries to the catalog on Dec. 4, affecting Microsoft Azure API Management (APIM), Ping Identity PingIDM and Ping Identity PingIDM.",
