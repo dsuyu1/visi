@@ -1,0 +1,106 @@
+---
+title: Post-quantum readiness
+heading: Our move to post-quantum cryptography
+permalink: /pqc-readiness/
+section: /resources/
+parent: { title: Resources, url: /resources/ }
+banner: /assets/photos/prism-lines.webp
+intro: "Which of our connections already agree a post-quantum key, which don't yet, and every change we made on the way. Measured every night."
+description: "VISI's post-quantum cryptography inventory: hybrid key exchange across our sites, tunnel and internal services, measured nightly, with the change log of how we got there."
+---
+{%- assign d = site.data.pqc_readiness -%}
+{%- if d and d.numbers -%}
+{%- assign cap = d.numbers.capability -%}{%- assign cov = d.numbers.coverage -%}{%- assign obs = d.numbers.observed -%}
+{%- assign baseline = d.nights | where: "baseline", true | first -%}
+{%- assign latest = d.nights | last -%}
+
+<dl class="ti-stats pqc-stats">
+  <div><dt>{% if cap.of > 0 %}{{ cap.n | times: 100.0 | divided_by: cap.of | round }}%{% else %}n/a{% endif %}</dt><dd>Of the {{ cap.of }} encrypted services we probe, the share that agree a hybrid post-quantum key with a post-quantum client</dd></div>
+  <div><dt>{% if obs.of > 0 %}{{ obs.n | times: 100.0 | divided_by: obs.of | round }}%{% else %}n/a{% endif %}</dt><dd>Of {% include number.html n=obs.of %} real handshakes on our network in the last 7 days, the share that used a hybrid key</dd></div>
+  <div><dt>{{ latest.no_tls }}</dt><dd>Services that still talk plain HTTP across a network: the work that's left</dd></div>
+  <div><dt>{% if cov.of > 0 %}{{ cov.n | times: 100.0 | divided_by: cov.of | round }}%{% else %}n/a{% endif %}</dt><dd>Of {{ cov.of }} known services, the share with fresh evidence this week</dd></div>
+</dl>
+
+<div class="ti-layout">
+  <nav class="ti-toc" aria-label="On this page">
+    <p class="meta">On this page</p>
+    <ul>
+      <li><a href="#now">Where we are</a></li>
+      <li><a href="#journey">How we got here</a></li>
+      <li><a href="#inside">Inside our network</a></li>
+      <li><a href="#clients">What clients use</a></li>
+      <li><a href="#method">How we measure</a></li>
+    </ul>
+  </nav>
+
+  <div class="ti-main pqc-main">
+    <section class="ti-section" id="now" aria-labelledby="now-title">
+      <div class="card-head"><h2 id="now-title">Where we are, hop by hop</h2><span class="meta">Updated {{ d.generated | date: "%b %-d, %Y" }}</span></div>
+      <p>A visit to one of our sites crosses up to three hops before it reaches the application, and our services talk to each other inside the network. Each bar counts services by what a post-quantum client gets.</p>
+      <div class="panel pqc-chart">
+        {% for h in d.hops %}{% include pqc-bar.html row=h label=h.hop %}{% endfor %}
+        {% include pqc-legend.html %}
+      </div>
+    </section>
+
+    <section class="ti-section" id="journey" aria-labelledby="journey-title">
+      <div class="card-head"><h2 id="journey-title">How we got here</h2></div>
+      <p>The first bar is the inventory before we changed anything; after that, one bar per night. Most services were already hybrid on day one, because current OpenSSH, OpenSSL 3.5 and Cloudflare turn it on by default. The inventory's job was finding the ones that weren't.</p>
+      <div class="panel pqc-chart">
+        {% for night in d.nights %}{% capture lbl %}{{ night.date | date: "%b %-d" }}{% endcapture %}{% if night.baseline %}{% include pqc-bar.html row=night label=lbl note="before any change" %}{% else %}{% include pqc-bar.html row=night label=lbl %}{% endif %}{% endfor %}
+        {% include pqc-legend.html %}
+      </div>
+      {% if d.changes.size > 0 %}
+      <ol class="pqc-log">
+        {% assign hop_names = "client-to-edge:Browser to Cloudflare,edge-to-cloudflared:Cloudflare to our tunnel,cloudflared-to-origin:Tunnel to the application,internal:Inside our network" | split: "," %}
+        {% for c in d.changes reversed %}
+        <li>
+          <p class="meta">{{ c.date | date: "%b %-d, %Y" }}{% for pair in hop_names %}{% assign kv = pair | split: ":" %}{% if kv[0] == c.hop %}<span class="pqc-hop">{{ kv[1] }}</span>{% endif %}{% endfor %}</p>
+          <h3>{{ c.title | escape }}</h3>
+          <p>{{ c.detail | escape }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+      {% endif %}
+    </section>
+
+    <section class="ti-section" id="inside" aria-labelledby="inside-title">
+      <div class="card-head"><h2 id="inside-title">Inside our network</h2></div>
+      <p>Internal services by network zone. Plain HTTP here is the main gap: a connection with no TLS has no key exchange to upgrade. We're fixing it one application at a time with an internal certificate authority, and each one gets a hybrid key from the start.</p>
+      <div class="panel pqc-chart">
+        {% for z in d.zones %}{% include pqc-bar.html row=z label=z.zone %}{% endfor %}
+        {% include pqc-legend.html %}
+      </div>
+    </section>
+
+    <section class="ti-section" id="clients" aria-labelledby="clients-title">
+      <div class="card-head"><h2 id="clients-title">What clients actually use</h2><span class="meta">Last 7 days</span></div>
+      <p>Capability isn't use: a server can offer a hybrid key and still be reached by older clients. These are real handshakes recorded on our network, by key-exchange group. Our own probes are left out.</p>
+      {%- assign gmax = 0 -%}{%- for g in d.observed_groups -%}{%- if g.count > gmax -%}{%- assign gmax = g.count -%}{%- endif -%}{%- endfor -%}
+      <div class="panel pqc-chart">
+        {% for g in d.observed_groups %}
+        <div class="pqc-row">
+          <div class="pqc-row-label"><code>{{ g.group | escape }}</code><span class="meta">{% if g.class == "pq" %}hybrid post-quantum{% elsif g.class == "vulnerable" %}classical{% else %}not classified{% endif %}</span></div>
+          <div class="pqc-bar pqc-bar-single"><span class="pqc-seg {% if g.class == 'pq' %}pqc-hybrid{% else %}pqc-classical{% endif %}" style="width: {{ g.count | times: 100.0 | divided_by: gmax }}%"></span></div>
+          <div class="pqc-row-total meta">{% include number.html n=g.count %}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section class="ti-section" id="method" aria-labelledby="method-title">
+      <div class="card-head"><h2 id="method-title">How we measure</h2></div>
+      <ul class="pqc-method">
+        <li><strong>Every night</strong> we list every guest, service and public site, and connect to each with a client that offers <code>X25519MLKEM768</code> (TLS) or <code>mlkem768x25519-sha256</code> (SSH). <em>Hybrid</em> means it agreed a post-quantum key; <em>classical</em> means it didn't.</li>
+        <li><strong>Real traffic</strong> is recorded by Zeek on our network, so we see which groups clients actually negotiate, not only what servers offer.</li>
+        <li><strong>Evidence stays apart:</strong> what's installed, what's configured, what a probe got and what clients used are separate findings, never blended into one score.</li>
+        <li><strong>Plain HTTP between containers on the same host</strong> never crosses a network, so it's shown in grey and not counted as work left.</li>
+        <li><strong>Authentication</strong> (certificates and SSH host keys) is still classical everywhere, as it is across the industry until post-quantum signatures are supported by browsers and certificate authorities.</li>
+      </ul>
+      <p>Everything runs on Splunk, Zeek and a small collector. If your school or organisation wants to run the same inventory, <a href="/support/">get in touch</a>.</p>
+    </section>
+  </div>
+</div>
+{%- else -%}
+<p class="empty">The first numbers appear here after the next nightly run.</p>
+{%- endif -%}

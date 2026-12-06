@@ -1168,3 +1168,35 @@ a.ti-feed:hover strong { text-decoration: underline; }
   .ti-feeds { grid-template-columns: 1fr; }
   .ti-hero-copy { min-height: 420px; padding-block: 28px 32px; }
 }
+
+/* Post-quantum readiness (/pqc-readiness/) */
+.pqc-stats dd { max-width: 34ch; }
+.pqc-main { display: grid; gap: clamp(40px, 5vw, 64px); min-width: 0; }
+.pqc-chart { display: grid; gap: 10px; }
+.pqc-row { display: grid; grid-template-columns: minmax(120px, 210px) minmax(0, 1fr) 48px; align-items: center; gap: 16px; }
+.pqc-row-label { display: grid; gap: 2px; min-width: 0; }
+.pqc-row-total { text-align: right; font-variant-numeric: tabular-nums; }
+.pqc-bar { display: flex; height: 28px; border-radius: var(--radius-control); overflow: hidden; background: var(--line); }
+.pqc-bar-single { background: var(--hover); }
+.pqc-seg { display: flex; align-items: center; justify-content: center; min-width: 2px; overflow: hidden; color: var(--page); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pqc-hybrid { background: var(--green); }
+.pqc-classical { background: var(--amber); }
+.pqc-no_tls { background: var(--red); }
+.pqc-same_host { background: var(--faint); }
+.pqc-unknown { background: var(--field-line); color: var(--ink); }
+.pqc-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 6px 0 0; padding: 0; list-style: none; }
+.pqc-legend li { display: flex; align-items: center; gap: 6px; }
+.pqc-key { width: 10px; height: 10px; border-radius: 3px; }
+.pqc-log { display: grid; gap: 0; margin: 8px 0 0; padding: 0; list-style: none; }
+.pqc-log li { display: grid; gap: 4px; padding: 16px 0 16px 20px; border-left: 2px solid var(--line); position: relative; }
+.pqc-log li::before { content: ""; position: absolute; left: -6px; top: 22px; width: 10px; height: 10px; border-radius: 50%; background: var(--active); }
+.pqc-log h3 { font-size: 16px; line-height: 22px; }
+.pqc-log p:not(.meta) { max-width: 72ch; color: var(--muted); }
+.pqc-log .meta { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.pqc-hop { color: var(--link); }
+.pqc-method { display: grid; gap: 10px; max-width: 80ch; margin: 0; padding-left: 20px; color: var(--muted); }
+.pqc-method strong { color: var(--ink); }
+@media (max-width: 560px) {
+  .pqc-row { grid-template-columns: minmax(0, 1fr) 40px; gap: 6px 12px; }
+  .pqc-row-label { grid-column: 1 / -1; }
+}

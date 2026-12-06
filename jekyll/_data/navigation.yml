@@ -15,6 +15,10 @@
       url: /threat-intelligence/
       icon: eye
       text: Daily IoC digests and reports, free to share.
+    - label: Post-quantum readiness
+      url: /pqc-readiness/
+      icon: shield
+      text: How we're moving to post-quantum cryptography, measured nightly.
 - label: Our work
   url: /our-work/
 - label: Shop
