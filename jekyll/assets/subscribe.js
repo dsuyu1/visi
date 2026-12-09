@@ -1,5 +1,5 @@
-// IoC digest email sign-up (Threat Intelligence page): the hub sends people
-// back here with ?m=<result> after the form posts. Shows what happened.
+// Email sign-up (IoC digest on Threat Intelligence, VISI Daily on /newsletter/):
+// the hub sends people back here with ?m=<result> after the form posts. Shows what happened.
 (() => {
   const messages = {
     sent: 'Check your inbox. We sent a link to confirm your address; nothing is mailed until you click it.',

@@ -1,0 +1,58 @@
+---
+title: VISI Daily
+permalink: /newsletter/
+section: /resources/
+parent: { title: Resources, url: /resources/ }
+banner: /assets/photos/prism-lines.webp
+intro: "The day's top security stories, CISA advisories and new research, in one short email every morning at 8:00 Central. Free, with no ads or tracking."
+description: "VISI Daily: a free morning email with the day's top security stories, CISA advisories and new research, plus a For you section matched to your interests."
+---
+<div class="grid">
+  <form id="subscribe" class="panel card support-form" action="{{ site.hub_url }}/newsletter/subscribe" method="post">
+    <h2>Subscribe</h2>
+    <p class="form-status" data-nl-status role="status" hidden></p>
+    <input type="hidden" name="list" value="daily">
+    <div class="support-fields">
+      <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.org"></label>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button class="button support-submit" type="submit">Subscribe {% include arrow.html %}</button>
+    </div>
+    <p class="field-note">We email you a link to confirm. Nothing is sent until you click it.</p>
+  </form>
+  <article class="panel card">
+    <h2>Read it online</h2>
+    <p>Every issue is on the web, the last 90 days of them.</p>
+    <div class="links">
+      <a class="text-link" href="{{ site.hub_url }}/newsletter/latest">Today's issue {% include arrow.html %}</a>
+      <a class="text-link" href="{{ site.hub_url }}/newsletter/archive">Past issues {% include arrow.html %}</a>
+    </div>
+  </article>
+</div>
+
+<h2>In each issue</h2>
+<div class="grid">
+  <article class="panel card">
+    <h3>Top stories</h3>
+    <p>The six stories the most outlets covered in the last day, from about 27 trusted security feeds. Every headline links straight to its publisher.</p>
+  </article>
+  <article class="panel card">
+    <h3>For you</h3>
+    <p>After you confirm, pick topics, the technology you use and your sector. Each issue then adds the day's other stories that match.</p>
+  </article>
+  <article class="panel card">
+    <h3>Advisories</h3>
+    <p>New CISA and SANS advisories, including additions to CISA's list of exploited vulnerabilities.</p>
+  </article>
+  <article class="panel card">
+    <h3>From the labs</h3>
+    <p>New research from security labs and VISI members.</p>
+  </article>
+</div>
+
+<h2>Your address</h2>
+<ul>
+  <li>Your email address and your interests are all we keep. No names, opens or clicks, and no tracking pixels.</li>
+  <li>Every issue has a one-click unsubscribe link. Unsubscribing deletes your address and interests.</li>
+  <li>We never share or sell the list. More in our <a href="/privacy/">privacy notice</a>.</li>
+</ul>
+<script src="/assets/subscribe.js" defer></script>
