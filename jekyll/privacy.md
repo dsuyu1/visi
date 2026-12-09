@@ -7,15 +7,16 @@ description: What VISI collects on visiutrgv.org and in its emails, and how to h
 
 VISI is a Texas nonprofit. This page covers visiutrgv.org and the emails we send. We collect as little as we can, we never sell or share it for marketing, and we don't use advertising or tracking cookies.
 
-_Last updated December 2, 2026._
+_Last updated December 9, 2026._
 
-## The IoC digest email
+## The IoC digest and VISI Daily emails
 
-When you sign up for the IoC digest on the [Threat Intelligence page](/threat-intelligence/), we keep:
+When you sign up for the IoC digest on the [Threat Intelligence page](/threat-intelligence/) or for [VISI Daily](/newsletter/), we keep:
 
 - your email address
 - when you signed up and confirmed
-- which emails you've been sent, so nobody gets the same digest twice
+- which emails you've been sent, so nobody gets the same issue twice
+- for VISI Daily, the topics, technology and sector you pick, if you pick any
 
 We also see the IP address your sign-up came from, but only to limit sign-ups per address. It is held in memory for an hour and never saved with your subscription.
 
@@ -23,7 +24,7 @@ Nothing is sent until you click the link in the confirmation email. If you don't
 
 The emails have no tracking pixels and no tracked links, so we don't know whether you open them or what you click.
 
-**Unsubscribing deletes your address.** Use the one-click link at the bottom of any email. If an address bounces permanently or someone marks the digest as spam, we delete it and keep only a one-way hash (SHA-256) of it, so the sign-up form can't be used to mail that address again.
+**Unsubscribing deletes your address** and anything you picked. Use the one-click link at the bottom of any email. If an address bounces permanently or someone marks an email as spam, we delete it and keep only a one-way hash (SHA-256) of it, so the sign-up form can't be used to mail that address again.
 
 We send the emails through Amazon Simple Email Service (Amazon SES), which handles your address only to deliver them.
 
