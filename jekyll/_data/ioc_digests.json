@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "IoC digest Dec. 8, 2026",
+    "summary": "Sources reported 26,462 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 8. DEVPOPPER, TxDataHiding and Mozi were the most common feed tags. 5 of the 12 highlighted URLs are on legitimate services (GitHub). Today's threat reports named AISURU, AmnesiaStealer and Emperador and 7 more, each in one report. 4 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 10, affects Apache Log4j2. CISA added 1 entry to the catalog on Dec. 7, affecting Microsoft Exchange Server.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-08.pdf",
+    "size_kb": 422,
+    "indicators": 26462,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-08.csv",
+    "csv_kb": 9088,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-08.stix.json",
+    "stix_kb": 18232,
+    "exported": 26456
+  },
+  {
     "date": "2026-12-07",
     "title": "IoC digest Dec. 7, 2026",
     "summary": "Sources reported 25,228 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 7. DEVPOPPER, TxDataHiding and Mozi were the most common feed tags. 4 of the 19 highlighted URLs are on legitimate services (GitHub).",
