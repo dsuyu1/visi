@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "IoC digest Dec. 11, 2026",
+    "summary": "Sources reported 636 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 11. Mozi, DEVPOPPER and TxDataHiding were the most common feed tags. 8 of the 25 highlighted URLs are on legitimate services (GitHub and GitLab). PureHVNC and XMRig each appeared in 3 of today's threat reports. 6 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affect PHP Group PHP, Microsoft .NET Framework and Microsoft SharePoint Server. CISA added 4 entries to the catalog on Dec. 10, affecting Palo Alto Networks PAN-OS, Microsoft Windows, JetBrains TeamCity and Fortinet FortiAnalyzer and FortiManager.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-11.pdf",
+    "size_kb": 432,
+    "indicators": 636,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-11.csv",
+    "csv_kb": 149,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-11.stix.json",
+    "stix_kb": 366,
+    "exported": 636
+  },
+  {
     "date": "2026-12-10",
     "title": "IoC digest Dec. 10, 2026",
     "summary": "Sources reported 8,152 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 10. DEVPOPPER, TxDataHiding and py were the most common feed tags. 11 of the 21 highlighted URLs are on legitimate services (GitHub, Cloudflare, GitLab and MediaFire). CISA added 6 entries to the catalog on Dec. 9, affecting Cisco Secure Email Gateway, Microsoft .NET Framework, F5 AI Guardrails and Red Team, F5 BIG-IP APM, Meta Platforms WhatsApp and Linux Kernel.",
