@@ -27,7 +27,9 @@
     "csv_kb": 2840,
     "stix": "/assets/threat-intel/ioc-digest-2026-12-10.stix.json",
     "stix_kb": 5657,
-    "exported": 8152
+    "exported": 8152,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-10.s1.csv",
+    "s1_kb": 1800
   },
   {
     "date": "2026-12-09",
