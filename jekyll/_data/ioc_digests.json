@@ -40,10 +40,12 @@
     "indicators": 12802,
     "author": "Damian Villarreal",
     "csv": "/assets/threat-intel/ioc-digest-2026-12-09.csv",
-    "csv_kb": 4418,
+    "csv_kb": 4419,
     "stix": "/assets/threat-intel/ioc-digest-2026-12-09.stix.json",
     "stix_kb": 8843,
-    "exported": 12802
+    "exported": 12802,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-09.s1.csv",
+    "s1_kb": 2807
   },
   {
     "date": "2026-12-08",
