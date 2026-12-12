@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "IoC digest Dec. 12, 2026",
+    "summary": "Sources reported 2,454 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 12. artex, modat and DEVBOX were the most common feed tags. Today's threat reports named AntSword, Cobalt Strike - S0154 and EtherSnake and 10 more, each in one report. 1 CVE in today's reports is in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affects Microsoft .NET Framework. CISA added 1 entry to the catalog on Dec. 11, affecting Vite.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-12.pdf",
+    "size_kb": 422,
+    "indicators": 2454,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-12.csv",
+    "csv_kb": 667,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-12.stix.json",
+    "stix_kb": 1552,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-12.s1.csv",
+    "s1_kb": 444,
+    "exported": 2454,
+    "score": "visi"
+  },
+  {
     "date": "2026-12-11",
     "title": "IoC digest Dec. 11, 2026",
     "summary": "Sources reported 636 URLs that scored 70 or higher in the 24 hours ending at 7:00 a.m. Central on Dec. 11. Mozi, DEVPOPPER and TxDataHiding were the most common feed tags. 8 of the 25 highlighted URLs are on legitimate services (GitHub and GitLab). PureHVNC and XMRig each appeared in 3 of today's threat reports. 6 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affect PHP Group PHP, Microsoft .NET Framework and Microsoft SharePoint Server. CISA added 4 entries to the catalog on Dec. 10, affecting Palo Alto Networks PAN-OS, Microsoft Windows, JetBrains TeamCity and Fortinet FortiAnalyzer and FortiManager.",
