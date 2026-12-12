@@ -10,10 +10,11 @@
     "csv": "/assets/threat-intel/ioc-digest-2026-12-11.csv",
     "csv_kb": 149,
     "stix": "/assets/threat-intel/ioc-digest-2026-12-11.stix.json",
-    "stix_kb": 366,
-    "exported": 636,
+    "stix_kb": 374,
+    "exported": 625,
     "s1": "/assets/threat-intel/ioc-digest-2026-12-11.s1.csv",
-    "s1_kb": 107
+    "s1_kb": 105,
+    "score": "visi"
   },
   {
     "date": "2026-12-10",
