@@ -132,6 +132,10 @@ description: "Daily indicators of compromise and analyst reports from VISI, coll
             <span class="nav-panel-icon">{% include icon.html name="csv" %}</span>
             <span><strong>CSV, STIX 2.1 and SentinelOne</strong><small>Every indicator a digest counts, for spreadsheets, SIEM lookups and threat intelligence platforms, plus a file ready for SentinelOne's IOC import. Linked on each digest, kept for the last 30.</small></span>
           </div>
+          <div class="ti-feed" id="score">
+            <span class="nav-panel-icon">{% include icon.html name="grid" %}</span>
+            <span><strong>VISI score</strong><small>Our 0 to 100 rating, the same in the PDF and every download. It starts at 70 for Abuse.ch URLhaus, which checks that each URL served malware, 50 to 70 for ThreatFox by its own confidence, and 50 for other feeds. A named malware family adds 10 and a second feed reporting the same indicator adds 15. A URL on a legitimate service such as GitHub loses 15: those are often taken down fast and can't be blocked by domain.</small></span>
+          </div>
           <a class="ti-feed" href="{{ site.hub_url }}/feed">
             <span class="nav-panel-icon">{% include icon.html name="shield" %}</span>
             <span><strong>TAXII 2.1 and firewall blocklists</strong><small>Pull the indicators into your SIEM, threat intelligence platform or firewall automatically. Free with an API key.</small></span>
