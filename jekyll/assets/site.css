@@ -1152,6 +1152,12 @@ a.ti-feed:hover strong { text-decoration: underline; }
 .ti-downloads { margin-top: 8px; font-size: 14px; font-weight: 500; }
 .ti-downloads a { color: var(--link); text-decoration: none; }
 .ti-downloads a:hover, .ti-downloads a:focus-visible { text-decoration: underline; }
+/* SentinelOne's brand purple, lightened on dark backgrounds so the mark stays visible. */
+:root { --s1: #6b0aea; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --s1: #a974ff; } }
+:root[data-theme="dark"] { --s1: #a974ff; }
+.ti-s1 { display: inline-flex; align-items: center; gap: 5px; }
+.s1-mark { flex: none; width: 10px; height: 12px; fill: var(--s1); }
 .ti-credit { display: flex; align-items: flex-start; gap: 20px; padding: 24px; border-radius: var(--radius-card); background: var(--panel); }
 .ti-credit-photo { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: var(--line); }
 .ti-credit-copy { display: grid; gap: 4px; min-width: 0; }

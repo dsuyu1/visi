@@ -30,6 +30,9 @@ permalink: /threat-intelligence/feed.xml
     {%- if d.stix %}
     <link rel="enclosure" type="application/stix+json;version=2.1" title="STIX 2.1" href="{{ base }}{{ d.stix | xml_escape }}"/>
     {%- endif %}
+    {%- if d.s1 %}
+    <link rel="enclosure" type="text/csv" title="SentinelOne IOC import" href="{{ base }}{{ d.s1 | xml_escape }}"/>
+    {%- endif %}
     <published>{{ d.date }}T13:00:00Z</published>
     <updated>{{ d.date }}T13:00:00Z</updated>
     {%- if d.author %}
