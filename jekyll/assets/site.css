@@ -393,7 +393,13 @@ strong { font-weight: 600; color: var(--ink); }
   --button: #ff9d5c;
   --button-ink: #1c1c1c;
   --button-hover: #ffb886;
+  /* The whole first screen under the header: the slide grows, the picker sits at the bottom. */
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100svh - var(--header-h, 74px));
 }
+.hero-slides, .hero-slide:not([hidden]) { display: flex; flex-direction: column; flex: 1; }
+.hero-copy { flex: 1; }
 .hero-photo, .hero-slide::after {
   position: absolute;
   inset: 0;

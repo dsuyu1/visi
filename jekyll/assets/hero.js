@@ -5,6 +5,10 @@ const heroPicker = hero.querySelector('.hero-picker');
 const heroButtons = [...heroPicker.querySelectorAll('button')];
 const heroMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
+// The hero fills the screen under the header, whose height changes as the nav wraps.
+const siteHeader = document.querySelector('.site-header');
+if (siteHeader) new ResizeObserver(() => hero.style.setProperty('--header-h', `${siteHeader.offsetHeight}px`)).observe(siteHeader);
+
 let currentSlide = 0;
 let rotating = !heroMotion.matches;
 
