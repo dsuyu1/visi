@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "IoC digest Dec. 14, 2026",
+    "summary": "Sources reported 10,512 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 14. DEVPOPPER, TxDataHiding and py were the most common feed tags. Today's threat reports named EfsPotato, Gunra and PrintSpoofer, each in one report. 1 CVE in today's reports is in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affects Microsoft .NET Framework.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-14.pdf",
+    "size_kb": 416,
+    "indicators": 10512,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-14.csv",
+    "csv_kb": 3541,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-14.stix.json",
+    "stix_kb": 7366,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-14.s1.csv",
+    "s1_kb": 2249,
+    "exported": 10512,
+    "score": "visi"
+  },
+  {
     "date": "2026-12-13",
     "title": "IoC digest Dec. 13, 2026",
     "summary": "Sources reported 2,525 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 13. SnoopyTriage, artex and modat were the most common feed tags.",
