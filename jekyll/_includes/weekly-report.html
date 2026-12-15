@@ -1,0 +1,14 @@
+{%- assign w = include.week -%}
+{%- capture search -%}{{ w.title }} {{ w.summary }} {{ w.date }} {{ w.date | date: "%B %-d %Y" }} weekly threat report{%- endcapture -%}
+<article class="event-row post-row" data-archive-item data-kind="weekly" data-date="{{ w.date }}" data-month="{{ w.date | date: '%Y-%m' }}" data-search="{{ search | downcase | strip_newlines | escape }}">
+  <div class="date-tile pastel lavender" aria-hidden="true"><span>{{ w.date | date: "%b" }}</span><strong>{{ w.date | date: "%-d" }}</strong></div>
+  <div class="event-copy">
+    <h3><a href="{{ w.pdf | escape }}">{{ w.title | escape }}</a></h3>
+    <p class="meta meta-parts"><span class="ti-kind weekly">Weekly report</span><span>{{ w.date | date: "%b %-d, %Y" }}</span>{% if w.indicators %}<span>{% include number.html n=w.indicators %} indicators</span>{% endif %}</p>
+    {% if w.summary %}<p>{{ w.summary | escape }}</p>{% endif %}
+    <p class="meta-parts ti-downloads">
+      <a href="{{ w.pdf | escape }}">PDF{% if w.size_kb %} <span class="meta">{{ w.size_kb }} KB</span>{% endif %}</a>
+      {%- if w.zip %}<a href="{{ w.zip | escape }}" download title="Every indicator of the week: CSV, STIX 2.1 and SentinelOne files in one ZIP">All of the week's IoCs (ZIP) <span class="meta">{% assign mb = w.zip_kb | divided_by: 1024.0 | round: 1 %}{% if w.zip_kb >= 1024 %}{{ mb }} MB{% else %}{{ w.zip_kb }} KB{% endif %}</span></a>{% endif %}
+    </p>
+  </div>
+</article>

@@ -7,14 +7,15 @@ wide: true
 description: "Daily indicators of compromise and analyst reports from VISI, collected and reviewed in OpenCTI. TLP:CLEAR, free to share."
 ---
 {%- assign digests = site.data.ioc_digests | sort: "date" | reverse -%}
+{%- assign weeks = site.data.weekly_reports | sort: "date" | reverse -%}
 {%- assign highlights = site.posts | where_exp: "p", "p.tags contains 'highlighted-report'" -%}
 {%- assign latest = digests.first -%}
 {%- assign recent_total = 0 -%}{%- assign recent_days = 0 -%}
 {%- for d in digests limit: 30 -%}{%- assign recent_total = recent_total | plus: d.indicators -%}{%- assign recent_days = recent_days | plus: 1 -%}{%- endfor -%}
 {%- if recent_days > 0 -%}{%- assign recent_avg = recent_total | divided_by: recent_days -%}{%- else -%}{%- assign recent_avg = 0 -%}{%- endif -%}
-{%- capture month_list -%}{%- for d in digests -%}{{ d.date | date: "%Y-%m" }},{%- endfor -%}{%- for p in highlights -%}{{ p.date | date: "%Y-%m" }},{%- endfor -%}{%- endcapture -%}
+{%- capture month_list -%}{%- for d in digests -%}{{ d.date | date: "%Y-%m" }},{%- endfor -%}{%- for p in highlights -%}{{ p.date | date: "%Y-%m" }},{%- endfor -%}{%- for w in weeks -%}{{ w.date | date: "%Y-%m" }},{%- endfor -%}{%- endcapture -%}
 {%- assign months = month_list | split: "," | uniq | sort | reverse -%}
-{%- assign archive_size = digests.size | plus: highlights.size -%}
+{%- assign archive_size = digests.size | plus: highlights.size | plus: weeks.size -%}
 
 <section class="hero ti-hero" aria-labelledby="page-title">
   <img class="ti-hero-photo" src="/assets/photos/neon-bulb.webp" alt="" fetchpriority="high">
@@ -74,6 +75,16 @@ description: "Daily indicators of compromise and analyst reports from VISI, coll
         </form>
       </section>
 
+      {% if weeks.size > 0 %}
+      <section class="ti-section" id="weekly-reports" aria-labelledby="weekly-reports-title">
+        <div class="card-head"><h2 id="weekly-reports-title">Weekly reports</h2><span class="status green">TLP:CLEAR</span></div>
+        <p>Every Monday: the week's trends in charts, the malware families and exploited vulnerabilities that mattered, the week in security news, and one download with every indicator of the week.</p>
+        <div class="event-list post-list">
+          {% for w in weeks limit: 2 %}{% include weekly-report.html week=w %}{% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
       {% if highlights.size > 0 %}
       <section class="ti-section" id="highlighted-reports" aria-labelledby="highlighted-reports-title">
         <div class="card-head"><h2 id="highlighted-reports-title">Highlighted reports</h2><span class="status green">TLP:CLEAR</span></div>
@@ -97,6 +108,7 @@ description: "Daily indicators of compromise and analyst reports from VISI, coll
             <span class="sr-only">Type</span>
             <select name="type">
               <option value="">All types</option>
+              <option value="weekly">Weekly reports</option>
               <option value="digest">Daily digests</option>
               <option value="report">Highlighted reports</option>
             </select>
@@ -112,6 +124,7 @@ description: "Daily indicators of compromise and analyst reports from VISI, coll
         <p class="meta ti-count" data-ti-count aria-live="polite"></p>
         {% if archive_size > 0 %}
         <div class="event-list post-list" data-ti-archive>
+          {% for w in weeks %}{% include weekly-report.html week=w %}{% endfor %}
           {% for post in highlights %}{% include ti-report.html post=post %}{% endfor %}
           {% for d in digests %}{% include ioc-digest.html digest=d %}{% endfor %}
         </div>
