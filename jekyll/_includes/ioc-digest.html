@@ -10,7 +10,8 @@
       <a href="{{ d.pdf | escape }}">PDF{% if d.size_kb %} <span class="meta">{{ d.size_kb }} KB</span>{% endif %}</a>
       {%- if d.csv %}<a href="{{ d.csv | escape }}" download>CSV <span class="meta">{{ d.csv_kb }} KB</span></a>{% endif %}
       {%- if d.stix %}<a href="{{ d.stix | escape }}" download>STIX 2.1 <span class="meta">{{ d.stix_kb }} KB</span></a>{% endif %}
-      {%- if d.s1 %}<a class="ti-s1" href="{{ d.s1 | escape }}" download title="SentinelOne IOC import file (CSV)">{% include s1-mark.html %}SentinelOne <span class="meta">{{ d.s1_kb }} KB</span></a>{% endif %}
+      {%- if d.s1_parts %}{% for p in d.s1_parts %}<a class="ti-s1" href="{{ p.url | escape }}" download title="SentinelOne IOC import file {{ forloop.index }} of {{ forloop.length }} (CSV, under its 1 MB upload limit)">{% include s1-mark.html %}SentinelOne {{ forloop.index }}/{{ forloop.length }} <span class="meta">{{ p.kb }} KB</span></a>{% endfor %}
+      {%- elsif d.s1 %}<a class="ti-s1" href="{{ d.s1 | escape }}" download title="SentinelOne IOC import file (CSV)">{% include s1-mark.html %}SentinelOne <span class="meta">{{ d.s1_kb }} KB</span></a>{% endif %}
     </p>
   </div>
 </article>
