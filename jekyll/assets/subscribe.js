@@ -6,6 +6,7 @@
     invalid: "That address doesn't look right. Check it and try again.",
     busy: 'Too many sign-ups just now. Try again in an hour.',
     off: "Sign-up opens soon. Email isn't sending yet.",
+    check: "We couldn't confirm you're a person. Wait for the check above the button to finish, then try again.",
   };
   const status = document.querySelector('[data-nl-status]');
   const text = messages[new URLSearchParams(location.search).get('m')];
