@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "IoC digest Dec. 15, 2026",
+    "summary": "Sources reported 6,432 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 15. DEVPOPPER, TxDataHiding and artex were the most common feed tags. Today's threat reports named AGINGFLY, Cairn and CamelSpy and 19 more, each in one report. 6 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affect Microsoft .NET Framework and CrushFTP.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-15.pdf",
+    "size_kb": 75,
+    "indicators": 6432,
+    "author": "Damian Villarreal",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-15.csv",
+    "csv_kb": 2022,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-15.stix.json",
+    "stix_kb": 4353,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-15.s1.csv",
+    "s1_kb": 1264,
+    "exported": 6432,
+    "score": "visi"
+  },
+  {
     "date": "2026-12-14",
     "title": "IoC digest Dec. 14, 2026",
     "summary": "Sources reported 10,512 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 14. DEVPOPPER, TxDataHiding and py were the most common feed tags. Today's threat reports named EfsPotato, Gunra and PrintSpoofer, each in one report. 1 CVE in today's reports is in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affects Microsoft .NET Framework.",
