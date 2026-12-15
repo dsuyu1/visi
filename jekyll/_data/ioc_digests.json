@@ -11,10 +11,20 @@
     "csv_kb": 2022,
     "stix": "/assets/threat-intel/ioc-digest-2026-12-15.stix.json",
     "stix_kb": 4353,
-    "s1": "/assets/threat-intel/ioc-digest-2026-12-15.s1.csv",
-    "s1_kb": 1264,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-15.s1-1.csv",
+    "s1_kb": 976,
     "exported": 6432,
-    "score": "visi"
+    "score": "visi",
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-15.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-15.s1-2.csv",
+        "kb": 288
+      }
+    ]
   },
   {
     "date": "2026-12-14",
