@@ -771,6 +771,10 @@ strong { font-weight: 600; color: var(--ink); }
   font-weight: 400;
 }
 .support-fields textarea { resize: vertical; min-height: 7rem; }
+.nl-lists { display: grid; gap: 8px; margin: 0; padding: 0; border: 0; }
+.nl-lists legend { margin-bottom: 6px; padding: 0; font-weight: 500; }
+.support-fields .nl-pick { display: flex; align-items: center; gap: 8px; font-weight: 400; }
+.support-fields .nl-pick input { width: auto; min-height: 0; margin: 0; accent-color: var(--accent); }
 .support-fields :is(input, select, textarea):hover { border-color: var(--faint); }
 .support-fields :is(input, select, textarea):focus-visible { outline: 2px solid var(--focus); outline-offset: 0; border-color: transparent; }
 .support-fields ::placeholder { color: var(--faint); }
