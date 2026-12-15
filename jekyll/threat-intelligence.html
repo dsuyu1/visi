@@ -61,11 +61,15 @@ description: "Daily indicators of compromise and analyst reports from VISI, coll
     <div class="ti-main">
       <section class="ti-section" id="subscribe" aria-labelledby="subscribe-title">
         <div class="card-head"><h2 id="subscribe-title">Get it by email</h2><span class="status green">TLP:CLEAR</span></div>
-        <p>Each morning's digest in your inbox around 8:00 Central: the key numbers, exploited vulnerabilities, recommended actions and highlighted indicators, with the full PDF attached. Free.</p>
+        <p>The daily digest arrives around 8:00 Central with the key numbers, exploited vulnerabilities, recommended actions and highlighted indicators. The weekly report arrives Monday mornings. Both come with the full PDF attached, and both are free. After you confirm, you can pick the technology you run, and we'll email you as soon as CISA adds an exploited vulnerability in it.</p>
         <form class="panel support-form" action="{{ site.hub_url }}/newsletter/subscribe" method="post">
           <p class="form-status" data-nl-status role="status" hidden></p>
           <div class="support-fields">
-            <input type="hidden" name="list" value="ioc">
+            <fieldset class="nl-lists">
+              <legend>Send me</legend>
+              <label class="nl-pick"><input type="checkbox" name="list" value="ioc" checked>The daily IoC digest</label>
+              <label class="nl-pick"><input type="checkbox" name="list" value="weekly" checked>The weekly threat report</label>
+            </fieldset>
             <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.org"></label>
             <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
             <div class="cf-turnstile" data-sitekey="{{ site.support.turnstile_sitekey }}" data-action="newsletter-ioc" data-theme="auto"></div>
@@ -78,7 +82,7 @@ description: "Daily indicators of compromise and analyst reports from VISI, coll
       {% if weeks.size > 0 %}
       <section class="ti-section" id="weekly-reports" aria-labelledby="weekly-reports-title">
         <div class="card-head"><h2 id="weekly-reports-title">Weekly reports</h2><span class="status green">TLP:CLEAR</span></div>
-        <p>Every Monday: the week's trends in charts, the malware families and exploited vulnerabilities that mattered, the week in security news, and one download with every indicator of the week.</p>
+        <p>Every Monday: the week's trends in charts, the malware families and exploited vulnerabilities that mattered, the week in security news, and one download with every indicator of the week. <a href="#subscribe">Get it by email</a>.</p>
         <div class="event-list post-list">
           {% for w in weeks limit: 2 %}{% include weekly-report.html week=w %}{% endfor %}
         </div>
