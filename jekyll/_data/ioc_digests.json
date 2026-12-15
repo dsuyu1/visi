@@ -148,9 +148,23 @@
     "stix": "/assets/threat-intel/ioc-digest-2026-12-09.stix.json",
     "stix_kb": 9131,
     "exported": 12802,
-    "s1": "/assets/threat-intel/ioc-digest-2026-12-09.s1.csv",
-    "s1_kb": 2807,
-    "score": "visi"
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-09.s1-1.csv",
+    "s1_kb": 977,
+    "score": "visi",
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-09.s1-1.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-09.s1-2.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-09.s1-3.csv",
+        "kb": 854
+      }
+    ]
   },
   {
     "date": "2026-12-08",
