@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "date": "2026-12-14",
+    "title": "Weekly threat report, Dec. 8 to 14, 2026",
+    "summary": "Sources reported 63,515 indicators with a VISI score of 55 or more in the seven days ending at 7:00 a.m. Central on Dec. 14. DEVPOPPER, TxDataHiding and Mozi were the most common malware families. CISA added 12 vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting Microsoft .NET Framework, Vite, Fortinet FortiAnalyzer and FortiManager, F5 BIG-IP APM and others. win.xmrig was the malware most named in the week's threat reports.",
+    "pdf": "/assets/threat-intel/weekly-2026-12-14.pdf",
+    "size_kb": 91,
+    "zip": "/assets/threat-intel/weekly-2026-12-14-iocs.zip",
+    "zip_kb": 11124,
+    "indicators": 63515,
+    "files": [
+      "CSV",
+      "STIX 2.1",
+      "SentinelOne"
+    ]
+  }
+]
