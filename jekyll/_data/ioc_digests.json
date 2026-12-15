@@ -179,9 +179,35 @@
     "stix": "/assets/threat-intel/ioc-digest-2026-12-08.stix.json",
     "stix_kb": 18827,
     "exported": 26456,
-    "s1": "/assets/threat-intel/ioc-digest-2026-12-08.s1.csv",
-    "s1_kb": 5774,
-    "score": "visi"
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-08.s1-1.csv",
+    "s1_kb": 976,
+    "score": "visi",
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-08.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-08.s1-2.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-08.s1-3.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-08.s1-4.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-08.s1-5.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-08.s1-6.csv",
+        "kb": 892
+      }
+    ]
   },
   {
     "date": "2026-12-07",
