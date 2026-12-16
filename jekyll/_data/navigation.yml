@@ -12,13 +12,15 @@
       icon: blog
       text: Workshop write-ups, lab notes and research from members.
     - label: Threat Intelligence
-      url: /threat-intelligence/
+      url: /research/threat-intelligence/
       icon: eye
       text: Daily IoC digests and reports, free to share.
     - label: VISI Daily
       url: /newsletter/
       icon: email
       text: The day's top security stories by email, every morning.
+- label: Research
+  url: /research/
 - label: Our work
   url: /our-work/
 - label: Shop
