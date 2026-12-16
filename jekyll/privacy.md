@@ -40,16 +40,13 @@ We count requests per key for an hour, in memory, to enforce the rate limit. Key
 
 ## Contact and support requests
 
-When you use the [contact and support form](/support/), we keep your name, email address and message so we can answer you. The requests go into our help desk, Atlassian Jira Service Management. The form uses Cloudflare Turnstile to block spam.
+When you use the [contact and support form](/support/), we keep your name, email address and message so we can answer you. The requests go into our help desk, Atlassian Jira Service Management. The form uses Cloudflare Turnstile to block spam. The VISI Daily sign-up forms use it too; in the footer it loads only once you click into the form.
 
 ## Browsing the site
 
 The site is served through Cloudflare, which keeps standard request logs (IP address, page and browser) for security and reliability. We don't run analytics on the site.
 
-Your browser stores two small settings for this site, and they never leave your device:
-
-- your light or dark theme
-- whether you've already seen the IoC digest sign-up prompt
+The site doesn't store anything in your browser.
 
 ## Your choices
 

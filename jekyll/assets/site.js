@@ -2,8 +2,10 @@
 // 1. Email sign-up: the hub sends people back with ?m=<result>; show what happened.
 // 2. Stats count up from zero when they come into view (as on VISI Research).
 //    Screen readers get the final number from a hidden copy. Skipped for reduced motion.
-// 3. The mobile menu closes on Escape and when a link in it is followed; while
-//    open it stops the page scrolling.
+// 3. The mobile menu closes on Escape, when a link in it is followed and when the
+//    window grows past the mobile layout; while open it stops the page scrolling
+//    and makes the page behind it inert.
+// 4. The footer sign-up loads Cloudflare Turnstile only when someone focuses it.
 (function () {
   'use strict';
 
@@ -69,10 +71,35 @@
   var menu = document.querySelector('details.menu');
   if (menu) {
     var close = function () { menu.open = false; };
-    menu.addEventListener('toggle', function () { document.documentElement.classList.toggle('menu-open', menu.open); });
+    var behind = [document.querySelector('main'), document.querySelector('.site-foot')].filter(Boolean);
+    menu.addEventListener('toggle', function () {
+      document.documentElement.classList.toggle('menu-open', menu.open);
+      // The open menu covers the page, so keep focus and screen readers out of what is behind it.
+      behind.forEach(function (el) { el.inert = menu.open; });
+    });
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && menu.open) { close(); menu.querySelector('summary').focus(); }
     });
     menu.addEventListener('click', function (event) { if (event.target.closest('a')) close(); });
+    // The menu is hidden from 1280px up; close it there so the page doesn't stay locked.
+    var desktop = window.matchMedia && window.matchMedia('(min-width: 1280px)');
+    if (desktop) {
+      var onWide = function () { if (desktop.matches && menu.open) close(); };
+      if (desktop.addEventListener) desktop.addEventListener('change', onWide); else desktop.addListener(onWide);
+    }
+  }
+
+  /* 4. footer sign-up: load Turnstile only once someone starts using the form */
+  var lazy = document.querySelector('form[data-turnstile-lazy]');
+  if (lazy) {
+    var load = function () {
+      lazy.removeEventListener('focusin', load);
+      if (document.querySelector('script[src*="challenges.cloudflare.com/turnstile"]')) return;
+      var script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js';
+      script.async = true;
+      document.head.appendChild(script);
+    };
+    lazy.addEventListener('focusin', load);
   }
 })();

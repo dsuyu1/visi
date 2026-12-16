@@ -43,12 +43,12 @@ if (sections.length) {
   updateToc();
   toc.hidden = false;
 
-  const header = document.querySelector('.site-header');
+  const header = document.querySelector('.topbar');
   let current;
   let frame;
   const updateCurrent = () => {
     frame = undefined;
-    const threshold = header.getBoundingClientRect().bottom + 56;
+    const threshold = (header ? header.getBoundingClientRect().bottom : 0) + 56;
     let active = entries[0];
     for (const entry of entries) {
       if (entry.heading.getBoundingClientRect().top > threshold) break;

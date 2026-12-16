@@ -9,8 +9,8 @@ wide: true
     <dl class="stats">
       <div><dt>{% include number.html n=site.data.events.size %}</dt><dd>Events, workshops and meetups</dd></div>
       <div><dt>{% include number.html n=site.data.hub_tools.size %}</dt><dd>Tools in VISI Hub</dd></div>
-      <div><dt>{% include number.html n=digest.indicators %}</dt><dd>Indicators in today's IoC digest</dd></div>
-      <div><dt>{% include number.html n=weekly.indicators %}</dt><dd>Indicators reviewed last week</dd></div>
+      <div><dt>{% include number.html n=digest.indicators %}</dt><dd>Indicators in the <a href="/research/threat-intelligence/">{{ digest.date | date: "%b %-d" }} IoC digest</a></dd></div>
+      <div><dt>{% include number.html n=weekly.indicators %}</dt><dd>High-scoring indicators in <a href="/research/threat-intelligence/#weekly-reports">last week's report</a></dd></div>
     </dl>
   </div>
 </section>
@@ -44,7 +44,7 @@ wide: true
         </div>
       </article>
       <article class="icard">
-        <img class="icard-bg" src="/assets/photos/vaqueros-clubs.webp" width="1080" height="810" alt="" loading="lazy">
+        <img class="icard-bg" src="/assets/photos/mission.webp" width="1440" height="810" alt="" loading="lazy">
         <div class="icard-box">
           <div class="meta"><span class="label">Our mission</span></div>
           <h2 class="icard-title"><a class="stretched" href="/about/">Prepare the next generations of cybersecurity talent.</a></h2>
@@ -85,7 +85,7 @@ wide: true
 </section>
 <section class="closing" aria-labelledby="closing-title">
   <div class="container closing-inner">
-    <h2 id="closing-title">Find your place in VISI.</h2>
+    <h2 id="closing-title">Ready to get involved?</h2>
     <div>
       <p>Meet the community and tell us what you’d like to build or learn.</p>
       <div class="btn-row"><a class="btn btn-accent" href="/support/?topic=membership"><span class="btn-label">Get involved</span>{% include arrow.html direction="right" icon_width=14 %}</a></div>

@@ -22,13 +22,13 @@ wide: true
 
 <section class="sheet">
   <div class="container">
-    <div class="split" aria-labelledby="about-mission-title">
+    <section class="split" aria-labelledby="about-mission-title">
       <h2 id="about-mission-title" class="statement">Our mission</h2>
       <div class="split-copy">
         <p class="statement-sm">Produce cybersecurity professionals and give back. Members take initiative through research, projects, conferences, and connections with other people in security.</p>
         <div class="btn-row"><a class="btn btn-white" href="/support/?topic=membership"><span class="btn-label">Contact VISI</span>{% include arrow.html direction="right" icon_width=14 %}</a></div>
       </div>
-    </div>
+    </section>
 
     <section class="panel" aria-labelledby="pillars-title">
       <h2 class="section-head" id="pillars-title">Our pillars</h2>

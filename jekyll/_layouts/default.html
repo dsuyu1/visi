@@ -25,6 +25,8 @@
 {% assign current_url = page.url | replace: "/index.html", "/" %}
 {%- comment -%} /support/ has a CSP whose form-action allows only visiutrgv.org and the intake Worker, so there the footer sign-up (which posts to the hub) is a link instead. {%- endcomment -%}
 {% assign on_support = false %}{% if current_url contains '/support/' %}{% assign on_support = true %}{% endif %}
+{%- comment -%} /newsletter/ has its own sign-up form, so the footer links to it instead of repeating it. {%- endcomment -%}
+{% assign footer_link = on_support %}{% if current_url == '/newsletter/' %}{% assign footer_link = true %}{% endif %}
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
@@ -58,9 +60,9 @@
       <details class="menu">
         <summary class="menu-toggle" aria-label="Menu">{% include icon.html name="menu" px=18 %}{% include icon.html name="close" px=18 %}</summary>
         <div class="menu-panel">
-          <nav aria-label="Sections">
+          <nav aria-label="Site menu">
             {% for item in site.data.navigation %}
-            {% if item.children %}{% for child in item.children %}<a class="menu-link"{% if current_url == child.url %} aria-current="page"{% endif %} href="{{ child.url }}">{{ child.label }}</a>{% endfor %}
+            {% if item.children %}<a class="menu-link"{% if current_url == item.url %} aria-current="page"{% endif %} href="{{ item.url }}">{{ item.label }}</a>{% for child in item.children %}<a class="menu-link"{% if current_url == child.url %} aria-current="page"{% endif %} href="{{ child.url }}">{{ child.label }}</a>{% endfor %}
             {% else %}<a class="menu-link"{% if current_url == item.url %} aria-current="page"{% endif %} href="{{ item.url }}">{{ item.label }}</a>{% endif %}
             {% endfor %}
           </nav>
@@ -109,6 +111,7 @@
           <ul>
             <li><a href="/about/">About</a></li>
             <li><a href="/events/">Events</a></li>
+            <li><a href="/resources/">Resources</a></li>
             <li><a href="/blog/">Blog</a></li>
             <li><a href="/research/">VISI Research</a></li>
             <li><a href="/our-work/">Our work</a></li>
@@ -132,11 +135,10 @@
         <div class="foot-subscribe" id="stay-in-the-loop">
           <h2>Stay in the loop</h2>
           <p>VISI Daily: the day's top security stories, CISA advisories and new research, every morning. Free.</p>
-          {% if on_support %}
+          {% if footer_link %}
           <a class="btn btn-accent" href="/newsletter/#subscribe"><span class="btn-label">Subscribe to VISI Daily</span></a>
           {% else %}
-          <form class="nl-form" action="{{ site.hub_url }}/newsletter/subscribe" method="post">
-            {% unless current_url == '/newsletter/' %}<p class="form-status" data-nl-status role="status" hidden></p>{% endunless %}
+          <form class="nl-form" data-turnstile-lazy action="{{ site.hub_url }}/newsletter/subscribe" method="post">
             <input type="hidden" name="list" value="daily">
             <div class="nl-row"><label class="nl-email"><span class="visually-hidden">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.org"></label><button class="btn btn-accent" type="submit"><span class="btn-label">Subscribe</span></button></div>
             <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
@@ -152,6 +154,5 @@
       </div>
     </div>
   </footer>
-  {% unless on_support or current_url == '/newsletter/' %}<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>{% endunless %}
 </body>
 </html>
