@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "IoC digest Dec. 16, 2026",
+    "summary": "Sources reported 7,934 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 16. DEVPOPPER, TxDataHiding and artex were the most common feed tags. 14 of the 25 highlighted indicators are on legitimate services (GitHub and GitLab). ARTEX and NemesIIS each appeared in 2 of today's threat reports; every other threat named appeared once. 2 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affects Microsoft .NET Framework. CISA added 2 entries to the catalog on Dec. 15, affecting Broadcom VMware vCenter Server and ONLYOFFICE Workspace.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-16.pdf",
+    "size_kb": 427,
+    "indicators": 7934,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-16.csv",
+    "csv_kb": 2664,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-16.stix.json",
+    "stix_kb": 5869,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-16.s1-1.csv",
+    "s1_kb": 976,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-16.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-16.s1-2.csv",
+        "kb": 655
+      }
+    ],
+    "exported": 7934,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-15",
     "title": "IoC digest Dec. 15, 2026",
     "summary": "Sources reported 6,432 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 15. DEVPOPPER, TxDataHiding and artex were the most common feed tags. Today's threat reports named AGINGFLY, Cairn and CamelSpy and 19 more, each in one report. 6 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affect Microsoft .NET Framework and CrushFTP.",
