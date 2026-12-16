@@ -1,40 +1,30 @@
-<section class="home-section hub-tools" aria-labelledby="tools-title">
-  <div class="wrap">
-    <div class="split">
-      <h2 id="tools-title">Apps &amp; Tools</h2>
+<section class="home-block" aria-labelledby="tools-title">
+  <div class="container">
+    <div class="block-head">
       <div>
-        <p class="lead">Through VISI Hub, students can connect to remote lab desktops, work with security data, and collaborate on projects using the tools below.</p>
-        <a class="text-link" href="{{ site.hub_url }}/">Explore tools in VISI Hub {% include arrow.html %}</a>
+        <h2 id="tools-title">Apps and tools</h2>
+        <p>Through VISI Hub, students can connect to remote lab desktops, work with security data, and collaborate on projects using the tools below.</p>
       </div>
+      <a class="btn btn-ghost" href="{{ site.hub_url }}/"><span class="btn-label">Explore tools in VISI Hub</span>{% include arrow.html direction="right" icon_width=14 %}</a>
     </div>
-    <dl class="tool-skills">
-      <div>
-        <dt>Detection and investigation</dt>
-        <dd>Write and tune detection rules, search logs in Splunk, and triage network alerts in EveBox.</dd>
+    <dl class="tiles tool-skills">
+      <div class="tile">
+        <dt class="tile-label">Detection and investigation</dt>
+        <dd class="tile-text">Write and tune detection rules, search logs in Splunk, and triage network alerts in EveBox.</dd>
       </div>
-      <div>
-        <dt>Monitoring and automation</dt>
-        <dd>Track lab metrics with Prometheus and Grafana, build workflows in n8n, and run repeatable tasks with Semaphore.</dd>
+      <div class="tile">
+        <dt class="tile-label">Monitoring and automation</dt>
+        <dd class="tile-text">Track lab metrics with Prometheus and Grafana, build workflows in n8n, and run repeatable tasks with Semaphore.</dd>
       </div>
-      <div>
-        <dt>Governance and teamwork</dt>
-        <dd>Practice documenting risks and controls in CISO Assistant. Track code changes in Git and share project notes in BookStack or Notion.</dd>
+      <div class="tile">
+        <dt class="tile-label">Governance and teamwork</dt>
+        <dd class="tile-text">Practice documenting risks and controls in CISO Assistant. Track code changes in Git and share project notes in BookStack or Notion.</dd>
       </div>
     </dl>
-    <label class="tool-ribbon-toggle">
-      <input type="checkbox" id="show-all-tools" aria-controls="tool-ribbon">
-      Show all tools
-    </label>
-  </div>
-  <div class="wrap tool-ribbon" id="tool-ribbon" role="region" aria-label="Tools available through VISI Hub">
-    <div class="tool-track">
-      {% for copy in (1..2) %}
-      <ul class="tool-list"{% unless forloop.first %} aria-hidden="true"{% endunless %}>
-        {% for tool in site.data.hub_tools %}
-        <li><span class="tool-icon{% if tool.monochrome %} tool-icon-monochrome{% endif %}"><img src="/assets/tools/{{ tool.icon | escape }}" width="32" height="32" alt="" decoding="async"></span>{{ tool.name | escape }}</li>
-        {% endfor %}
-      </ul>
+    <ul class="tool-list" aria-label="Tools available through VISI Hub">
+      {% for tool in site.data.hub_tools %}
+      <li><span class="tool-icon{% if tool.monochrome %} tool-icon-monochrome{% endif %}"><img src="/assets/tools/{{ tool.icon | escape }}" width="24" height="24" alt="" decoding="async" loading="lazy"></span>{{ tool.name | escape }}</li>
       {% endfor %}
-    </div>
+    </ul>
   </div>
 </section>
