@@ -3,7 +3,7 @@
   --post-prose: color-mix(in srgb, var(--ink) 79%, var(--page));
   overflow-wrap: anywhere;
 }
-.post-wrap { width: min(88rem, calc(100% - clamp(2rem, 7vw, 8rem))); margin-inline: auto; }
+.post-wrap { width: 100%; max-width: 1440px; padding-inline: var(--pad, 24px); margin-inline: auto; }
 .post-header { padding-block: clamp(1.5rem, 4vw, 3.75rem) 2rem; border-bottom: 1px solid var(--line); }
 .post-breadcrumb { margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
 .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }

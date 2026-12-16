@@ -3,17 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#1c1c1c">
   {% if page.permalink == '/threat-intelligence/' %}<link rel="alternate" type="application/atom+xml" title="VISI Threat Intelligence" href="/threat-intelligence/feed.xml">
   <script src="/assets/ti-archive.js" defer></script>{% endif %}
   <link rel="icon" href="/final_finished_visilogo.png">
-  <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="/assets/theme.js"></script>
+  <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
-  <script src="/assets/motion.js" defer></script>
+  <script src="/assets/site.js" defer></script>
   <script src="/assets/nav-menu.js" defer></script>
   {% if page.layout == 'post' %}
   <link rel="stylesheet" href="{{ '/assets/post.css' | relative_url }}">
@@ -23,78 +21,137 @@
   <link rel="stylesheet" href="/assets/author-card.css">
   <script src="/assets/author-card.js" defer></script>
   {% endif %}
-  {% if page.home_features %}
-  <script src="/assets/hero.js" defer></script>
-  <script src="/assets/hub-showcase.js" defer></script>
-  {% endif %}
 </head>
 {% assign current_url = page.url | replace: "/index.html", "/" %}
+{%- comment -%} /support/ has a CSP whose form-action allows only visiutrgv.org and the intake Worker, so there the footer sign-up (which posts to the hub) is a link instead. {%- endcomment -%}
+{% assign on_support = false %}{% if current_url contains '/support/' %}{% assign on_support = true %}{% endif %}
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="/">
-        <img src="/final_finished_visilogo.png" width="32" height="32" alt="VISI home">
-      </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <span class="nav-indicator" aria-hidden="true"></span>
-        {% for item in site.data.navigation %}
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/" aria-label="VISI home">{% include wordmark.html %}</a>
+      <nav class="toplinks" aria-label="Main navigation">
+        {% for item in site.data.navigation %}{% if item.url == '/' %}{% continue %}{% endif %}
         {% assign here = false %}{% if current_url == item.url or page.section == item.url %}{% assign here = true %}{% endif %}
         {% if item.children %}
         <div class="nav-menu" data-nav-menu>
-          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-{{ forloop.index }}"{% if here %} data-current{% endif %}>{{ item.label }}{% include icon.html name="chevron-down" px=16 class="nav-chevron" %}</button>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="nav-menu-{{ forloop.index }}"{% if here %} data-current{% endif %}>{{ item.label }}{% include icon.html name="chevron-down" px=14 class="nav-chevron" %}</button>
           <div class="nav-panel" id="nav-menu-{{ forloop.index }}" hidden>
             <ul>
               {% for child in item.children %}
-              <li><a href="{{ child.url }}"{% if current_url == child.url %} aria-current="page"{% endif %}><span class="nav-panel-icon">{% include icon.html name=child.icon %}</span><span class="nav-panel-copy"><strong>{{ child.label }}</strong><small>{{ child.text }}</small></span></a></li>
+              <li><a href="{{ child.url }}"{% if current_url == child.url %} aria-current="page"{% endif %}><span class="nav-panel-icon">{% include icon.html name=child.icon px=18 %}</span><span class="nav-panel-copy"><strong>{{ child.label }}</strong><small>{{ child.text }}</small></span></a></li>
               {% endfor %}
             </ul>
-            <a class="nav-panel-all" href="{{ item.url }}"{% if current_url == item.url %} aria-current="page"{% endif %}>{% include icon.html name="grid" px=16 %}All {{ item.label | downcase }}</a>
+            <a class="nav-panel-all" href="{{ item.url }}"{% if current_url == item.url %} aria-current="page"{% endif %}><span>All {{ item.label | downcase }}</span>{% include square-arrow.html %}</a>
           </div>
         </div>
         {% else %}
-        <a href="{{ item.url }}"{% if here %} aria-current="page" data-current{% endif %}>{{ item.label }}</a>
+        <a href="{{ item.url }}"{% if here %} aria-current="page"{% endif %}>{{ item.label }}</a>
         {% endif %}
         {% endfor %}
       </nav>
-      <div class="header-actions">
-        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch theme" hidden>{% include icon.html name="moon" class="moon" %}{% include icon.html name="sun" class="sun" %}</button>
-        <a class="button ghost small" href="{{ site.login_url }}">Login</a>
-        {% include round-link.html url="/support/" label="Contact" class="small" %}
+      <div class="topsocial">{% include social.html cls="sq-link" %}</div>
+      <div class="topactions">
+        <a class="btn btn-ghost btn-compact" href="{{ site.login_url }}"><span class="btn-label">Login</span></a>
+        <a class="btn btn-white btn-compact" href="/support/"><span class="btn-label">Contact</span>{% include arrow.html direction="right" icon_width=14 %}</a>
       </div>
+      <details class="menu">
+        <summary class="menu-toggle" aria-label="Menu">{% include icon.html name="menu" px=18 %}{% include icon.html name="close" px=18 %}</summary>
+        <div class="menu-panel">
+          <nav aria-label="Sections">
+            {% for item in site.data.navigation %}
+            {% if item.children %}{% for child in item.children %}<a class="menu-link"{% if current_url == child.url %} aria-current="page"{% endif %} href="{{ child.url }}">{{ child.label }}</a>{% endfor %}
+            {% else %}<a class="menu-link"{% if current_url == item.url %} aria-current="page"{% endif %} href="{{ item.url }}">{{ item.label }}</a>{% endif %}
+            {% endfor %}
+          </nav>
+          <nav class="menu-ext" aria-label="Account"><a class="menu-link" href="/support/">Contact</a><a class="menu-link" href="{{ site.login_url }}">Login</a><a class="menu-link" href="{{ site.hub_url }}/">VISI Hub</a></nav>
+          <div class="menu-social">{% include social.html cls="sq-link" %}</div>
+        </div>
+      </details>
     </div>
   </header>
 
-  <main id="main" tabindex="-1"{% if page.wide == nil and page.banner == nil %} class="wrap interior"{% endif %}>
+  <main id="main" tabindex="-1">
     {% if page.banner %}
-    <div class="wrap page">
-      <div class="page-head">
-        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">VISI</a><span aria-hidden="true">/</span>{% if page.parent %}<a href="{{ page.parent.url }}">{{ page.parent.title | escape }}</a><span aria-hidden="true">/</span>{% endif %}<span aria-current="page">{{ page.title | escape }}</span></nav>
-        <h1 id="page-title">{{ page.heading | default: page.title | escape }}</h1>
-        {% if page.intro %}<p class="lead">{{ page.intro | escape }}</p>{% endif %}
+    <section class="article-hero">
+      <div class="container">
+        <div class="article-hero-top">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">VISI</a><span aria-hidden="true">/</span>{% if page.parent %}<a href="{{ page.parent.url }}">{{ page.parent.title | escape }}</a><span aria-hidden="true">/</span>{% endif %}<span aria-current="page">{{ page.title | escape }}</span></nav>
+        </div>
+        <div class="article-hero-body">
+          <div class="article-hero-copy">
+            <h1 id="page-title">{{ page.heading | default: page.title | escape }}</h1>
+            {% if page.intro %}<p class="lede">{{ page.intro | escape }}</p>{% endif %}
+          </div>
+          <div class="article-hero-media"><div class="hero-art"><img src="{{ page.banner }}" alt="" fetchpriority="high"></div></div>
+        </div>
       </div>
-      <img class="page-banner" src="{{ page.banner }}" alt="" fetchpriority="high">
-      <div class="page-body">{{ content }}</div>
-    </div>
-    {% else %}
+      <div class="container">{% include strip.html %}</div>
+    </section>
+    <section class="sheet"><div class="container page-body">{{ content }}</div></section>
+    {% elsif page.wide %}
     {{ content }}
+    {% else %}
+    <section class="sheet sheet-plain"><div class="container page-body prose-page">{{ content }}</div></section>
     {% endif %}
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-content">
-      <div>
-        <a class="brand" href="/">
-          <img src="/final_finished_visilogo.png" width="28" height="28" alt="">
-          <span>VISI</span>
-        </a>
-        <p>{{ site.title }}<br>University of Texas Rio Grande Valley</p>
+  <footer class="site-foot">
+    <div class="container">
+      <div class="foot-cols">
+        <div class="foot-about">
+          <a class="brand" href="/" aria-label="VISI home">{% include wordmark.html %}</a>
+          <p>VISI, the Vaquero Information Security Initiative, is a student-led cybersecurity nonprofit in Texas. We help students build practical skills, find mentors and give back to the communities they come from.</p>
+          <a class="foot-mail" href="mailto:{{ site.support.fallback_email }}">{% include icon.html name="email" px=16 %}<span>{{ site.support.fallback_email }}</span></a>
+        </div>
+        <div class="foot-links">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/events/">Events</a></li>
+            <li><a href="/blog/">Blog</a></li>
+            <li><a href="/research/">VISI Research</a></li>
+            <li><a href="/our-work/">Our work</a></li>
+            <li><a href="/partners/">Partners</a></li>
+            <li><a href="/shop/">Shop</a></li>
+            <li><a href="{{ site.hub_url }}/">VISI Hub</a></li>
+          </ul>
+        </div>
+        <div class="foot-recent">
+          <h2>Recent posts</h2>
+          <ul>
+            {% for post in site.posts limit: 2 %}
+            <li><a href="{{ post.url }}">{{ post.title | escape }}</a><div class="meta"><span class="label">Blog</span><span class="meta-item">{{ post.date | date: "%b %-d, %Y" }}</span></div></li>
+            {% endfor %}
+            {% assign weekly = site.data.weekly_reports | first %}
+            {% if weekly %}<li><a href="/research/threat-intelligence/#weekly-reports">{{ weekly.title | escape }}</a><div class="meta"><span class="label">Weekly report</span><span class="meta-item">{{ weekly.date | date: "%b %-d, %Y" }}</span></div></li>{% endif %}
+            {% assign digest = site.data.ioc_digests | first %}
+            {% if digest %}<li><a href="/research/threat-intelligence/">{{ digest.title | escape }}</a><div class="meta"><span class="label">IoC digest</span><span class="meta-item">{{ digest.date | date: "%b %-d, %Y" }}</span></div></li>{% endif %}
+          </ul>
+        </div>
+        <div class="foot-subscribe" id="stay-in-the-loop">
+          <h2>Stay in the loop</h2>
+          <p>VISI Daily: the day's top security stories, CISA advisories and new research, every morning. Free.</p>
+          {% if on_support %}
+          <a class="btn btn-accent" href="/newsletter/#subscribe"><span class="btn-label">Subscribe to VISI Daily</span></a>
+          {% else %}
+          <form class="nl-form" action="{{ site.hub_url }}/newsletter/subscribe" method="post">
+            {% unless current_url == '/newsletter/' %}<p class="form-status" data-nl-status role="status" hidden></p>{% endunless %}
+            <input type="hidden" name="list" value="daily">
+            <div class="nl-row"><label class="nl-email"><span class="visually-hidden">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.org"></label><button class="btn btn-accent" type="submit"><span class="btn-label">Subscribe</span></button></div>
+            <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="cf-turnstile" data-sitekey="{{ site.support.turnstile_sitekey }}" data-action="newsletter-daily" data-theme="dark" data-appearance="interaction-only"></div>
+          </form>
+          {% endif %}
+          <p class="legal">We email you a link to confirm; nothing is sent until you click it. See our <a href="/privacy/">Privacy Notice</a> for how we use your address.</p>
+        </div>
       </div>
-      <div class="footer-group"><strong>Explore</strong><a href="/about/">About</a><a href="/events/">Events</a><a href="/blog/">Blog</a><a href="/our-work/">Our work</a><a href="/shop/">Shop</a></div>
-      <div class="footer-group"><strong>Get involved</strong><a href="/partners/">Partners</a><a href="/support/">Contact and support</a><a href="{{ site.login_url }}">Login</a></div>
-      <div class="footer-group"><strong>Find us online</strong>{% include social.html %}<a href="mailto:{{ site.support.fallback_email }}">{{ site.support.fallback_email }}</a></div>
+      <div class="foot-bottom">
+        <div class="foot-legal"><span>&copy;{{ site.time | date: '%Y' }} VISI, a Texas nonprofit</span><span>Edinburg, TX</span><a href="/support/">Contact and support</a><a href="{{ site.login_url }}">Login</a><a href="/privacy/">Privacy</a></div>
+        <div class="foot-social">{% include social.html cls="sq-link sq-lg" %}</div>
+      </div>
     </div>
-    <div class="wrap footer-bottom"><span>© {{ site.time | date: '%Y' }} {{ site.title }}</span><span><a href="/privacy/">Privacy</a></span><span>Edinburg, TX</span></div>
   </footer>
+  {% unless on_support or current_url == '/newsletter/' %}<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>{% endunless %}
 </body>
 </html>

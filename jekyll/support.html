@@ -5,7 +5,8 @@ banner: /assets/photos/laptop.webp
 heading: "How can we help?"
 intro: "Questions, partnerships, clinic requests, and range help all start here. Every request gets a ticket number and a reply by email."
 ---
-<form id="support-form" class="panel support-form" action="{{ site.support.intake_url }}" method="post" data-sent-url="/support/sent/" data-fallback-email="{{ site.support.fallback_email }}">
+<div class="form-layout">
+<form id="support-form" class="support-form" action="{{ site.support.intake_url }}" method="post" data-sent-url="/support/sent/" data-fallback-email="{{ site.support.fallback_email }}">
   <div class="support-fields">
     <label>What do you need help with?
       <select name="type" required>
@@ -76,15 +77,25 @@ intro: "Questions, partnerships, clinic requests, and range help all start here.
       <label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
     </div>
 
-    <div class="cf-turnstile" data-sitekey="{{ site.support.turnstile_sitekey }}" data-action="support" data-theme="auto"></div>
+    <div class="cf-turnstile" data-sitekey="{{ site.support.turnstile_sitekey }}" data-action="support" data-theme="dark"></div>
 
     <p class="form-status" role="status" aria-live="polite" hidden></p>
     <noscript><p class="form-status">This form needs JavaScript for its spam check. You can also <a href="mailto:{{ site.support.fallback_email }}">email the VISI team</a>.</p></noscript>
 
-    <button class="button support-submit" type="submit"><span>Send request</span>{% include arrow.html %}</button>
+    <button class="button support-submit" type="submit"><span>Send request</span>{% include arrow.html direction="right" icon_width=14 %}</button>
     <p class="field-note">We reply within {{ site.support.response_goal }}. Replies come by email from Jira Service Management, and you can track the request at the <a href="{{ site.support.portal_url }}">VISI help center</a>.</p>
   </div>
 </form>
+
+<aside class="form-side" aria-label="About your request">
+  <dl class="facts-list">
+    <div><dt>Reply within</dt><dd>{{ site.support.response_goal }}</dd></div>
+    <div><dt>Track a request</dt><dd><a class="text-link" href="{{ site.support.portal_url }}">VISI help center</a></dd></div>
+    <div><dt>Email</dt><dd><a class="text-link" href="mailto:{{ site.support.fallback_email }}">{{ site.support.fallback_email }}</a></dd></div>
+    <div><dt>Security reports</dt><dd>Choose the security option above. Please test only systems VISI owns.</dd></div>
+  </dl>
+</aside>
+</div>
 
 <script src="/assets/support.js" defer></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>

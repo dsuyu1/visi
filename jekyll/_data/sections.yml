@@ -1,0 +1,17 @@
+# The section strip under each hero (see _includes/strip.html).
+- label: About
+  url: /about/
+- label: Events
+  url: /events/
+- label: Blog
+  url: /blog/
+- label: VISI Daily
+  url: /newsletter/
+- label: Research
+  url: /research/
+- label: Our work
+  url: /our-work/
+- label: Partners
+  url: /partners/
+- label: VISI Hub
+  hub_path: /

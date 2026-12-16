@@ -15,8 +15,8 @@ description: "VISI Daily: a free morning email with the day's top security stori
     <div class="support-fields">
       <label>Email<input name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.org"></label>
       <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
-      <div class="cf-turnstile" data-sitekey="{{ site.support.turnstile_sitekey }}" data-action="newsletter-daily" data-theme="auto"></div>
-      <button class="button support-submit" type="submit">Subscribe {% include arrow.html %}</button>
+      <div class="cf-turnstile" data-sitekey="{{ site.support.turnstile_sitekey }}" data-action="newsletter-daily" data-theme="dark"></div>
+      <button class="button support-submit" type="submit"><span>Subscribe</span>{% include arrow.html direction="right" icon_width=14 %}</button>
     </div>
     <p class="field-note">We email you a link to confirm. Nothing is sent until you click it.</p>
   </form>

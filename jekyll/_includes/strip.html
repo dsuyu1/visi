@@ -1,0 +1,8 @@
+{%- comment -%}The section strip under a hero: a bordered cell per section, label underlined, a small arrow square (as on VISI Research).{%- endcomment -%}
+{%- assign strip_here = page.url | replace: "/index.html", "/" -%}
+<nav class="strip-wrap" aria-label="Sections"><ul class="strip">
+{%- for s in site.data.sections -%}
+{%- assign s_url = s.url -%}{%- if s.hub_path -%}{%- assign s_url = site.hub_url | append: s.hub_path -%}{%- endif -%}
+<li class="strip-item"><a class="strip-link"{% if s.url and strip_here == s.url or s.url and page.section == s.url %} aria-current="page"{% endif %} href="{{ s_url }}"><span class="strip-label">{{ s.label }}</span>{% include square-arrow.html %}</a></li>
+{%- endfor -%}
+</ul></nav>
