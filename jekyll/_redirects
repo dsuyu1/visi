@@ -3,3 +3,5 @@
 /contact/ /support/ 301
 /login https://hub.visiutrgv.org/auth/login 302
 /login/ https://hub.visiutrgv.org/auth/login 302
+/threat-intelligence /research/threat-intelligence/ 301
+/threat-intelligence/ /research/threat-intelligence/ 301

@@ -11,7 +11,7 @@ _Last updated December 9, 2026._
 
 ## The IoC digest and VISI Daily emails
 
-When you sign up for the IoC digest on the [Threat Intelligence page](/threat-intelligence/) or for [VISI Daily](/newsletter/), we keep:
+When you sign up for the IoC digest on the [Threat Intelligence page](/research/threat-intelligence/) or for [VISI Daily](/newsletter/), we keep:
 
 - your email address
 - when you signed up and confirmed
