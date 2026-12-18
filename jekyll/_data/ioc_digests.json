@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "IoC digest Dec. 18, 2026",
+    "summary": "Sources reported 8,544 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 18. DEVPOPPER, TxDataHiding and artex were the most common feed tags. 4 of the 25 highlighted indicators are on legitimate services (GitHub). WhiteArmor appeared in 2 of today's threat reports; every other threat named appeared once. 6 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 10, affects Meta React Server Components. CISA added 3 entries to the catalog on Dec. 17, affecting Ping Identity PingAM, Barracuda Networks Email Security Gateway (ESG) and Drupal Core.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-18.pdf",
+    "size_kb": 431,
+    "indicators": 8544,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-18.csv",
+    "csv_kb": 2573,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-18.stix.json",
+    "stix_kb": 5964,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-18.s1-1.csv",
+    "s1_kb": 976,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-18.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-18.s1-2.csv",
+        "kb": 652
+      }
+    ],
+    "exported": 8544,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-17",
     "title": "IoC digest Dec. 17, 2026",
     "summary": "Sources reported 7,598 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 17. DEVPOPPER, TxDataHiding and artex were the most common feed tags. 11 of the 25 highlighted indicators are on legitimate services (GitHub and GitLab). Today's threat reports named AdaptixC2, asyn-scan and AsyncRAT and 14 more, each in one report. 2 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 10, affects Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software. CISA added 22 entries to the catalog on Dec. 16, affecting Zyxel Multiple Firewalls, Apple Multiple Products, Apple Multiple Products, Apache Tomcat, Liferay Portal and DXP, Google Chromium, Argo Project Argo CD, Apache HTTP Server, Vercel Next.js, Grafana, Liferay Portal and DXP, Liferay Portal and DXP, ADOdb, Adobe Experience Manager, SAP NetWeaver AS ABAP and ABAP Platform, Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software, Fortinet FortiWeb, Microsoft Windows, F5 BIG-IP, Veeam Service Provider Console, Veeam Service Provider Console and Claris FileMaker Server.",
