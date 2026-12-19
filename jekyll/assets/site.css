@@ -367,15 +367,15 @@ main:focus { outline: none; }
 .support-fields { display: grid; gap: 18px; align-self: stretch; }
 .support-fields label { display: grid; gap: 8px; color: #fff; font-size: 14px; }
 .support-fields small { color: var(--text-3); font-size: 12px; }
-.support-fields input, .support-fields select, .support-fields textarea, .nl-email input {
+.support-fields input, .support-fields select, .support-fields textarea, .nl-email input, .nl-filters input, .nl-filters select {
   width: 100%; min-height: 48px; padding: 12px 14px; border-radius: 8px; border: 1px solid #76788f;
   background: var(--field); color: #fff; font: 400 16px/1.3 var(--font);
 }
-.support-fields select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px; }
-.support-fields select option { background: var(--bg-2); color: #fff; }
+.support-fields select, .nl-filters select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px; }
+.support-fields select option, .nl-filters select option { background: var(--bg-2); color: #fff; }
 .support-fields textarea { resize: vertical; min-height: 7rem; }
-.support-fields ::placeholder, .nl-email input::placeholder { color: var(--text-3); }
-.support-fields :is(input, select, textarea):focus, .nl-email input:focus { outline: none; border-color: var(--accent); }
+.support-fields ::placeholder, .nl-email input::placeholder, .nl-filters ::placeholder { color: var(--text-3); }
+.support-fields :is(input, select, textarea):focus, .nl-email input:focus, .nl-filters :is(input, select):focus { outline: none; border-color: var(--accent); }
 .field-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .field-group { display: grid; gap: 18px; }
 .field-note { font-size: 13px; line-height: 1.5; color: var(--text-3); }
@@ -513,7 +513,13 @@ main:focus { outline: none; }
 @media (max-width: 1023px) { .form-layout { grid-template-columns: minmax(0, 1fr); } }
 
 /* VISI Daily issues on /newsletter/ (assets/nl-issues.js) */
-.event-section > [data-nl-count] { margin: -12px 0 16px; }
+.nl-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.nl-filters[hidden] { display: none; }
+.nl-filters label { display: block; }
+.nl-search { position: relative; flex: 1 1 280px; }
+.nl-search svg { position: absolute; top: 50%; left: 14px; transform: translateY(-50%); color: var(--text-3); pointer-events: none; }
+.nl-search input { padding-left: 40px; }
+.event-section > [data-nl-count] { margin: 0 0 16px; }
 .event-section > [data-nl-more] { margin-top: 24px; }
 .nl-issue { display: flex; flex-direction: column; gap: 12px; padding-top: 8px; max-width: 760px; }
 .nl-issue h4 { font-size: 16px; font-weight: 600; margin-top: 12px; }
