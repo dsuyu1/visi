@@ -1,0 +1,32 @@
+{
+  "generated": "2026-12-19T20:33:57Z",
+  "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
+  "totals": {
+    "detonations": 1,
+    "families": 1,
+    "contained": 1
+  },
+  "weeks": [
+    {
+      "week": "2026-12-21",
+      "from": "2026-12-15",
+      "detonations": 1,
+      "linux": 1,
+      "windows": 0,
+      "contained": 1,
+      "families": [
+        {
+          "name": "VShell",
+          "count": 1
+        }
+      ],
+      "techniques": [],
+      "file_types": [
+        {
+          "type": "elf",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
