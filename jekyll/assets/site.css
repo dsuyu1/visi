@@ -511,3 +511,13 @@ main:focus { outline: none; }
 .facts-list dt { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
 .facts-list dd { margin: 8px 0 0; color: #fff; font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
 @media (max-width: 1023px) { .form-layout { grid-template-columns: minmax(0, 1fr); } }
+
+/* VISI Daily issues on /newsletter/ (assets/nl-issues.js) */
+.event-section > [data-nl-count] { margin: -12px 0 16px; }
+.event-section > [data-nl-more] { margin-top: 24px; }
+.nl-issue { display: flex; flex-direction: column; gap: 12px; padding-top: 8px; max-width: 760px; }
+.nl-issue h4 { font-size: 16px; font-weight: 600; margin-top: 12px; }
+.nl-issue ol, .nl-issue ul { display: flex; flex-direction: column; gap: 14px; padding-left: 22px; }
+.nl-issue li { padding-left: 4px; }
+.nl-issue li > .meta { margin-top: 4px; letter-spacing: 0; text-transform: none; }
+.nl-issue li > p:not(.meta) { margin-top: 4px; font-size: 15px; line-height: 1.55; color: var(--text-2); }
