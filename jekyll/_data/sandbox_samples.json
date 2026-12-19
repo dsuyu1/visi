@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T20:55:21Z",
+  "generated": "2026-12-19T21:58:36Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -41,12 +41,8 @@
       },
       "files": {
         "dropped": [],
-        "written": [
-          "/run/udev/queue"
-        ],
-        "deleted": [
-          "/run/udev/queue"
-        ]
+        "written": [],
+        "deleted": []
       },
       "registry_written": [],
       "mutexes": [],
