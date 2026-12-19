@@ -90,7 +90,9 @@ main:focus { outline: none; }
 
 /* ---------------------------------------------------------------- top bar */
 .topbar { position: sticky; top: 0; z-index: 20; background: var(--bg); border-bottom: 1px solid var(--line); }
-.topbar-inner { display: flex; align-items: center; gap: 28px; padding-top: 24px; padding-bottom: 24px; }
+/* Same bar height as VISI Research's at every width: 97px, 105px under
+   1280px, 65px under 1024px (inner box plus the 1px border). */
+.topbar-inner { display: flex; align-items: center; gap: 28px; min-height: 96px; padding-top: 0; padding-bottom: 0; }
 .brand { display: inline-flex; text-decoration: none; margin-right: auto; }
 .wordmark { display: inline-flex; align-items: center; gap: 10px; height: 32px; }
 .wordmark img { width: 32px; height: 32px; }
@@ -105,8 +107,8 @@ main:focus { outline: none; }
 .nav-chevron { transition: transform 0.15s; }
 .nav-trigger[aria-expanded="true"] .nav-chevron { transform: rotate(180deg); }
 .nav-menu { position: relative; }
-.nav-panel { position: absolute; top: calc(100% + 18px); left: 50%; z-index: 30; width: 360px; transform: translateX(-50%); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
-.nav-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -20px; height: 20px; }
+.nav-panel { position: absolute; top: calc(100% + 25px); left: 50%; z-index: 30; width: 360px; transform: translateX(-50%); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+.nav-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -26px; height: 26px; }
 .nav-panel ul { list-style: none; margin: 0; padding: 0; }
 .nav-panel li a { display: flex; gap: 14px; align-items: flex-start; padding: 12px; border-radius: 6px; color: #fff; text-decoration: none; transition: background 0.15s; }
 .nav-panel li a:hover, .nav-panel li a[aria-current] { background: var(--hover); }
@@ -127,7 +129,7 @@ main:focus { outline: none; }
 .menu-toggle::-webkit-details-marker { display: none; }
 .menu-toggle .icon:last-child, .menu[open] .menu-toggle .icon:first-child { display: none; }
 .menu[open] .menu-toggle .icon:last-child { display: block; }
-.menu-panel { position: fixed; inset: 89px 0 0; z-index: 25; background: var(--bg); overflow-y: auto; border-top: 1px solid var(--line); display: flex; flex-direction: column; }
+.menu-panel { position: fixed; inset: 105px 0 0; z-index: 25; background: var(--bg); overflow-y: auto; border-top: 1px solid var(--line); display: flex; flex-direction: column; }
 .menu-link { display: block; padding: 16px 24px; color: #fff; font-size: 24px; line-height: 1.1; text-decoration: none; border-bottom: 1px solid var(--line-soft); }
 .menu-link[aria-current] { color: var(--accent); }
 .menu-ext .menu-link { font-size: 18px; color: var(--text-2); }
@@ -416,6 +418,7 @@ main:focus { outline: none; }
 /* VISI Research's (and SentinelLabs') breakpoints: 1279, 1023, 767. */
 @media (max-width: 1279px) {
   :root { --pad: 40px; }
+  .topbar-inner { min-height: 104px; }
   .toplinks, .topsocial, .topactions { display: none; }
   .menu { display: block; }
   .hero { padding-top: 112px; }
@@ -430,7 +433,7 @@ main:focus { outline: none; }
 }
 
 @media (max-width: 1023px) {
-  .topbar-inner { padding-top: 12px; padding-bottom: 12px; }
+  .topbar-inner { min-height: 64px; }
   .menu-panel { inset: 65px 0 0; }
   .hero { padding-top: 88px; }
   .hero h1, .closing h2 { font-size: 40px; }
