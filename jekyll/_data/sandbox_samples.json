@@ -1,0 +1,59 @@
+{
+  "generated": "2026-12-19T20:55:21Z",
+  "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
+  "samples": [
+    {
+      "sha256": "35f0b7ca6cf1ec5e98eae0041f81a63fb724e23347133c87cd5ec1184c06fc6e",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-19",
+      "runs": 1,
+      "family": "VShell",
+      "verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [
+          "202.79.169.158"
+        ],
+        "domains": [],
+        "urls": [
+          "http://202.79.169.158:8084/?a=l64&h=202.79.169.158&t=ws_&p=8084"
+        ],
+        "contacted": [
+          "202.79.169.158:8084"
+        ],
+        "http": [
+          {
+            "method": "GET",
+            "host": "202.79.169.158:8084",
+            "uri": "/?a=l64&h=202.79.169.158&t=ws_&p=8084"
+          }
+        ],
+        "dns": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [
+          "/run/udev/queue"
+        ],
+        "deleted": [
+          "/run/udev/queue"
+        ]
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "<sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/35f0b7ca6cf1ec5e98eae0041f81a63fb724e23347133c87cd5ec1184c06fc6e/"
+    }
+  ]
+}
