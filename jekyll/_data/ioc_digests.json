@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "IoC digest Dec. 20, 2026",
+    "summary": "Sources reported 11,819 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 20. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 12 of the 25 highlighted indicators are on legitimate services (GitHub).",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-20.pdf",
+    "size_kb": 56,
+    "indicators": 11819,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-20.csv",
+    "csv_kb": 3654,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-20.stix.json",
+    "stix_kb": 8377,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-20.s1-1.csv",
+    "s1_kb": 976,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-20.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-20.s1-2.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-20.s1-3.csv",
+        "kb": 341
+      }
+    ],
+    "exported": 11819,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-19",
     "title": "IoC digest Dec. 19, 2026",
     "summary": "Sources reported 9,290 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 19. DEVPOPPER, TxDataHiding and polinrider were the most common feed tags. 8 of the 25 highlighted indicators are on legitimate services (GitHub, Cloudflare and Dropbox). CISA added 10 entries to the catalog on Dec. 18, affecting Mitel MiCollab, Mitel MiCollab, Mitel MiCollab and MiVoice, Mitel MiCollab, Mitel MiCollab, Acronis Backup, Acronis Backup, Mitel MiCollab, Mitel MiCollab and Mitel MiCollab.",
