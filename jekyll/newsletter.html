@@ -9,6 +9,16 @@ description: "VISI Daily: a free morning email with the day's top security stori
 ---
 <section class="event-section" aria-labelledby="issues-title" id="issues">
   <h2 id="issues-title">Issues</h2>
+  <form class="nl-filters" data-nl-filters role="search" hidden>
+    <label class="nl-search"><span class="sr-only">Search the issues</span>{% include icon.html name="search" %}<input name="q" type="search" placeholder="Search, e.g. ransomware, Cisco, Dec 16" autocomplete="off"></label>
+    <label><span class="sr-only">Section</span><select name="section">
+      <option value="">All sections</option>
+      <option value="top">Top stories</option>
+      <option value="advisories">Advisories</option>
+      <option value="research">From the labs</option>
+    </select></label>
+    <label><span class="sr-only">Month</span><select name="month"><option value="">All months</option></select></label>
+  </form>
   <p class="meta" data-nl-count hidden></p>
   <div class="event-list" data-nl-issues data-hub="{{ site.hub_url }}"></div>
   <p class="empty" data-nl-empty><span data-nl-loading>Loading issues…</span> <noscript>Every issue is also on <a class="text-link" href="{{ site.hub_url }}/newsletter/archive">VISI Hub</a>.</noscript></p>
