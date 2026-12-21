@@ -1,19 +1,19 @@
 {
-  "generated": "2026-12-21T15:40:08Z",
+  "generated": "2026-12-21T21:40:03Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 14,
+    "detonations": 15,
     "families": 9,
-    "contained": 14
+    "contained": 15
   },
   "weeks": [
     {
       "week": "2026-12-21",
       "from": "2026-12-15",
-      "detonations": 14,
+      "detonations": 15,
       "linux": 8,
-      "windows": 6,
-      "contained": 14,
+      "windows": 7,
+      "contained": 15,
       "families": [
         {
           "name": "CobaltStrike",
@@ -32,6 +32,10 @@
           "count": 2
         },
         {
+          "name": "Remus",
+          "count": 2
+        },
+        {
           "name": "VShell",
           "count": 2
         },
@@ -46,10 +50,6 @@
         {
           "name": "Panchan",
           "count": 1
-        },
-        {
-          "name": "Remus",
-          "count": 1
         }
       ],
       "techniques": [],
@@ -60,7 +60,7 @@
         },
         {
           "type": "exe",
-          "count": 5
+          "count": 6
         },
         {
           "type": "js",
