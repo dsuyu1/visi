@@ -1,7 +1,46 @@
 {
-  "generated": "2026-12-21T03:40:09Z",
+  "generated": "2026-12-21T15:40:09Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-21",
+      "runs": 1,
+      "family": "Akira",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/bin/sh <sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42/"
+    },
     {
       "sha256": "a64fa8fd3a6e0639f7e091d412bf8da98bd5d037d757d144bea5d7a773431cd5",
       "md5": "",
