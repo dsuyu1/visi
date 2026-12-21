@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Weekly threat report, Dec. 15 to 21, 2026",
+    "summary": "Sources reported 59,230 indicators with a VISI score of 55 or more in the seven days ending at 7:00 a.m. Central on Dec. 21, down 7% from the week before. Each counts once: 15 appeared on more than one day and keep their highest score. DEVPOPPER, TxDataHiding and polinrider were the most common malware families. CISA added 37 vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting ADOdb, SAP NetWeaver AS ABAP and ABAP Platform, Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software, Mitel MiCollab and MiVoice and others. Cobalt Strike - S0154 was the malware most named in the week's threat reports.",
+    "pdf": "/assets/threat-intel/weekly-2026-12-21.pdf",
+    "size_kb": 101,
+    "zip": "/assets/threat-intel/weekly-2026-12-21-iocs.zip",
+    "zip_kb": 8896,
+    "indicators": 59230,
+    "files": [
+      "CSV",
+      "STIX 2.1",
+      "SentinelOne"
+    ],
+    "score_version": "2",
+    "selection": "visi55"
+  },
+  {
     "date": "2026-12-14",
     "title": "Weekly threat report, Dec. 8 to 14, 2026",
     "summary": "Sources reported 63,515 indicators with a VISI score of 55 or more in the seven days ending at 7:00 a.m. Central on Dec. 14. DEVPOPPER, TxDataHiding and Mozi were the most common malware families. CISA added 12 vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting Microsoft .NET Framework, Vite, Fortinet FortiAnalyzer and FortiManager, F5 BIG-IP APM and others. win.xmrig was the malware most named in the week's threat reports.",
