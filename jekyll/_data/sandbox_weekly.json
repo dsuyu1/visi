@@ -1,12 +1,33 @@
 {
-  "generated": "2026-12-22T03:40:16Z",
+  "generated": "2026-12-22T15:40:17Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 22,
-    "families": 11,
-    "contained": 22
+    "detonations": 23,
+    "families": 12,
+    "contained": 23
   },
   "weeks": [
+    {
+      "week": "2026-12-28",
+      "from": "2026-12-22",
+      "detonations": 1,
+      "linux": 0,
+      "windows": 1,
+      "contained": 1,
+      "families": [
+        {
+          "name": "WARDENStealer",
+          "count": 1
+        }
+      ],
+      "techniques": [],
+      "file_types": [
+        {
+          "type": "exe",
+          "count": 1
+        }
+      ]
+    },
     {
       "week": "2026-12-21",
       "from": "2026-12-15",
