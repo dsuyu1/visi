@@ -1,26 +1,30 @@
 {
-  "generated": "2026-12-21T21:40:03Z",
+  "generated": "2026-12-22T03:40:16Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 15,
-    "families": 9,
-    "contained": 15
+    "detonations": 22,
+    "families": 11,
+    "contained": 22
   },
   "weeks": [
     {
       "week": "2026-12-21",
       "from": "2026-12-15",
-      "detonations": 15,
+      "detonations": 22,
       "linux": 8,
-      "windows": 7,
-      "contained": 15,
+      "windows": 14,
+      "contained": 22,
       "families": [
         {
-          "name": "CobaltStrike",
-          "count": 2
+          "name": "DarkComet",
+          "count": 4
         },
         {
-          "name": "DarkComet",
+          "name": "CobaltStrike",
+          "count": 3
+        },
+        {
+          "name": "BlackfishSecurity",
           "count": 2
         },
         {
@@ -40,11 +44,15 @@
           "count": 2
         },
         {
+          "name": "Vidar",
+          "count": 2
+        },
+        {
           "name": "Akira",
           "count": 1
         },
         {
-          "name": "BlackfishSecurity",
+          "name": "CobaltStrikeBeacon",
           "count": 1
         },
         {
@@ -55,16 +63,16 @@
       "techniques": [],
       "file_types": [
         {
+          "type": "exe",
+          "count": 12
+        },
+        {
           "type": "elf",
           "count": 8
         },
         {
-          "type": "exe",
-          "count": 6
-        },
-        {
           "type": "js",
-          "count": 1
+          "count": 2
         }
       ]
     }
