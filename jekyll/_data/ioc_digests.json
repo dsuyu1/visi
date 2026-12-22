@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "IoC digest Dec. 22, 2026",
+    "summary": "Sources reported 5,870 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 22. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 11 of the 25 highlighted indicators are on legitimate services (GitHub and Cloudflare). Today's threat reports named cry_advanced.dll, CryBound and CryRaster and 5 more, each in one report. 7 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affect PHPUnit, Dasan Gigabit Passive Optical Network (GPON) Routers, Laravel Ignition, Microsoft .NET Framework and Dasan Gigabit Passive Optical Network (GPON) Routers.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-22.pdf",
+    "size_kb": 425,
+    "indicators": 5870,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-22.csv",
+    "csv_kb": 1983,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-22.stix.json",
+    "stix_kb": 4349,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-22.s1-1.csv",
+    "s1_kb": 976,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-22.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-22.s1-2.csv",
+        "kb": 243
+      }
+    ],
+    "exported": 5870,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-21",
     "title": "IoC digest Dec. 21, 2026",
     "summary": "Sources reported 7,628 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 21. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 5 of the 25 highlighted indicators are on legitimate services (GitHub). Today's threat reports named DotNetAgent, FileEncryptor20 and InterlockRAT and 5 more, each in one report. 1 CVE in today's reports is in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affects Microsoft .NET Framework.",
