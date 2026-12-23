@@ -1,7 +1,301 @@
 {
-  "generated": "2026-12-22T15:40:18Z",
+  "generated": "2026-12-23T13:40:06Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "ee149a058f0bfc8c926888de0c80efe6ce600138437f60b26ef5ea8aa46de0d7",
+      "md5": "59df1161715e21d23e50d1c935c62844",
+      "sha1": "4e31c616f876f79d8b6e6e89ff50dd2a883be776",
+      "file_type": "exe",
+      "size": 4325376,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-23",
+      "runs": 1,
+      "family": "NemesIISAutohunt",
+      "verdict": "malicious",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "malscore": 9,
+      "contained": true,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "dead_connect",
+          "description": "Attempts to connect to a dead IP:Port (1 unique times)",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "language_check_registry",
+          "description": "Checks system language via registry key (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "registers_vectored_exception_handler",
+          "description": "Registers a vectored exception handler (VEH), possibly to hijack execution flow",
+          "severity": 2
+        },
+        {
+          "name": "pe_writable_executable_section",
+          "description": "A PE section has both write and execute permissions (W+X), indicating a self-modifying stub or in-place unpacker",
+          "severity": 2
+        },
+        {
+          "name": "packer_unknown_pe_section_name",
+          "description": "The binary contains an unknown PE section name indicative of packing",
+          "severity": 2
+        },
+        {
+          "name": "packer_entropy",
+          "description": "The binary likely contains encrypted or compressed data",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "antidebug_ntsetinformationthread",
+          "description": "NtSetInformationThread: attempt to hide thread from debugger",
+          "severity": 2
+        },
+        {
+          "name": "injection_rwx",
+          "description": "Creates RWX memory",
+          "severity": 2
+        },
+        {
+          "name": "antidebug_windows",
+          "description": "Checks for the presence of known windows from debuggers and forensic tools",
+          "severity": 3
+        },
+        {
+          "name": "hardware_id_profiling",
+          "description": "Queries the Volume Serial Number or Physical Hardware ID, possibly for anti-sandbox, <user> profiling or environmental keying",
+          "severity": 3
+        },
+        {
+          "name": "suspicious_iocontrol_codes",
+          "description": "Uses suspicious IO control codes, indicative of disk enumeration or a bootkit/wiper",
+          "severity": 3
+        },
+        {
+          "name": "exception_driven_execution",
+          "description": "Registered a Vectored Exception Handler (VEH) and intentionally triggered exceptions or manipulated thread contexts. May be used to hijack the OS error dispatcher to execute a payload or shellcode",
+          "severity": 3
+        },
+        {
+          "name": "procmem_yara",
+          "description": "Yara detections observed in process dumps, payloads or dropped files",
+          "severity": 3
+        },
+        {
+          "name": "static_pe_anomaly",
+          "description": "Anomalous binary characteristics",
+          "severity": 3
+        },
+        {
+          "name": "antivm_generic_bios",
+          "description": "Checks the version of Bios, possibly for anti-virtualization",
+          "severity": 3
+        },
+        {
+          "name": "antivm_generic_disk",
+          "description": "Queries information on disks, possibly for anti-virtualization",
+          "severity": 3
+        },
+        {
+          "name": "enumerates_physical_drives",
+          "description": "Enumerates physical drives",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [
+          "www.ipdeny.com"
+        ],
+        "urls": [],
+        "contacted": [],
+        "http": [
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/ca.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/ch.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/jp.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/pr.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/se.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/ie.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/pl.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/qa.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/cn.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/fi.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/cz.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/kw.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/fr.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/de.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/kz.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/mu.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/kh.zone"
+          },
+          {
+            "method": "GET",
+            "host": "www.ipdeny.com",
+            "uri": "/ipblocks/data/countries/sa.zone"
+          }
+        ],
+        "dns": [
+          {
+            "type": "A",
+            "request": "www.ipdeny.com"
+          }
+        ]
+      },
+      "files": {
+        "dropped": [
+          {
+            "sha256": "21ecea40947859a42c595e9f84979ee53265f7bf77fed09379a4838588405ff5",
+            "name": "run.log",
+            "type": "ASCII text, with CRLF line terminators",
+            "size": 518902
+          },
+          {
+            "sha256": "78e0568cd5baeccd8e477f5a83d3ced0ba375170776ccb752dac950282c760bb",
+            "name": "mntemp",
+            "type": "Non-ISO extended-ASCII text, with no line terminators",
+            "size": 16
+          }
+        ],
+        "written": [
+          "\\??\\PhysicalDrive0",
+          "\\??\\PhysicalDrive1",
+          "C:\\ProgramData\\mntemp",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\run.log"
+        ],
+        "deleted": [
+          "C:\\Users\\<user>\\AppData\\Roaming\\RestartApp.exe"
+        ]
+      },
+      "registry_written": [],
+      "mutexes": [
+        "Local\\SM0:8424:304:WilStaging_02"
+      ],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\ee149a058f0bfc8c9268.exe\""
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/ee149a058f0bfc8c926888de0c80efe6ce600138437f60b26ef5ea8aa46de0d7/"
+    },
+    {
+      "sha256": "84aa683bdb6cfb314958572e98adb9e40e1415f30cbe4876c0d78d78b26f832e",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-23",
+      "runs": 1,
+      "family": "CoinMiner",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/bin/sh <sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/84aa683bdb6cfb314958572e98adb9e40e1415f30cbe4876c0d78d78b26f832e/"
+    },
     {
       "sha256": "7488801d785f31a0f5e5a42382d48a73d87c350ec15ea7e007890227f5d885ba",
       "md5": "308e75a8d080747a085f9c62868ad37a",
