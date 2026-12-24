@@ -1,5 +1,51 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "IoC digest Dec. 24, 2026",
+    "summary": "Sources reported 22,888 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 24. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 6 of the 25 highlighted indicators are on legitimate services (GitHub and Cloudflare). Today's threat reports named ARTEX, Cairn and Coruna and 14 more, each in one report. CISA added 4 entries to the catalog on Dec. 23, affecting Six Apart Movable Type, Six Apart Movable Type, Quantum CatDV and Quantum CatDV.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-24.pdf",
+    "size_kb": 424,
+    "indicators": 22888,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-24.csv",
+    "csv_kb": 8183,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-24.stix.json",
+    "stix_kb": 17561,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-24.s1-1.csv",
+    "s1_kb": 977,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-24.s1-1.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-24.s1-2.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-24.s1-3.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-24.s1-4.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-24.s1-5.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-24.s1-6.csv",
+        "kb": 73
+      }
+    ],
+    "exported": 22888,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-23",
     "title": "IoC digest Dec. 23, 2026",
     "summary": "Sources reported 9,137 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 23. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 9 of the 25 highlighted indicators are on legitimate services (GitHub, Cloudflare and Discord). Today's threat reports named adbloader, CcrtcClient and ChatSDK and 6 more, each in one report. CISA added 2 entries to the catalog on Dec. 22, affecting ServiceNow AI Platform and Apple iOS and iPadOS.",
