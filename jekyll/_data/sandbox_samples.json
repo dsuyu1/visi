@@ -1,7 +1,275 @@
 {
-  "generated": "2026-12-23T13:40:06Z",
+  "generated": "2026-12-24T01:40:04Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-23",
+      "runs": 1,
+      "family": "Akira",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [
+          "<sample>"
+        ],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
+        "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
+        "/bin/sh /usr/bin/lsb_release -i",
+        "sh -c lsb_release -i 2&gt;/dev/null",
+        "getopt --name lsb_release -o hvidrcas -l help,version,id,description,release,codename,all,short -- -i",
+        "tr [:lower:] [:upper:]",
+        "cut -c1",
+        "cut -c2-",
+        "tr [:upper:] [:lower:]",
+        "sh -c vmware -v 2&gt;/dev/null",
+        "sh -c lsof 2&gt;/dev/null | awk '{print $5}' | grep -v '^/bin\\|^/sbin\\|^/dev\\|^/lib64\\|^/lib\\|^pipe\\|^/usr/lib64\\|^/usr/lib\\|^/var\\|^/usr/sbin'",
+        "awk {print $5}",
+        "grep -v ^/bin\\|^/sbin\\|^/dev\\|^/lib64\\|^/lib\\|^pipe\\|^/usr/lib64\\|^/usr/lib\\|^/var\\|^/usr/sbin",
+        "sh -c vim-cmd vmsvc/getallvms 2&gt;/dev/null"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42/"
+    },
+    {
+      "sha256": "0f0c453298cc29b18b311de4252ee06e324d2b54c092f00ebf0bc6ebbd065ea7",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-23",
+      "runs": 1,
+      "family": "VShell",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [
+          "202.79.169.158"
+        ],
+        "domains": [],
+        "urls": [],
+        "contacted": [
+          "202.79.169.158:8084"
+        ],
+        "http": [],
+        "dns": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
+        "/usr/libexec/qemu-binfmt/i386-binfmt-P <sample> <sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/0f0c453298cc29b18b311de4252ee06e324d2b54c092f00ebf0bc6ebbd065ea7/"
+    },
+    {
+      "sha256": "14d1e53f337b1709ef6ed6cd8a91686a59ffc2a5f7ccca97e292cd876e0f36c5",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-23",
+      "runs": 1,
+      "family": "Mozi",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
+        "/usr/libexec/qemu-binfmt/mipsel-binfmt-P <sample> <sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/14d1e53f337b1709ef6ed6cd8a91686a59ffc2a5f7ccca97e292cd876e0f36c5/"
+    },
+    {
+      "sha256": "fa853ea4c86cda4bbbebff06c6c4b2b49ac5e0b1d43329fe9ce1ef23cea33a2c",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-23",
+      "runs": 1,
+      "family": "Mirai",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [
+          "8.8.8.8",
+          "1.1.1.1",
+          "8.8.4.4"
+        ],
+        "domains": [
+          "hotbabe723.duckdns.org"
+        ],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [
+          {
+            "type": "A",
+            "request": "hotbabe723.duckdns.org"
+          }
+        ]
+      },
+      "files": {
+        "dropped": [],
+        "written": [
+          "/dev/shm/.g0hp",
+          "/dev/shm/.g0hp.cfg.tmp",
+          "/dev/shm/.g0sr.cfg",
+          "/dev/shm/.glacier.pid",
+          "/dev/shm/.whb",
+          "/tmp/.g0_chmod",
+          "/tmp/.glacier.bot.lock",
+          "/tmp/.glacier.lock",
+          "/tmp/.glacier.pid",
+          "/tmp/.whb",
+          "/var/tmp/.glacier.pid",
+          "/var/tmp/.whb"
+        ],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
+        "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
+        "/bin/su chmod u+s <sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/fa853ea4c86cda4bbbebff06c6c4b2b49ac5e0b1d43329fe9ce1ef23cea33a2c/"
+    },
+    {
+      "sha256": "3141ddd7799faeb0254fbcb27030f8e666019b316cfb14479586bc2e581cd254",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-23",
+      "runs": 1,
+      "family": "Mirai",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [
+          "8.8.8.8",
+          "1.1.1.1",
+          "8.8.4.4"
+        ],
+        "domains": [
+          "hotbabe723.duckdns.org"
+        ],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [
+          {
+            "type": "A",
+            "request": "hotbabe723.duckdns.org"
+          }
+        ]
+      },
+      "files": {
+        "dropped": [],
+        "written": [
+          "/dev/shm/.g0hp",
+          "/dev/shm/.g0hp.cfg.tmp",
+          "/dev/shm/.g0sr.cfg",
+          "/dev/shm/.glacier.pid",
+          "/dev/shm/.whb",
+          "/tmp/.g0_chmod",
+          "/tmp/.glacier.bot.lock",
+          "/tmp/.glacier.lock",
+          "/tmp/.glacier.pid",
+          "/tmp/.whb",
+          "/var/tmp/.glacier.pid",
+          "/var/tmp/.whb"
+        ],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
+        "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
+        "/bin/su chmod u+s <sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/3141ddd7799faeb0254fbcb27030f8e666019b316cfb14479586bc2e581cd254/"
+    },
     {
       "sha256": "ee149a058f0bfc8c926888de0c80efe6ce600138437f60b26ef5ea8aa46de0d7",
       "md5": "59df1161715e21d23e50d1c935c62844",
@@ -256,45 +524,6 @@
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\ee149a058f0bfc8c9268.exe\""
       ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/ee149a058f0bfc8c926888de0c80efe6ce600138437f60b26ef5ea8aa46de0d7/"
-    },
-    {
-      "sha256": "84aa683bdb6cfb314958572e98adb9e40e1415f30cbe4876c0d78d78b26f832e",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-23",
-      "runs": 1,
-      "family": "CoinMiner",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [
-        "/bin/sh <sample>"
-      ],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/84aa683bdb6cfb314958572e98adb9e40e1415f30cbe4876c0d78d78b26f832e/"
     },
     {
       "sha256": "7488801d785f31a0f5e5a42382d48a73d87c350ec15ea7e007890227f5d885ba",
@@ -2355,277 +2584,6 @@
         "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
       ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/2e44cd37557321d7a03eae26b4c8f124c458c1771bb3c427774276d272ac6718/"
-    },
-    {
-      "sha256": "adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-21",
-      "runs": 1,
-      "family": "Akira",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [
-        "/bin/sh <sample>"
-      ],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42/"
-    },
-    {
-      "sha256": "a64fa8fd3a6e0639f7e091d412bf8da98bd5d037d757d144bea5d7a773431cd5",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-20",
-      "runs": 1,
-      "family": "Panchan",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/a64fa8fd3a6e0639f7e091d412bf8da98bd5d037d757d144bea5d7a773431cd5/"
-    },
-    {
-      "sha256": "0f0c453298cc29b18b311de4252ee06e324d2b54c092f00ebf0bc6ebbd065ea7",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-20",
-      "runs": 1,
-      "family": "VShell",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/0f0c453298cc29b18b311de4252ee06e324d2b54c092f00ebf0bc6ebbd065ea7/"
-    },
-    {
-      "sha256": "14d1e53f337b1709ef6ed6cd8a91686a59ffc2a5f7ccca97e292cd876e0f36c5",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-20",
-      "runs": 1,
-      "family": "Mozi",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [
-        "/bin/sh <sample>"
-      ],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/14d1e53f337b1709ef6ed6cd8a91686a59ffc2a5f7ccca97e292cd876e0f36c5/"
-    },
-    {
-      "sha256": "73fbcf643e9ba0601d8c67a08e6ae5574ea8b6afb8f57bf3f4abd103f94dff15",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-20",
-      "runs": 1,
-      "family": "Mozi",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [
-        "/bin/sh <sample>"
-      ],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/73fbcf643e9ba0601d8c67a08e6ae5574ea8b6afb8f57bf3f4abd103f94dff15/"
-    },
-    {
-      "sha256": "fa853ea4c86cda4bbbebff06c6c4b2b49ac5e0b1d43329fe9ce1ef23cea33a2c",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-20",
-      "runs": 1,
-      "family": "Mirai",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": [
-          "<sample>"
-        ]
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [
-        "/bin/sh <sample>"
-      ],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/fa853ea4c86cda4bbbebff06c6c4b2b49ac5e0b1d43329fe9ce1ef23cea33a2c/"
-    },
-    {
-      "sha256": "3141ddd7799faeb0254fbcb27030f8e666019b316cfb14479586bc2e581cd254",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-20",
-      "runs": 1,
-      "family": "Mirai",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [
-        "/bin/sh <sample>"
-      ],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/3141ddd7799faeb0254fbcb27030f8e666019b316cfb14479586bc2e581cd254/"
     },
     {
       "sha256": "35f0b7ca6cf1ec5e98eae0041f81a63fb724e23347133c87cd5ec1184c06fc6e",

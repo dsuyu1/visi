@@ -1,26 +1,38 @@
 {
-  "generated": "2026-12-23T13:40:05Z",
+  "generated": "2026-12-24T01:40:02Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 25,
-    "families": 14,
-    "contained": 25
+    "detonations": 22,
+    "families": 12,
+    "contained": 22
   },
   "weeks": [
     {
       "week": "2026-12-28",
       "from": "2026-12-22",
-      "detonations": 3,
-      "linux": 1,
+      "detonations": 7,
+      "linux": 5,
       "windows": 2,
-      "contained": 3,
+      "contained": 7,
       "families": [
         {
-          "name": "CoinMiner",
+          "name": "Mirai",
+          "count": 2
+        },
+        {
+          "name": "Akira",
+          "count": 1
+        },
+        {
+          "name": "Mozi",
           "count": 1
         },
         {
           "name": "NemesIISAutohunt",
+          "count": 1
+        },
+        {
+          "name": "VShell",
           "count": 1
         },
         {
@@ -31,22 +43,22 @@
       "techniques": [],
       "file_types": [
         {
-          "type": "exe",
-          "count": 2
+          "type": "elf",
+          "count": 5
         },
         {
-          "type": "elf",
-          "count": 1
+          "type": "exe",
+          "count": 2
         }
       ]
     },
     {
       "week": "2026-12-21",
       "from": "2026-12-15",
-      "detonations": 22,
-      "linux": 8,
+      "detonations": 15,
+      "linux": 1,
       "windows": 14,
-      "contained": 22,
+      "contained": 15,
       "families": [
         {
           "name": "DarkComet",
@@ -61,19 +73,7 @@
           "count": 2
         },
         {
-          "name": "Mirai",
-          "count": 2
-        },
-        {
-          "name": "Mozi",
-          "count": 2
-        },
-        {
           "name": "Remus",
-          "count": 2
-        },
-        {
-          "name": "VShell",
           "count": 2
         },
         {
@@ -81,15 +81,11 @@
           "count": 2
         },
         {
-          "name": "Akira",
-          "count": 1
-        },
-        {
           "name": "CobaltStrikeBeacon",
           "count": 1
         },
         {
-          "name": "Panchan",
+          "name": "VShell",
           "count": 1
         }
       ],
@@ -100,12 +96,12 @@
           "count": 12
         },
         {
-          "type": "elf",
-          "count": 8
-        },
-        {
           "type": "js",
           "count": 2
+        },
+        {
+          "type": "elf",
+          "count": 1
         }
       ]
     }
