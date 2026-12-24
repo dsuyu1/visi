@@ -1,0 +1,434 @@
+value,type,source,external_id,original_risk_score,severity,threat_actor,malware,valid_until
+http://138.124.79.202/d/cbd1b0fdf6c2,URL,VISI Threat Intelligence (Abuse.ch),indicator--641a3ead-3ac9-5bde-aca6-1e876889f26d,70,,,,2027-01-22T15:33:00.649Z
+http://138.124.79.202/d/cb5496fe4152,URL,VISI Threat Intelligence (Abuse.ch),indicator--b38c7360-f127-5a6a-9bff-74a371dfa94e,70,,,,2027-01-22T15:32:51.649Z
+http://138.124.79.202/d/cb995b7cf910,URL,VISI Threat Intelligence (Abuse.ch),indicator--c09345d3-dae4-532b-ac52-fc8a9a0ffcf3,70,,,,2027-01-22T15:32:29.649Z
+http://138.124.79.202/d/cb64abed11de,URL,VISI Threat Intelligence (Abuse.ch),indicator--7e0405d9-9212-5cff-aaf8-c69fe82e97a7,70,,,,2027-01-22T15:31:57.649Z
+http://138.124.79.202/d/cb88ef9d4423,URL,VISI Threat Intelligence (Abuse.ch),indicator--c12be43b-8503-520c-98a3-3fa3bb634228,70,,,,2027-01-22T15:17:41.649Z
+http://138.124.79.202/d/cbb91bf3e92a,URL,VISI Threat Intelligence (Abuse.ch),indicator--cb79837d-9034-5d0c-b8a9-9ca99ff687b8,70,,,,2027-01-22T15:17:21.649Z
+http://38.226.161.90:37063/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--9d1bcac5-1535-5a72-a400-cf09ee85479e,70,,,,2027-01-22T15:06:56.649Z
+http://175.148.153.231:50578/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--92913b35-7ef7-53c6-bbf5-4adc26ca48c6,70,,,,2027-01-22T14:44:59.649Z
+http://61.176.71.115:54116/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--5572556e-a6c0-5dc5-a7bd-69d834a7e15e,70,,,,2027-01-22T14:24:09.649Z
+http://138.124.79.202/d/cbbff6972fd4,URL,VISI Threat Intelligence (Abuse.ch),indicator--56edc038-fbac-53e3-bfc9-2b62370ae279,70,,,,2027-01-22T13:26:23.649Z
+http://138.124.79.202/d/cbd8309feea2,URL,VISI Threat Intelligence (Abuse.ch),indicator--42a0b609-34a2-527f-9dfa-89c6528ca773,70,,,,2027-01-22T13:26:21.649Z
+http://169.128.70.60:8000/bins/bot_linux_x86,URL,VISI Threat Intelligence (Abuse.ch),indicator--3f3619ca-1bf2-589c-9677-ba4e9d4cfd4f,70,,,,2027-01-22T13:26:16.649Z
+http://138.124.79.202/d/cbc423baacb5,URL,VISI Threat Intelligence (Abuse.ch),indicator--b3c19eb4-84d0-5307-bd27-a1c4c1cd3b01,70,,,,2027-01-22T13:25:59.649Z
+http://138.124.79.202/d/cb908504d8a6,URL,VISI Threat Intelligence (Abuse.ch),indicator--1864d9ec-5a93-587c-9962-8c2fc0856bc4,70,,,,2027-01-22T13:25:56.649Z
+http://27.37.225.3:43902/bin.sh,URL,VISI Threat Intelligence (Abuse.ch),indicator--99f301ff-3da0-5e44-af33-745f43f96ed9,70,,,,2027-01-22T13:25:56.649Z
+http://2.26.145.136/mv/47151/multi,URL,VISI Threat Intelligence (Abuse.ch),indicator--9b284214-ed45-52b2-9dbb-4d0be0439b5d,70,,,,2027-01-22T13:25:21.649Z
+http://138.124.79.202/d/cb9e27c954df,URL,VISI Threat Intelligence (Abuse.ch),indicator--9fbf436d-cdfb-5665-9643-49fe446e078f,70,,,,2027-01-22T13:25:16.649Z
+http://138.124.79.202/d/cb0038f52805,URL,VISI Threat Intelligence (Abuse.ch),indicator--285c2f2f-d938-5e4b-bc8d-2517bd77aceb,70,,,,2027-01-22T13:25:13.649Z
+http://138.124.79.202/d/cbbec936e2df,URL,VISI Threat Intelligence (Abuse.ch),indicator--1911d9f6-1607-5d68-abde-850b82b7d5aa,70,,,,2027-01-22T13:25:03.649Z
+http://138.124.79.202/d/cbdf5fe43ff0,URL,VISI Threat Intelligence (Abuse.ch),indicator--2da01c6b-43ea-52f6-87bc-99f89643ca55,70,,,,2027-01-22T13:24:33.649Z
+http://138.124.79.202/d/cba33c34765e,URL,VISI Threat Intelligence (Abuse.ch),indicator--ba705d2d-3597-5a9c-9d3a-76c81d844a8c,70,,,,2027-01-22T13:24:20.649Z
+http://138.124.79.202/d/cb489af9210e,URL,VISI Threat Intelligence (Abuse.ch),indicator--3d44d3a1-696f-5d84-a563-ae98724e3c40,70,,,,2027-01-22T13:24:19.649Z
+http://138.124.79.202/d/cbdd46620c4e,URL,VISI Threat Intelligence (Abuse.ch),indicator--ca8085e6-f055-5e21-902d-03c3b752c8e7,70,,,,2027-01-22T13:24:10.649Z
+http://138.124.79.202/d/cbd9d92f8931,URL,VISI Threat Intelligence (Abuse.ch),indicator--ece9076d-f03f-506d-a61e-07b7c3c44639,70,,,,2027-01-22T13:24:03.649Z
+http://163.142.94.49:42447/Mozi.6,URL,VISI Threat Intelligence (Abuse.ch),indicator--aa86f7ef-a4ab-51bd-8f14-c2b5cd8c459d,70,,,,2027-01-22T13:12:41.649Z
+http://27.37.225.3:43902/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--cd1b2959-19a6-5135-be57-cac60565aeb4,70,,,,2027-01-22T12:54:35.649Z
+http://58.255.41.14:48371/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--0d6a0d1f-2daa-5cd3-b16a-f60cbf68ae9a,70,,,,2027-01-22T12:54:22.649Z
+http://163.142.86.16:40964/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--96e42526-78e3-5475-8a82-5583d78cf188,70,,,,2027-01-22T12:36:04.649Z
+http://108.170.136.155:58583/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--c2984155-10ce-5b24-8004-5a35fee7d2fe,70,,,,2027-01-22T11:48:07.649Z
+http://81.229.105.156:4463/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--36c75f0f-955c-5f4f-8115-a66a185b2588,70,,,,2027-01-22T09:59:54.649Z
+http://81.229.105.156:4463/bin.sh,URL,VISI Threat Intelligence (Abuse.ch),indicator--2f8e5128-b2dc-5730-a494-d54f12a39e6d,70,,,,2027-01-22T09:59:54.649Z
+http://169.128.70.60:8000/bins/bot_mips,URL,VISI Threat Intelligence (Abuse.ch),indicator--b2b7468c-0954-516c-ae8c-f1d9180129da,70,,,,2027-01-22T09:28:02.649Z
+http://169.128.70.60:8000/bins/bot_linux_x64,URL,VISI Threat Intelligence (Abuse.ch),indicator--c544f4a3-918f-515e-8b4d-61247929a804,70,,,,2027-01-22T09:28:01.649Z
+http://169.128.70.60:8000/bins/bot_linux_armv7,URL,VISI Threat Intelligence (Abuse.ch),indicator--ea28d76e-62bc-5b1f-a968-ea9f64cb3cf3,70,,,,2027-01-22T09:28:01.649Z
+http://60.22.175.133:55838/i,URL,VISI Threat Intelligence (Abuse.ch),indicator--79dfa008-4369-5dcc-b11c-72bea8bc68ac,70,,,,2027-01-22T07:02:04.649Z
+fda24ceb9d30a86ba68ff2849f0184614f841df09bf84569e97e52a27f104bdd,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--eb97c08f-cc74-5525-b58d-045289a03e96,68,,,,2027-10-10T14:12:51.481Z
+c3ff5ee8c54f3b08614c43196b561c3c26935abc3635553df621c28e07b67deb,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--44d1142f-e907-5044-a554-b0db772a8bcc,68,,,,2027-10-10T14:12:51.487Z
+e30d23bf21d4664747d2ba3ef11f4f63815cfcd0001e7d4f81ead2bb1fec935f,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--8c327afa-aad2-52e2-991c-344799b23e4e,68,,,,2027-10-10T14:12:51.499Z
+d2aef63a9e98e4d6c42b926300b742f3a5fceec96c902390b33398d424135e92,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--46905dfc-b02b-5445-9dde-5881b90f0599,68,,,,2027-10-10T14:12:51.525Z
+0ca71129e7ea11f4d3de29213ef8296e439f6148ef3434c3f8f83e8ab3092148,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6199ed2b-00bc-5127-a7ca-fdc07de9bd52,68,,,,2027-10-10T14:12:51.538Z
+86e1461fc505211f09c2959a5ac03a9c89b5570b1a83cf15c9d0ae4a21dee156,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--18b28814-1919-59d5-ad7e-b5c8a337e644,68,,,,2027-10-10T14:12:51.575Z
+f318a16ba9ee97618bcb656c865d6d0ad249602b94f3a7c4347431362397ac1c,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--a6cad75f-a183-5af4-aaf1-e6882677473f,68,,,,2027-10-10T14:12:51.587Z
+d1badd93f0eef2a8b7b38f563795a10d3a3166186b3e6ff4d8feb206e0f62e7b,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--aba22169-ea72-5c82-b9b3-19cf33b50991,68,,,,2027-10-10T14:12:51.600Z
+dfb19c43b486627ca3fec31dc85b61ae88dc0c1267477eea4e58e99edb87a19c,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--cf7c5000-d439-50ad-a5d1-ef3e15ae9fd4,68,,,,2027-10-10T14:12:51.620Z
+2af76cb5b675656fa15fb0560ec618ab0ee1a2a84a1c515d98ccd3d8c3997f7f,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--cb61be20-1ce0-5a19-a43a-165cb0777952,68,,,,2027-10-10T14:12:51.639Z
+0752bdc6f1625f7230aadc94082d94c64a58a44508c155a3ecd847d6885076ba,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--55dcd296-3334-5d36-be09-b4c1eb9bbfd0,68,,,,2027-10-10T14:12:51.659Z
+e23b9bef7bebf8d031c7de2932420e7322a28781790a4909d9ccbf69318b64fd,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--a033b171-78c6-514b-9aff-126495a9b086,68,,,,2027-10-10T14:12:51.679Z
+04cb76bc082cb09846f5190a7e77c695685b93b8c80c43007b89a90954188fa1,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--bd5a8c08-61c2-50dd-86ee-79f6e72500f7,68,,,,2027-10-10T14:12:51.697Z
+e056d0ac86ab636524df9ecc1849d178d86dee4671fab3f499f2e936e257e52d,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--30e6436a-5b27-564b-809f-2d9f65be3077,68,,,,2027-10-10T14:12:51.710Z
+90323451b5611153cb2f86d26be7ad7d96ebd0297ab91a0603f55d97fb0dcc62,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--aadb50b7-3ae1-5150-b2b3-2d25fd1c7fc4,68,,,,2027-10-10T14:12:51.750Z
+b5ebae9551fa0a0e36ad0efa3daca0b0486bc7105578a196b771fe29f0ac4d60,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--bfa55792-8991-5044-8758-5c9ccd1150a9,68,,,,2027-10-10T14:12:51.768Z
+6482fc6dbcbb2d5ddd7d48923f37cc98a451958c70b6fafb1d9bf33bbbc27752,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9a0fbd2e-b7e1-58e6-97a2-e6728d4be9c2,68,,,,2027-10-10T14:12:51.774Z
+c4c249eab530abf9b5a450ca7d81b4cec5a80ef77c81b9a862cdeccba361b0d6,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f44a87ed-bae3-584a-b6cb-a21b648dfd6a,68,,,,2027-10-10T14:12:51.792Z
+5fa2b327befd611de8da6a8e046087f0ff420ea47a85283614fa0e943d3aa662,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--ab0faffc-f76e-5010-ba14-f1269bacdef0,68,,,,2027-10-10T14:12:51.798Z
+e322726365070cd3015ecbd25a9b45b03860bfe308111a6b3eeb6282364d141e,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--c8f4690d-e870-5af6-88da-6bc53f173c92,68,,,,2027-10-10T14:12:51.816Z
+937b8da87c3e6176c945e0e3033f61bee597cb59f2b780afab09c388e9d95226,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b5f2f71c-da35-5022-8bbb-99fc8478c888,68,,,,2027-10-10T14:12:51.861Z
+4c1fd22003d99f1c6daa9ae3cdb32a5b0a2a8251f2ab962627c64d21156f5fd8,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--44f90b4f-d166-54f1-810d-414507d53910,68,,,,2027-10-10T14:12:51.885Z
+69868a3cdcd0f602767342252347f54ff9372bba9a67e4b01d09be785d5048dc,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4472e08f-fe9d-5d66-9449-dbe6350b4148,68,,,,2027-10-10T14:12:51.891Z
+1c1e51cb6b89c621af91c7f4fa7cda311b2dc3252c30ee18156f2f49b911d5e1,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--ba8e2dbc-1f31-565b-9d54-cc7c9dcfd741,68,,,,2027-10-10T14:12:51.931Z
+3548922c0e0efe8a933529b5b951981315be508483509d3507ace7d9949b6917,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--548b33b3-5367-56b6-852d-cfd5ebb8d60f,68,,,,2027-10-10T14:12:51.951Z
+d87fd40aa71d4f7ecc0a56a90c3050f34b9b895ad0885009a76398aab3a46b0d,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9e6e9c07-d6ac-59d7-9c1a-1bba1f74fab7,68,,,,2027-10-10T14:12:51.970Z
+5122c01460348998afd64f3db5d840d454c28513b9147d392414c6d8462db38c,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--39ea077e-8bbe-51a5-a5be-37c63ea25c02,68,,,,2027-10-10T14:12:51.989Z
+5abaed14164005d872896de534a03d18aaae46445c932d657a4cda26da113150,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9ae567a8-17bc-5ee5-8a5f-f255ca6d6a8e,68,,,,2027-10-10T14:12:52.008Z
+76c04a0a85e9c8c14bf5d0ee4022e95a7b3cfa9a21782087d4b0194ca265765a,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--ecae415a-72a3-555f-b3f6-fc20fafcf34b,68,,,,2027-10-10T14:12:52.028Z
+7a62cf47d03d5e3955de9539ef693995c58b5a7da82f62bb3b80936bab0959ee,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4c1a54fe-7ef5-5484-b388-7c54f6d8fd9f,68,,,,2027-10-10T14:12:52.049Z
+3711b5a7aa15b4f0a1f7f8d919905384b77ced9112a548fffdae6c5a6222f6b9,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--96fcc628-4da2-5f35-a39a-c79d43be0426,68,,,,2027-10-10T14:12:52.055Z
+515ab9adf26122daef7e455f29dbe3ac30c08a8ab4d1f7588c09f3c38400de80,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9f5e0441-fbdb-5193-9ea4-db47b0f5d0fa,68,,,,2027-10-10T14:12:52.074Z
+6b092418151ebe29d28c1330054db2ed3db5ed8061d8d0a0723362693a4090f9,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--37726822-82b5-5f2a-82cf-5126981191fd,68,,,,2027-10-10T14:12:52.098Z
+527d4e14d4693e141bb9434b7ba8240d109f69b4533fb7e140d90669cbb9ed55,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f8fdcba3-8022-5b86-b9aa-dccdd6856f3e,68,,,,2027-10-10T14:12:52.124Z
+f1eaca9652cc9707113245eadd675aae105b27ae4e04c2df16dc8e47815c3c6e,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--59007033-7d38-53d9-84fb-9dedbf52bc99,68,,,,2027-10-10T14:12:52.157Z
+a958157f567d3ae6b41475dd3778334720ef477d48d0f390eda488eec0789ec5,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f00cda7b-369e-5a9c-a2ac-17a6b74baa69,68,,,,2027-10-10T14:12:52.176Z
+b81764a312c50c87c7e65391037eaa76ce111a358c6c6db22d653dfbe6564d6f,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b42299c9-41f0-5f9c-b0cb-9052c1115bc8,68,,,,2027-10-10T14:12:52.202Z
+a018b131145ea9bee9c3ed7055909c8fa7ea1f0691f4594cb46aa47aff5969cc,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6b0bc514-466e-552d-9ce5-f34e01d5c223,68,,,,2027-10-10T14:12:52.224Z
+56015e49643bf048930a1d796a9bef0628a9ce7b7dd99bead2a5ea385fad4f94,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1b4c1f10-51b6-561e-8c30-5722a73f3c92,68,,,,2027-10-10T14:12:52.239Z
+7f118aa8d09bfe860150fa486bf823c8abd02105e5f7af5ac8c9203ca1a3e394,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--908f1f7f-1898-582f-a0f5-8364d27df1c1,68,,,,2027-10-10T14:12:52.261Z
+1133fee18ccd070f619e1df33e45ca2a9003eb101764c2d2383f78ecc0bb5eaf,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e3e7bee3-063a-5f08-94b0-111126bb2fb0,68,,,,2027-10-10T14:12:52.280Z
+ca0955edcecd5c3a369d6504e47a8670a69a508b98ca0696a5cd4561a01aa7b1,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1a9e0b62-fe69-5dd9-8e58-436d9ba98b29,68,,,,2027-10-10T14:12:52.292Z
+ba9bc04d2e9ea13fdc1b91b2c61df02907190ad2cef494874b3b0e365333fdaa,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--a9471ef9-4d97-56f0-8ff0-134a8b5d9342,68,,,,2027-10-10T14:12:52.310Z
+7496a7e00d963dae545455aad50aa36d056a25ceac5b7369cbbe2fbdc0b39ba5,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--83b2ac50-4fcb-5921-8faa-a3edec2e25b9,68,,,,2027-10-10T14:12:52.328Z
+940c75fc427f49f7940638d63e7b9038ebc318cf4476638156c9b8150a7edc92,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--2b398ca6-0cdf-5145-85d7-f70f8efbf788,68,,,,2027-10-10T14:12:52.340Z
+f77fc4153913a3f748af0411c1531b9760e01fba17a3a08b6c2b6f9c2cd54c60,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--a14f1ded-8ebb-53d9-a504-6375b34e6d2a,68,,,,2027-10-10T14:12:52.383Z
+c7053dcee100e57b67cb844d14d42c2754e9883e8c078cd11d4f8807954772de,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1d8fcf74-2929-550e-b6ae-86c12247f271,68,,,,2027-10-10T14:12:52.401Z
+aa1393101df958525dfc67cf21e19803ecc2635a751c61fb98eb53faf435af44,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--5fd6fac4-ca1c-54f1-a43a-c4aabe9ea6ec,68,,,,2027-10-10T14:12:52.420Z
+16a9e8aa84afacc0c777e9ebae026f2d84cf32cd8414925aef9e8c212ee77529,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--33ef00d9-6c03-599a-bbaa-8936867d4fb0,68,,,,2027-10-10T14:12:52.441Z
+82ab3b73de30f0dd36fbcd459c28b215457684ddeac5f808f7d65b58e1d435e9,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--fd845703-f85e-51de-9084-cef96a86901a,68,,,,2027-10-10T14:12:52.462Z
+93ef52eef6e78c673491e3decdf35a93371a8fdbcfe95815980eef4a64e80440,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6a9ce47a-ccc1-5741-9a5d-6c04bf0b2a18,68,,,,2027-10-10T14:12:52.469Z
+f0787e3e2ee5319af87eeb0a3d14768016c83686cda073359de0a242825b2b49,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--aae29c42-e41e-53f2-b97f-ab49a2382ae8,68,,,,2027-10-10T14:12:52.488Z
+ed96e938ff96829f8c26144a5e1ee311abc16669b56aa3ef6a0842694a892a41,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--653cf7ab-3fa4-511c-a6b0-c3b58a3d3066,68,,,,2027-10-10T14:12:52.495Z
+156609e769c03903c568801ceacdc4b05413ae0d090d432ae5be8dde7fe0b584,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9c350e3c-e411-5345-9985-b04fc5361a7f,68,,,,2027-10-10T14:12:52.531Z
+e26e270d33543520abf4948980edbe62adf85564e512f43cc6da0808ca4e09a6,SHA256,VISI Threat Intelligence (AlienVault),indicator--8745fc34-9820-5d48-90a7-dbe624bfd7ce,60,,,cross-chain bridge,2027-10-10T01:13:22.557Z
+5b5043febfd7f7c089e976d11d0f87a904881266bb96dd118b3d69b0e02aab52,SHA256,VISI Threat Intelligence (AlienVault),indicator--c5da741e-bbf9-582f-82d4-e81537011f0c,60,,,cross-chain bridge,2027-10-10T01:13:22.557Z
+login.thegov.win,DNS,VISI Threat Intelligence (AlienVault),indicator--542cf900-c3d4-5df3-81da-116c1cd76990,60,,,fileless execution,2027-09-24T11:29:22.835Z
+501c8e0d52e2f03d8fd0ce1458e376d432f126ec96dfa4070ccfbd820c799042,SHA256,VISI Threat Intelligence (AlienVault),indicator--99524b97-1234-538f-a176-bf0de441349c,60,,,fileless execution,2027-10-10T01:19:35.557Z
+498a9361152752f2a77881b0b7cb7c4c559df007bbc5814e30df43826e7683c2,SHA256,VISI Threat Intelligence (AlienVault),indicator--08517ddc-7f8f-5d88-874f-81e2eb2be696,60,,,fileless execution,2027-10-10T01:19:35.557Z
+1c0ccb671a230c92477a3966cdf739dce0b199ad57db2a645bfee46664cf3b60,SHA256,VISI Threat Intelligence (AlienVault),indicator--b405e560-cbf4-59cd-83ba-e011c5b57566,60,,,fileless execution,2027-10-10T01:19:35.557Z
+https://www.myrealgames.com/files/setup-installer.exe,URL,VISI Threat Intelligence (AlienVault),indicator--ed000317-5fe8-572f-8497-7b22ce2cc974,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+https://www.myrealgames.com/files/setup-file.exe,URL,VISI Threat Intelligence (AlienVault),indicator--307fe672-e75d-5ced-85b4-2556c5ec7cf1,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+https://www.myrealgames.com/files/dl.php,URL,VISI Threat Intelligence (AlienVault),indicator--b858056a-5810-5585-a987-87290024797a,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+https://www.myrealgames.com/files/Installer-setup.exe,URL,VISI Threat Intelligence (AlienVault),indicator--d0e9dd11-35e7-5195-b5dc-854a009e88ad,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+http://48.102.161.144:8901/setup-instaler.exe,URL,VISI Threat Intelligence (AlienVault),indicator--9080c156-cfc3-56c2-8f80-3a2faf5fbeda,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+48.102.161.144,IPV4,VISI Threat Intelligence (AlienVault),indicator--802ab682-a433-57de-b6f3-7982f873715c,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+45.91.202.47,IPV4,VISI Threat Intelligence (AlienVault),indicator--c0f3f510-0a8d-5ba4-a672-f42f2cce947a,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+188.137.246.156,IPV4,VISI Threat Intelligence (AlienVault),indicator--dae2841c-b9cd-567a-b46e-d87cfd423454,60,,,agentic offensive framework,2027-01-12T19:39:18.434Z
+00a2f269ee554abe0a844dbae383d1280242723b3a250c8f9c65e849c15cf3ed,SHA256,VISI Threat Intelligence (AlienVault),indicator--0052a882-f5fc-5f39-a51a-8c0f690f1d5c,60,,,agentic offensive framework,2027-10-10T01:14:23.557Z
+134.122.155.122,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4e7f6412-22cb-54db-b453-f928dde8e561,60,,,artex,2027-01-13T08:37:44.884Z
+144.225.33.107,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9e6556e2-adaa-57fd-8abc-6663f5fa580b,60,,,artex,2027-01-13T08:37:44.894Z
+154.9.232.208,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--3af284e2-11d9-55a6-a79e-30ef5748cb45,60,,,artex,2027-01-13T08:37:44.915Z
+192.204.60.86,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--64d42332-5e0a-56d1-9925-7b0ef981bfe7,60,,,HexStrike,2027-01-13T08:37:44.956Z
+27.124.36.38,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7a07bb91-a576-5eea-88fb-35d3523ea7fc,60,,,artex,2027-01-13T08:37:44.994Z
+27.124.36.47,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6d7152e5-edc9-5432-9f45-fbfb72134709,60,,,artex,2027-01-13T08:37:45.790Z
+43.225.158.95,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--c43ca5cc-0ac8-542f-a58d-b44f725d933b,60,,,artex,2027-01-13T08:37:45.012Z
+47.237.171.60,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--09457cb0-7fd1-54fc-b18d-d487c061873a,60,,,artex,2027-01-13T08:37:45.035Z
+5.250.187.78,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--5a5c702c-5f9c-5a9b-9ec5-149907c0c689,60,,,hermes-agent,2027-01-13T08:37:45.049Z
+54.167.187.28,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1b40c90c-88d7-55fd-8cab-0df98f1433a8,60,,,hermes-agent,2027-01-13T08:37:45.057Z
+98.158.30.98,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6537443f-47c7-5204-b6f4-ca112ccbe0ae,60,,,CyberStrikeAI,2027-01-13T08:37:45.104Z
+8.222.207.41,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1afa42cc-9b4b-5426-ae4c-97c91fa08a2f,60,,,artex,2027-01-13T08:37:45.181Z
+94.237.78.177,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--fe142da0-222f-5d4a-81b3-c608aafc7791,60,,,artex,2027-01-13T08:37:45.177Z
+67.216.201.100,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--914cc8c1-a632-5330-b73a-b633a491a968,60,,,darksword,2027-01-13T08:37:45.184Z
+64.83.21.82,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6210b125-363d-5e2b-9228-661b1178f60d,60,,,darksword,2027-01-13T08:37:45.188Z
+43.157.223.23,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--49c21c0c-77e8-5a97-8f2c-7c12c3274319,60,,,artex,2027-01-13T08:37:45.193Z
+38.76.174.244,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b3ccda7b-d96c-50c1-8f0b-08dce9845d57,60,,,artex,2027-01-13T08:37:45.196Z
+38.55.215.108,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--00ebbcfd-be7c-5ee7-8483-53adb5f2ab48,60,,,darksword,2027-01-13T08:37:45.200Z
+38.147.171.109,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9c023d98-f8c2-56c4-b82e-c87205f5ef19,60,,,darksword,2027-01-13T08:37:45.204Z
+198.244.176.160,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6962f0cf-34ab-56b2-843f-be8a9718bfa9,60,,,artex,2027-01-13T08:37:45.212Z
+202.61.75.62,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--3bb64514-9f38-5285-a53a-02c5bfa7b5f6,60,,,darksword,2027-01-13T08:37:45.208Z
+195.242.118.59,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--10700f6b-5dbf-51ec-b35f-248e16c1e1b8,60,,,cobaltstrike,2027-01-13T08:37:45.216Z
+176.65.149.193,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--84e1c64d-78a5-5586-97cd-5bae1bc28158,60,,,fofa,2027-01-13T08:37:45.223Z
+16.178.75.42,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d58e5684-e49b-5ee9-94e1-1f4432a2c415,60,,,artex,2027-01-13T08:37:45.234Z
+144.225.93.88,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--84815cdd-4285-555b-bd5b-bf8852bbdf56,60,,,artex,2027-01-13T08:37:45.237Z
+143.14.75.132,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--13d7d7ba-d9c6-52fe-bd5e-022e3f1bcbe0,60,,,artex,2027-01-13T08:37:45.246Z
+103.52.155.130,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e6a72fba-9e8d-5d63-a39e-b9786597114a,60,,,artex,2027-01-13T08:37:45.257Z
+118.27.146.63,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9cd0cb40-d8d4-5f30-99a8-3e69ce1becb9,60,,,artex,2027-01-13T08:37:45.249Z
+103.117.138.23,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7c02f31e-7f87-5d94-8601-9ed7e9cb6b8e,60,,,darksword,2027-01-13T08:37:45.260Z
+23.27.230.7,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--5214717e-af57-5daa-8393-8a50871cf3e6,60,,,,2027-01-13T08:37:45.544Z
+206.187.208.186,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--c266cc06-d7af-5123-8cb1-ab15490bc7c3,60,,,cobaltstrike,2027-01-13T08:37:53.577Z
+185.87.254.33,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7a95dccb-24da-5781-81cb-eae2d5ec89e3,60,,,PrivaraUnmask,2027-01-13T08:37:47.554Z
+102.220.88.245,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--0c01f7f0-1a65-5717-bbc6-1e633d30fbc8,60,,,artex,2027-01-13T08:37:45.619Z
+103.148.245.23,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b7b685c6-8326-53fe-9536-7dfea7c50e02,60,,,viper,2027-01-13T08:37:45.627Z
+107.172.187.83,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--82d37e3f-cac9-5ca0-a3b9-b5a372cbf9c4,60,,,hermes-agent,2027-01-13T08:37:45.636Z
+137.220.157.23,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e7a9f105-93f2-553a-a460-498f85daca70,60,,,artex,2027-01-13T08:37:45.670Z
+223.18.100.20,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--25f10262-8baf-57f8-bfd7-daac251d611b,60,,,hermes-agent,2027-01-13T08:37:45.781Z
+38.76.188.152,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--5cd7e50f-221b-5fd1-ac0b-1714a8847b13,60,,,artex,2027-01-13T08:37:45.797Z
+45.145.166.84,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--584e52d8-2531-5001-8af3-488667e2f3d7,60,,,openhack,2027-01-13T08:37:45.814Z
+45.83.86.132,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b70f7a48-b900-5717-92db-ab684db2fd2e,60,,,artex,2027-01-13T08:37:45.823Z
+8.216.67.194,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--04bdeba4-dd70-5502-9fdd-7dbe58e276cc,60,,,artex,2027-01-13T08:37:45.891Z
+31.77.168.141,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--97a7d04a-9f56-55d2-82af-abf145954765,60,,,PrivaraUnmask,2027-01-13T08:37:47.549Z
+210.208.110.172,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--caa61037-3438-5cbd-be70-f6b102f1e344,60,,,mirai,2027-01-13T08:37:46.101Z
+http://83.228.109.209:35091/Mozi.6,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f5124eb5-1b1a-51dc-8212-e9496beccc43,60,,,telnet,2027-01-13T08:37:46.147Z
+144.225.242.210,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--c8b181b4-af95-5f31-a32f-b6ada5f0dcc2,60,,,NFCrelayskimmer,2027-01-13T08:37:47.533Z
+165.154.241.140,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--62bb6b7d-7a81-5662-961f-2dbb69c5ff07,60,,,artex,2027-01-13T08:37:47.621Z
+194.31.141.11,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--ad625e11-bc07-5548-8c3b-8b4b1cf87845,60,,,artex,2027-01-13T08:37:47.629Z
+201.158.20.109,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--5e98aa6c-abfb-5ecb-8f59-792074a4f1e5,60,,,hermes-agent,2027-01-13T08:37:47.633Z
+47.87.94.211,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b3933c5f-8e15-5f9b-b8ba-812249db67c0,60,,,artex,2027-01-13T08:37:47.650Z
+49.173.24.195,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--bbfdbe13-f197-5081-a16a-dbd006f27d65,60,,,hermes-agent,2027-01-13T08:37:47.657Z
+65.38.121.34,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--704f95d3-a2e3-54b8-b994-fd4b8d08c397,60,,,artex,2027-01-13T08:37:47.662Z
+72.18.83.68,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d367603b-8395-575f-adf8-f450639e9a28,60,,,artex,2027-01-13T08:37:47.666Z
+82.147.84.67,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f57c3e7e-d09d-59d8-81d5-1f3dd7cff204,60,,,artex,2027-01-13T08:37:47.669Z
+1bcbc5b7c7731b9c96a07d50405c7c824ab07fe62e1a77af4bd5b0d3c7128b67,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--bbd6b09d-ba28-5d64-a37e-67fb37a99ef7,60,,,,2027-10-10T14:12:52.944Z
+c13db9a3089f425e403b839f1a7aeb1c9d74fcdfb3b723ca94059afa4da39000,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--89bd061a-1f80-569b-9122-001ec2668b18,60,,,,2027-10-10T14:12:53.253Z
+fa21e105026e2c448164b38558ac5c5150b1dca45dad33452ca36a5d548ff8d9,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--027e1b1f-e589-5ad3-8410-9d68273adad3,60,,,,2027-10-10T14:12:53.340Z
+36.88.136.194,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--5236858b-e56b-56cb-97ae-e407fcc57e2e,60,,,mirai,2027-01-13T08:37:48.222Z
+212.64.216.96,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4bb69083-e7f6-5c36-b5aa-b4cb1ac4a9c5,60,,,Router RCE command injection,2027-01-13T08:37:48.251Z
+ab2a50f1d19a22345ec7204febb7506c51131a0d4dc21f540f48ebff020d52b6,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7ca315e6-65b9-5457-9324-d495e2f9540d,60,,,,2027-10-10T14:12:53.392Z
+102.220.88.137,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--8de6f7a3-0db4-541e-bdee-38bb4d92eba4,60,,,artex,2027-01-13T08:37:48.569Z
+104.156.227.90,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9402f9dd-c151-5329-9c2d-9a195c5d6a01,60,,,artex,2027-01-13T08:37:48.587Z
+142.4.52.98,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--bd90da59-34c5-5991-a96e-1b3ce0ab8710,60,,,artex,2027-01-13T08:37:48.617Z
+142.4.52.102,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d091d7e7-f329-5229-bd45-4265b3d4a06f,60,,,artex,2027-01-13T08:37:48.621Z
+d7aa1517d384668cd252b2f6f89edf6e2309b6d47a948a818333188ad0b66d15,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b4225fed-49f3-5229-8c9d-d2af2cf4532b,60,,,,2027-10-10T14:12:53.976Z
+1.58.121.252,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--63f1f067-9c7d-5078-88f7-3adb8c2b7014,60,,,mirai,2027-01-13T08:37:48.919Z
+http://139.135.60.92:60427/Mozi.m,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e869a169-5134-5268-9003-ecb6b7ab0729,60,,,,2027-01-13T08:37:48.933Z
+http://39.34.187.147:52119/Mozi.m,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4f7a9970-3e80-581c-bc77-2e3363eeb286,60,,,,2027-01-13T08:37:48.950Z
+http://59.103.119.128:33421/i,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--42ce9890-f872-5bb3-804a-4640702b40b6,60,,,,2027-01-13T08:37:49.035Z
+45.144.138.8,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f65a475a-39c0-55fa-ae41-3b446e8593ea,60,,,artex,2027-01-13T08:37:49.305Z
+47.84.71.184,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--10531f21-2d8d-513f-87c0-afac20096a73,60,,,artex,2027-01-13T08:37:49.337Z
+http://149.245.192.168:80/d/c375cc786aaf24df/reborn.x86_64,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d88cda97-e5a0-5224-a13c-08f335f6e8ef,60,,,telnet,2027-01-13T08:37:49.610Z
+eed2d0085ea418cdca35c11d8094d3edf2fc13c81560188b0edf27ac6c66728d,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1bf4d858-03c2-58ef-8bdd-b9745d02b489,60,,,WannaCry,2027-10-10T14:12:54.837Z
+http://149.245.192.168:80/d/31b3a81163d49ba6/reborn.x86_64,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7526335b-99c1-5574-97dc-84f130b022e9,60,,,telnet,2027-01-13T08:37:49.755Z
+06828589dd1f0b17384fb7bc11c37868bb0ccd7f4e356b2f5c004c6c585d6abe,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1191908f-3f3a-5328-a108-0f052bfc023e,60,,,telnet,2027-10-10T14:12:54.971Z
+143.246.203.107,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--db80ba15-699d-566c-b97c-36c355525580,60,,,GhostBatRAT,2027-01-13T08:37:49.868Z
+74637c9d629d4f549bd20e7a872458080e100c2dc047ee0fcedf1daecdf41c56,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4759e9d0-e976-5d91-88bb-0144781e376a,60,,,telnet,2027-10-10T14:12:55.326Z
+43.106.52.181,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--279e54ae-5bba-5342-b4be-27c78368293c,60,,,Polygon,2027-01-13T08:37:50.227Z
+767a775b98ca37c798842b86f1b00de041c48f09d188d8a55387c58be6473bf4,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--a6a4bfa7-e029-5b1d-914a-5ebad0f6fa86,60,,,telnet,2027-10-10T14:12:55.419Z
+http://149.245.192.168/d/47da58350f28e594/reborn.mpsl,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--2088bbff-1b21-5e4c-81e6-601a616d0930,60,,,telnet,2027-01-13T08:37:50.301Z
+e7bea68d7ee0b08f254b920dc8778c4c68a7202bd93668f9a061e940943c1377,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--5863458a-a1eb-583c-8697-8aa7dfd70787,60,,,http,2027-10-10T14:12:55.528Z
+118b7d323401814ea8b4e2562fc1e3a94e13837b73c1e97be898fe421538c0f8,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--fdeb9d6c-15c4-5f76-92de-576e317c361c,60,,,telnet,2027-10-10T14:12:55.546Z
+http://149.245.192.168:80/d/835e4bfad489344d/reborn.x86_64,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--dc330096-c904-59ba-a84d-cd02a01d3c9a,60,,,telnet,2027-01-13T08:37:50.427Z
+http://149.245.192.168:80/d/cf72c4fb9e2ec180/reborn.x86_64,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--bd3cb709-5c59-599c-bbd8-2fd97e135f13,60,,,telnet,2027-01-13T08:37:50.557Z
+http://net.zongkun.cc/ax1fTUCN5iyx7ARj584fO7RKbp8k3B2nvUDxeUPrOReAxE2m0ziuhjdjBBr3Bewm+-O+YkNet.arm7,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1570a2c1-e3b8-5394-acdd-ea23cb09ae27,60,,,,2027-01-13T08:37:50.619Z
+http://149.245.192.168:80/d/424ce4db12afc8ef/reborn.mips,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--033e2a98-a853-5bef-b1fe-71f9bf16955c,60,,,,2027-01-13T08:37:50.624Z
+0f1e2e33da0e16920abb4c3cf94973fc7715e569ec7ab8ffdca89baad7404813,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--3c8b9e59-5973-5e25-99b0-cda33b6cfe2b,60,,,,2027-10-10T14:12:55.752Z
+http://149.245.192.168:80/d/060b8b574612e8f4/reborn.x86_64,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f471e5ff-2518-5fc9-9061-b9b9a0d73aab,60,,,telnet,2027-01-13T08:37:50.693Z
+softvivo.pro,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--90930d64-11b0-5282-86b0-93afdf1b85c6,60,,,,2027-04-05T17:58:19.559Z
+http://79.124.40.86/w.sh,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--da044d7a-e8b4-5f1a-8eea-afd74637449e,60,,,,2027-01-13T08:37:50.748Z
+a0599468ba51b6857aac75b0a408433833c092c1714dd6cd8d8a24c40404f2e8,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e32d3942-a6da-527a-9d59-94124c4a4103,60,,,,2027-10-10T14:12:55.881Z
+143.198.134.33,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--3f638b4b-ebe5-5ff6-a7f3-4cb8b98e26f1,60,,,jupyter,2027-01-13T08:37:50.800Z
+87.106.142.172,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--90cafee2-076a-5dc7-a1e2-b33fc989fc3b,60,,,jupyter,2027-01-13T08:37:50.804Z
+70.34.214.138,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--ada4fdc7-371e-5c87-8bd2-56fddfdc8aae,60,,,,2027-01-13T08:37:50.808Z
+196.251.102.71,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--c4d4141a-f18c-56aa-b669-7b8fff9af61e,60,,,,2027-01-13T08:37:50.814Z
+http://149.245.192.168:80/d/c33b91a00d9c1b04/reborn.x86_64,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b9769b26-fcde-5430-ad6a-b84e89e361eb,60,,,telnet,2027-01-13T08:37:50.840Z
+9d1c733aee16b33c0a0687e561b4dc9fdc9f365387a5e76ee1985d0d7096cc05,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--fb6ae524-0cec-547f-9dbf-fcad3dc1c479,60,,,telnet,2027-10-10T14:12:55.968Z
+110.186.230.131,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--656edd78-a089-5d52-a07e-47a5b9d5b704,60,,,mirai,2027-01-13T08:37:50.849Z
+44682ba2a22b545642ac66421d7638f9496d9fc2e9215198d78f10b2f552cd27,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d2be6602-4665-5bbb-ab48-68dacdd4bcd7,60,,,telnet,2027-10-10T14:12:55.995Z
+db3dd42135bc04a38c5ada6c84fee3fddf62eb3baee23faf4f108b2f2522422d,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--0ff20bb4-2809-52a4-9c4a-b57124b29d06,60,,,,2027-10-10T14:12:56.005Z
+fdce366ad1db8fab10dcf4eddc0d607515cc181f528706078136f2f12a7f6de7,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--0e730c21-bb9a-5eea-b9b2-085874e957a4,60,,,,2027-10-10T14:12:56.010Z
+395df14569c718d48a2e2d5cd69757ddab45551fb7d3c283df03f039d04aee0b,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--0c4b18d5-de3b-5d9c-8506-5b7a4535b932,60,,,,2027-10-10T14:12:56.022Z
+b508892bcb301f1b92f49e0294a6391db535fb1d5ce351859ae0d94e0f5df70e,SHA256,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--21bc2e95-f6c7-533b-9892-490a37d4ddbe,60,,,,2027-10-10T14:12:56.032Z
+185.9.139.102,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4bc59d64-6085-5cf1-bcf6-edc1edeb14cc,60,,,mirai,2027-01-13T08:37:50.920Z
+http://149.245.192.168:80/d/7ae7001c83151ae6/reborn.x86_64,URL,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--20762b6f-4598-5b8c-8b4e-034b2c453661,60,,,telnet,2027-01-13T08:37:50.925Z
+190.109.251.133,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e976aca1-7518-57bf-a4a3-01872177a841,60,,,mirai,2027-01-13T08:37:50.953Z
+103.59.161.132,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--84ad9868-af4a-5e17-946f-1e121a5a42cf,60,,,artex,2027-01-13T08:37:50.988Z
+142.4.52.101,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--0af094de-7051-5843-a718-fd85e228b863,60,,,artex,2027-01-13T08:37:51.002Z
+185.242.234.219,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--9c7b7170-e1fc-52d8-8605-f89d3692f7aa,60,,,artex,2027-01-13T08:37:51.034Z
+6.199.14.34.bc.googleusercontent.com,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--0b16c846-3a2e-5d4e-98da-c125733c13f1,60,,,GIF,2027-04-05T17:58:20.049Z
+182.64.236.35.bc.googleusercontent.com,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--20b07ed6-cedb-5fdf-9a17-c9437d6cbc56,60,,,GIF,2027-04-05T17:58:20.152Z
+120.77.78.101,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--3025ce8d-e11b-5d4e-bfed-6b469a6d319d,60,,,HexStrike,2027-01-13T08:37:51.349Z
+134.122.163.188,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--1df7397f-1f5a-5b25-a643-7ce6ec047d3c,60,,,artex,2027-01-13T08:37:51.362Z
+155.117.82.155,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e18a5905-a489-59c6-a298-736e700784f2,60,,,artex,2027-01-13T08:37:51.496Z
+176.97.118.92,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--86409fe1-59d4-5aa3-9000-e620d5f2a305,60,,,artex,2027-01-13T08:37:51.521Z
+185.242.3.33,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--eda38695-aab4-5a35-82f4-5ae3b1cc9e66,60,,,artex,2027-01-13T08:37:51.525Z
+185.56.162.228,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d73ea5fa-8fa8-5baa-aecf-f4130b73b4f7,60,,,HexStrike,2027-01-13T08:37:51.535Z
+192.238.246.131,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--8a856bba-dc90-5e52-9a9c-c709ac2f642e,60,,,artex,2027-01-13T08:37:51.556Z
+192.253.238.43,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--33365017-137d-5734-b73c-89b8137c45cb,60,,,HexStrike,2027-01-13T08:37:51.568Z
+23.131.220.32,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e7bdfb5e-bf47-5c3a-9110-7271076b4c80,60,,,artex,2027-01-13T08:37:51.628Z
+47.237.178.84,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--3f03b4f6-3286-5e41-bc05-fb6ca97ae0ac,60,,,artex,2027-01-13T08:37:52.008Z
+47.96.129.176,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--6bdad935-fe5e-572d-ba60-b2eb4e6df09d,60,,,HexStrike,2027-01-13T08:37:52.652Z
+104.253.124.104,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--4a7ceb9b-7207-5d18-b5c6-c73831ade7d6,60,,,artex,2027-01-13T08:37:53.192Z
+202.61.72.178,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d720f3a6-1c7c-5c3e-b722-6272226d862e,60,,,artex,2027-01-13T08:37:53.272Z
+38.55.215.6,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--48d795c8-7e90-5013-b976-798183df3ca6,60,,,artex,2027-01-13T08:37:53.277Z
+98.158.30.144,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--85423522-5bd3-5ee4-b67a-0bbcde91863a,60,,,CyberStrikeAI,2027-01-13T08:37:53.373Z
+ddawdwadawd-59764.portmap.io,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--e013f77d-bd4c-533e-83df-6ad9db627697,60,,,mwdb,2027-04-05T17:58:22.331Z
+fvsp82rltu.localto.net,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--c2f5bcb2-fc16-567e-a313-a2923202c658,60,,,mwdb,2027-04-05T17:58:22.337Z
+quw2z6051m.localto.net,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7d047d4c-de01-53bb-ac61-752f94fcc041,60,,,mwdb,2027-04-05T17:58:22.344Z
+cxjdo-2a00-5400-e050-37d8-2ce0-67be-c5a0-77ae.run.pinggy-free.link,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--f350a649-4c55-5c91-8024-ffb960a8acd7,60,,,mwdb,2027-04-05T17:58:22.350Z
+1plfp74u9s.localto.net,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b307087e-832c-5138-a450-df20af9dd986,60,,,mwdb,2027-04-05T17:58:22.356Z
+openhaha198-61934.portmap.host,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7f6e5aeb-d170-5df3-8498-b05cce16cea0,60,,,mwdb,2027-04-05T17:58:22.362Z
+38.9.99.87,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--25d1a9dd-0424-53e6-a231-594e4c813944,60,,,Sliver,2027-01-13T08:37:53.554Z
+154.3.34.178,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--2c8bb214-e368-529e-89c3-71e836db66db,60,,,Sliver,2027-01-13T08:37:53.565Z
+167.254.240.106,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--07083561-b965-563e-9488-02387502770e,60,,,Sliver,2027-01-13T08:37:53.583Z
+androsuports.online,DNS,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--01cb6f70-30fa-51fd-b8c9-f063e16a73af,60,,,KIOdropperkit,2027-04-05T17:58:22.451Z
+207.246.125.147,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--7290a542-29d5-5226-8698-1cc323cd7403,60,,,artex,2027-01-13T08:37:53.683Z
+103.1.43.238,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--b2332a55-fc04-5a4a-b693-2c318801b822,60,,,artex,2027-01-13T08:37:53.705Z
+104.253.124.126,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--42b6fcb7-b3f7-57cb-89df-d35a087e0133,60,,,artex,2027-01-13T08:37:53.714Z
+113.45.32.226,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--810c1bd7-5c66-5300-b675-7d05cd1b1825,60,,,hermes-agent,2027-01-13T08:37:53.726Z
+121.235.142.248,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d6e7c4d1-21cc-527c-be26-ce13054d7c4b,60,,,hermes-agent,2027-01-13T08:37:53.731Z
+149.28.46.105,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--88780221-42ef-5eea-b804-983425239583,60,,,artex,2027-01-13T08:37:53.756Z
+23.248.233.164,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--d434b335-0626-5d22-98b0-bad083ef168d,60,,,artex,2027-01-13T08:37:53.821Z
+8.220.84.89,IPV4,VISI Threat Intelligence (Threat Fox | Abuse.ch),indicator--8a9b42ee-6aaf-5512-8037-408ad02c9452,60,,,artex,2027-01-13T08:37:53.878Z
+checkbot.stage2.auto,DNS,VISI Threat Intelligence (AlienVault),indicator--027b363e-f15b-5814-95f2-a46dfb0f1648,60,,,browser extension,2027-09-25T00:32:50.835Z
+api.battlemetrics.com,DNS,VISI Threat Intelligence (AlienVault),indicator--b44f488f-a9e4-56e8-a2ad-b1d513f65bdd,60,,,browser extension,2027-09-25T00:32:50.835Z
+whturretgrid.buzz,DNS,VISI Threat Intelligence (AlienVault),indicator--a75a4802-171d-5e6f-af9e-ef2cde3f0dac,60,,,browser extension,2027-04-05T18:08:27.260Z
+whstaticnode.buzz,DNS,VISI Threat Intelligence (AlienVault),indicator--96f488b0-5937-52f5-af79-42c7a5801452,60,,,browser extension,2027-04-05T18:08:27.260Z
+whsparkrelay.cfd,DNS,VISI Threat Intelligence (AlienVault),indicator--d03e255c-f5af-59d8-afe6-81c4d15740c2,60,,,browser extension,2027-04-05T18:08:27.260Z
+whflarewatch.buzz,DNS,VISI Threat Intelligence (AlienVault),indicator--6f6e3c89-fadf-569e-96ab-260cbf82484d,60,,,browser extension,2027-04-05T18:08:27.260Z
+whcachesync.bond,DNS,VISI Threat Intelligence (AlienVault),indicator--7fa46b40-359c-5d95-8270-e939472955f8,60,,,browser extension,2027-04-05T18:08:27.260Z
+whcablesync.cfd,DNS,VISI Threat Intelligence (AlienVault),indicator--03213de0-0695-5f41-9bac-fb602aa53eb7,60,,,browser extension,2027-04-05T18:08:27.260Z
+whboltgauge.bond,DNS,VISI Threat Intelligence (AlienVault),indicator--d53630bc-58e0-5928-827a-b534f9a89d1a,60,,,browser extension,2027-04-05T18:08:27.260Z
+whbeaconloop.bond,DNS,VISI Threat Intelligence (AlienVault),indicator--1978b07f-917f-54b4-87fe-01bdef088aa9,60,,,browser extension,2027-04-05T18:08:27.260Z
+whapirelay.cfd,DNS,VISI Threat Intelligence (AlienVault),indicator--831e7c7f-860b-5db1-81ee-553d6f675e46,60,,,browser extension,2027-04-05T18:08:27.260Z
+webstatichelp.com,DNS,VISI Threat Intelligence (AlienVault),indicator--a9bbc44a-bc07-5b1f-808a-b67da4a3fc20,60,,,browser extension,2027-04-05T18:08:27.260Z
+staticwebhelp.com,DNS,VISI Threat Intelligence (AlienVault),indicator--0b995cb2-bb2b-5cab-90ec-933b8d921d1c,60,,,browser extension,2027-04-05T18:08:27.260Z
+edge-webcache.buzz,DNS,VISI Threat Intelligence (AlienVault),indicator--8fa9f92a-4527-586c-9e49-6aa8c273dd8e,60,,,browser extension,2027-04-05T18:08:27.260Z
+cdn-apihub.org,DNS,VISI Threat Intelligence (AlienVault),indicator--2b455365-9324-5b79-9ac5-169a74dab552,60,,,browser extension,2027-04-05T18:08:27.260Z
+https://whsparkrelay.cfd,URL,VISI Threat Intelligence (AlienVault),indicator--297c2e76-9065-504d-a7b1-bd9ef2ca37ab,60,,,browser extension,2027-01-13T08:47:58.434Z
+https://whflarewatch.buzz,URL,VISI Threat Intelligence (AlienVault),indicator--79ca0905-d150-5e15-a011-e806607be027,60,,,browser extension,2027-01-13T08:47:58.434Z
+https://whbeaconloop.bond,URL,VISI Threat Intelligence (AlienVault),indicator--fe86d866-6085-5355-a1b1-7605b9304565,60,,,browser extension,2027-01-13T08:47:58.434Z
+https://webstatichelp.com/privacy.html,URL,VISI Threat Intelligence (AlienVault),indicator--6201c385-526f-518b-83e1-9a6d1b5689bf,60,,,browser extension,2027-01-13T08:47:58.434Z
+https://staticwebhelp.com/privacy.html,URL,VISI Threat Intelligence (AlienVault),indicator--dea4c67e-f0ef-5d25-978d-add049c58b97,60,,,browser extension,2027-01-13T08:47:58.434Z
+https://staticwebhelp.com/api/steam/cookies,URL,VISI Threat Intelligence (AlienVault),indicator--31bf02d6-6880-51cc-9038-5ec93c24a378,60,,,browser extension,2027-01-13T08:47:58.434Z
+https://staticwebhelp.com/api/bots/send-verification-trade,URL,VISI Threat Intelligence (AlienVault),indicator--4b097f45-a4d6-5637-9e15-70f697019419,60,,,browser extension,2027-01-13T08:47:58.434Z
+fc79fbaefc2768233e3b3519cd8068ec5861da2eff4c43f5e2fe973c1acfeace,SHA256,VISI Threat Intelligence (AlienVault),indicator--6a79bc40-d9b9-5596-b494-e840312444f6,60,,,browser extension,2027-10-10T14:23:03.557Z
+faf325fc9c4ae2249d057c93d6b668d6a1440979d7d44661df9b5191d4d7e839,SHA256,VISI Threat Intelligence (AlienVault),indicator--79b24fa4-be9f-5c0d-a956-262eb711448f,60,,,browser extension,2027-10-10T14:23:03.557Z
+f606a3c42fc3b08aedebba038b47ec7251c2943d21cce600d5067f41f60b0418,SHA256,VISI Threat Intelligence (AlienVault),indicator--d02440f0-ef6a-5728-b357-4ae58065cc54,60,,,browser extension,2027-10-10T14:23:03.557Z
+eb3d9abfaf5c6555d6105fda0ec3d62267bc90aca7699289d8a678f3da248749,SHA256,VISI Threat Intelligence (AlienVault),indicator--6563f2bf-c31b-5dd7-8fe1-b68f82e72cd3,60,,,browser extension,2027-10-10T14:23:03.557Z
+dff69a04ba31303aed7154f5e510bb50f38a097f733580bd6d7a932ab755c695,SHA256,VISI Threat Intelligence (AlienVault),indicator--f49aaadb-3ebf-5244-b347-c10b20d325db,60,,,browser extension,2027-10-10T14:23:03.557Z
+de5bed3d863a9b1f60addd484dbea6295dbe5d376ee39def1073cb38360684b4,SHA256,VISI Threat Intelligence (AlienVault),indicator--c0330081-c617-515a-903e-fec65ddd9137,60,,,browser extension,2027-10-10T14:23:03.557Z
+dad9fb2787734f3a9382e63cf9ead96ddf367d379e96983919f7a8e7b3ddf860,SHA256,VISI Threat Intelligence (AlienVault),indicator--84f8d4d3-f513-5759-b643-ba1366f4ca79,60,,,browser extension,2027-10-10T14:23:03.557Z
+d15bcae6485c9fc6c8768b8391eeebd7999341cac07fbb1302b914ef3d3527c8,SHA256,VISI Threat Intelligence (AlienVault),indicator--c30f22cf-4d9c-509a-888a-11d00812bcce,60,,,browser extension,2027-10-10T14:23:03.557Z
+cb5988ccf1d80b1f62659034a84c7559a9d7f47c918eba7f54556d3a0598f9b4,SHA256,VISI Threat Intelligence (AlienVault),indicator--64a63a9f-3a08-51a9-a142-173887c22e63,60,,,browser extension,2027-10-10T14:23:03.557Z
+ca982af2bd77396025a8625132352b1aa6c35e9a4cbe45b787b1d3c9c8bdaa97,SHA256,VISI Threat Intelligence (AlienVault),indicator--215148f1-2880-5574-8957-61b77dc96731,60,,,browser extension,2027-10-10T14:23:03.557Z
+c54984bc8755d3752885d7cefc72fa5befb4fe71f65d39042cba34122190f3ab,SHA256,VISI Threat Intelligence (AlienVault),indicator--0e835fd4-689e-52e5-a119-8efabb5b3ce6,60,,,browser extension,2027-10-10T14:23:03.557Z
+b927b6d179c79f4dda08d366ddd51adb21bc39b0aed23fd25685a613053699ed,SHA256,VISI Threat Intelligence (AlienVault),indicator--99d0d553-e764-57a7-882c-a1b15d0c352c,60,,,browser extension,2027-10-10T14:23:03.557Z
+b8c72b8aff16615b11b19a488955b8a96cd6c002f5f45c5bd3eedcaf469da1ea,SHA256,VISI Threat Intelligence (AlienVault),indicator--49a5dc74-06c1-54c1-a432-84cfe3b46aaa,60,,,browser extension,2027-10-10T14:23:03.557Z
+a6dd853b7a2c67607833ca59ef314ab4618cce9d1f7fe1cf6def967275cf400b,SHA256,VISI Threat Intelligence (AlienVault),indicator--9846feb3-95aa-53a6-8ad4-59b12bb1d3a2,60,,,browser extension,2027-10-10T14:23:03.557Z
+a47e3575470ec46f305985bb42e1938024b47a5d6063aeeb24b9b1ae08f5b493,SHA256,VISI Threat Intelligence (AlienVault),indicator--cd73a222-1d41-5625-8a70-61f73873b077,60,,,browser extension,2027-10-10T14:23:03.557Z
+a11eb0ad902495b6019533f89a098f00028552397009bea8f68a2396d5abbdc6,SHA256,VISI Threat Intelligence (AlienVault),indicator--3482da58-8afb-5dbb-a3e3-9e163e11415f,60,,,browser extension,2027-10-10T14:23:03.557Z
+a08d9eeeacc26ee6d30d86cd372145ebbedade2b2e2ec44ed6494030b7764358,SHA256,VISI Threat Intelligence (AlienVault),indicator--94a7ebc4-3db3-5f90-9d32-c6daa278951a,60,,,browser extension,2027-10-10T14:23:03.557Z
+a066b19288c2350a47eb02d79cd23dfa296f9b00c08d28e7069553305dc2faa9,SHA256,VISI Threat Intelligence (AlienVault),indicator--0282f75a-1ecf-5b42-a964-3853776f345c,60,,,browser extension,2027-10-10T14:23:03.557Z
+9f2cc7b071293cf23d4d51a7ec78baef764b813febfe0886449fc232944f6de5,SHA256,VISI Threat Intelligence (AlienVault),indicator--7e01a621-2964-5d35-b5a8-757368e4ba31,60,,,browser extension,2027-10-10T14:23:03.557Z
+9c972e79e0012fc169f6750091c71828764e43266da5ca10cb83d5759874d64d,SHA256,VISI Threat Intelligence (AlienVault),indicator--2b7ad05e-7cbf-5fc7-9948-c6be3a6e8a12,60,,,browser extension,2027-10-10T14:23:03.557Z
+943bf82405d47b8c4656b426afee40ddd38e96e01a1f7c9cc049219647bacba1,SHA256,VISI Threat Intelligence (AlienVault),indicator--241c89f4-faca-5448-bf11-8698242aae70,60,,,browser extension,2027-10-10T14:23:03.557Z
+9236269917c1acb747b39c63e2a6002f86690f6174b97fcec78d5239fccd8343,SHA256,VISI Threat Intelligence (AlienVault),indicator--6c4d3ab9-038d-5aaf-8ff7-59a7a5d7535d,60,,,browser extension,2027-10-10T14:23:03.557Z
+9167b3e6e308c8b4911953674fd25e1bacb0bd130e1ff7d445ae6c042bbd698d,SHA256,VISI Threat Intelligence (AlienVault),indicator--00ec638e-9fb3-5728-b2ce-deed4390bcc2,60,,,browser extension,2027-10-10T14:23:03.557Z
+8c798981a6ccaab7b1a30b718b6e4a1b08ce8e750136ca9cc508927fe89c181e,SHA256,VISI Threat Intelligence (AlienVault),indicator--94c4b350-f4ed-5eb8-bd1b-c03bd20d19f1,60,,,browser extension,2027-10-10T14:23:03.557Z
+8af3a69b08866e585f7ac0c0201e461af04785e153a965f185f72086dba54621,SHA256,VISI Threat Intelligence (AlienVault),indicator--f8bea6aa-8ca9-59fb-8540-2d29faaf2914,60,,,browser extension,2027-10-10T14:23:03.557Z
+8548a7c225043662698ece8397fca684f037674c6f0b1f02472769cc5b20d320,SHA256,VISI Threat Intelligence (AlienVault),indicator--a2df9eda-5ad6-5d82-a7c4-0ece4a9a69a8,60,,,browser extension,2027-10-10T14:23:03.557Z
+6b1dcecfae6d17f978d2d8b6bb482681de8c794fbe901b416c3a42a7384145fb,SHA256,VISI Threat Intelligence (AlienVault),indicator--7acea84e-6673-58cf-9509-4a7ad722f30e,60,,,browser extension,2027-10-10T14:23:03.557Z
+6acbbc8a076ee510ce8b2dc76323fd5e862c432b6bb0220b2239cf97a5883241,SHA256,VISI Threat Intelligence (AlienVault),indicator--35051f69-ccf0-57d3-bd86-b41a9a9c573c,60,,,browser extension,2027-10-10T14:23:03.557Z
+6a0228c0787f2c7afe9289cf446544e59a3ca356a0c826f58e8bdc83c8c1f7c0,SHA256,VISI Threat Intelligence (AlienVault),indicator--1190a8c1-4587-5d31-9e61-e30bfed1530a,60,,,browser extension,2027-10-10T14:23:03.557Z
+6659b671d07bd3d0df2b0a878cf81170598af9aba7254b0bd63e5a5130e5b9aa,SHA256,VISI Threat Intelligence (AlienVault),indicator--b1235c42-a999-5387-b22d-4e452e224b57,60,,,browser extension,2027-10-10T14:23:03.557Z
+5b0f9bde4b8290b14b6625d7c4f3648b7e3ed24c093e329f48de6701327bed61,SHA256,VISI Threat Intelligence (AlienVault),indicator--13e638a6-c6be-5bc6-a5c2-12c38dc25ddb,60,,,browser extension,2027-10-10T14:23:03.557Z
+536ef5e1bbcd0787e2fd6f02a0ae75434df35de379a81f7e55f78ad62f9e9ed4,SHA256,VISI Threat Intelligence (AlienVault),indicator--ced5bcdc-a325-5f3e-b69b-06dcfe7c70d8,60,,,browser extension,2027-10-10T14:23:03.557Z
+4d00d3d597ec893ec76118e5fd2d40b5c1f472769f050cd38434c2a65e330d69,SHA256,VISI Threat Intelligence (AlienVault),indicator--6dddcbd8-7eaf-5288-88e9-d03f18c0d5cb,60,,,browser extension,2027-10-10T14:23:03.557Z
+45e6df93f5fb600a9ab64e6545dfe8b43a0c7c3cfd770f35d7b8e6103b3edf2c,SHA256,VISI Threat Intelligence (AlienVault),indicator--51128865-938c-53e8-a3db-59ca06a94d31,60,,,browser extension,2027-10-10T14:23:03.557Z
+449f2b7f5e9abe74a0fd9ebe087bf6a907e0b3786c89e6821739c4c6c1d4a990,SHA256,VISI Threat Intelligence (AlienVault),indicator--07b84e50-419a-51b2-865f-43e2ad62d9a3,60,,,browser extension,2027-10-10T14:23:03.557Z
+3f602aecfcefe69aa22559e0ad4e031653e231a6624b31ef1a18241d797ad9f8,SHA256,VISI Threat Intelligence (AlienVault),indicator--562608e2-f0b9-5761-a663-de33d3f9e87b,60,,,browser extension,2027-10-10T14:23:03.557Z
+39cc2019e2f665236a43a4b18029a5bdb2ba89c2fa391e371142c641b4f86e63,SHA256,VISI Threat Intelligence (AlienVault),indicator--bff71235-1b65-59a8-a457-a735a80c66dd,60,,,browser extension,2027-10-10T14:23:03.557Z
+3931b99f10d036057672b4bd5fb3c1109eaa0ed9780e4ad425d7183acf9e41b9,SHA256,VISI Threat Intelligence (AlienVault),indicator--5d6fd48e-104f-53c4-89ee-abcff42332f2,60,,,browser extension,2027-10-10T14:23:03.557Z
+36f6347b680917d7f2941ceaf8a3aa1224a2f2e7856c2bdac3a84952c3b210c3,SHA256,VISI Threat Intelligence (AlienVault),indicator--0f913047-37f9-5831-bd0f-a5fa338efcd5,60,,,browser extension,2027-10-10T14:23:03.557Z
+31800b7896740c5cf49c39ba75cc2d98ef1142dac2d5267cc0d53d44d8930e1b,SHA256,VISI Threat Intelligence (AlienVault),indicator--11ab470f-9785-5308-b5e4-74b4f15129aa,60,,,browser extension,2027-10-10T14:23:03.557Z
+25abcdb590498c0d15c1c362450f74a5bf69dca2e8d28a1d3329f482d735ce8e,SHA256,VISI Threat Intelligence (AlienVault),indicator--3a927e23-dd0f-507b-99fc-685613f8abde,60,,,browser extension,2027-10-10T14:23:03.557Z
+1fc2069022740d09f9a32f8494b7888319d16d2b99c2ad47d22094877c9f106a,SHA256,VISI Threat Intelligence (AlienVault),indicator--ad21ff81-c90f-516a-97a3-00587663e99f,60,,,browser extension,2027-10-10T14:23:03.557Z
+1ad148dcde84f63fb0446efcf089dd996793b47122e8c8afcd4033d21000c3f1,SHA256,VISI Threat Intelligence (AlienVault),indicator--93b0150a-9762-5a35-b7c0-32d7d45ff397,60,,,browser extension,2027-10-10T14:23:03.557Z
+179262a4ed439f85c03f28b23615d3dd55e7c0939d09eb803fe21f748fdfb3b3,SHA256,VISI Threat Intelligence (AlienVault),indicator--e8e9f882-aebd-55c6-985a-eec5adb31430,60,,,browser extension,2027-10-10T14:23:03.557Z
+0e083ed0816f158f988c6ebc6795cf4eb1589b38c1728c3500bbccdb5eb9caa6,SHA256,VISI Threat Intelligence (AlienVault),indicator--c1d3c818-ecc3-51a1-92cc-3b9005975d6f,60,,,browser extension,2027-10-10T14:23:03.557Z
+0b0100631561d40c3bd4a367347d1b8243535c127422f09b3bb5e887d8bbd41d,SHA256,VISI Threat Intelligence (AlienVault),indicator--a357409e-0526-5a08-b532-1c32ad04e7fa,60,,,browser extension,2027-10-10T14:23:03.557Z
+92.118.56.219,IPV4,VISI Threat Intelligence (AlienVault),indicator--5a67523f-aef4-578e-81e1-e3703d7aa75a,60,,,ai offensive frameworks,2027-01-13T04:19:08.434Z
+64.7.199.201,IPV4,VISI Threat Intelligence (AlienVault),indicator--3407c40e-db56-566f-8583-34cd9b241307,60,,,ai offensive frameworks,2027-01-13T04:19:08.434Z
+45.136.15.209,IPV4,VISI Threat Intelligence (AlienVault),indicator--b7b6a4fb-c316-53bf-bd5e-bc1738d962fc,60,,,ai offensive frameworks,2027-01-13T04:19:08.434Z
+38.49.210.117,IPV4,VISI Threat Intelligence (AlienVault),indicator--5ebdd8de-82b6-5184-b58a-a5039b17a9c2,60,,,ai offensive frameworks,2027-01-13T04:19:08.434Z
+137.220.145.62,IPV4,VISI Threat Intelligence (AlienVault),indicator--397a591e-3148-5069-a8ee-4683fb241df5,60,,,ai offensive frameworks,2027-01-13T04:19:08.434Z
+111.90.158.78,IPV4,VISI Threat Intelligence (AlienVault),indicator--5e32f04d-48a8-5983-8e0b-896080fc3c35,60,,,ai offensive frameworks,2027-01-13T04:19:08.434Z
+qd.cloudfff.com,DNS,VISI Threat Intelligence (AlienVault),indicator--3d9790a1-6f36-5a10-acd8-6eab52776ab4,60,,,channel-based tracking,2027-09-24T15:51:29.835Z
+elsalama.ssec.com.sa,DNS,VISI Threat Intelligence (AlienVault),indicator--db7959a4-1390-542c-b328-b019fd0cb731,60,,,channel-based tracking,2027-09-24T15:51:29.835Z
+yubyte.com,DNS,VISI Threat Intelligence (AlienVault),indicator--9c3273f7-9ac1-52aa-843e-552f6ff7df81,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+un3373package.com,DNS,VISI Threat Intelligence (AlienVault),indicator--ecb930d3-f043-58ac-a8d1-7237d92c96ae,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+typescripthub.com,DNS,VISI Threat Intelligence (AlienVault),indicator--89ba613a-690e-5ccb-9ea5-36a475704a77,60,,,cdn poisoning,2027-04-05T09:27:06.260Z
+trxusdtvip.com,DNS,VISI Threat Intelligence (AlienVault),indicator--a669981b-794a-5de3-b54a-f4aa0ff0d2ab,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+taojunhvac.com,DNS,VISI Threat Intelligence (AlienVault),indicator--b35a2040-f281-5f5c-bcdd-6153b76e4e70,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+sachipackage.es,DNS,VISI Threat Intelligence (AlienVault),indicator--31b2d7c1-e6cf-5075-a1f6-7b20cef1b510,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+roohanihealing.com,DNS,VISI Threat Intelligence (AlienVault),indicator--8769fdef-5617-5f5c-960c-6de947814b33,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+milkandsugardesign.com,DNS,VISI Threat Intelligence (AlienVault),indicator--b3d55ecf-7520-585d-b116-f4039f91f3de,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+ldysalol.top,DNS,VISI Threat Intelligence (AlienVault),indicator--0af04820-1e67-52d1-b1ed-bc4472c031ba,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+kliadmin.com,DNS,VISI Threat Intelligence (AlienVault),indicator--8cdf858a-b748-5dae-b7dc-53f39d3bc8c2,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+jetgoalsafety.com,DNS,VISI Threat Intelligence (AlienVault),indicator--bbec0e00-3a47-5bec-b041-2c07e939d8eb,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+javascript.skin,DNS,VISI Threat Intelligence (AlienVault),indicator--171e0f22-0c24-56e0-92ca-0d8e6d77a728,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+hkszlife.com,DNS,VISI Threat Intelligence (AlienVault),indicator--0231c1fe-0ed1-5f52-96d4-fe9590ced873,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+globalxtep.com,DNS,VISI Threat Intelligence (AlienVault),indicator--a2aefc95-8b5d-51c5-8060-54ca8fc79678,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+ghanagas.com.gh,DNS,VISI Threat Intelligence (AlienVault),indicator--5f0fe2ce-f151-5169-8de7-2d41384ffccc,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+fromtheether.com,DNS,VISI Threat Intelligence (AlienVault),indicator--e5eb2032-c5ee-5362-9ff7-cf4dfcaaf517,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+francevictimesdordogne.fr,DNS,VISI Threat Intelligence (AlienVault),indicator--07471c73-c06f-5454-a476-c7ad0a020d87,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+elemro-solar.com,DNS,VISI Threat Intelligence (AlienVault),indicator--4a64b8f5-3d8f-5a8a-933b-ae2458396d47,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+douglascormack.co.uk,DNS,VISI Threat Intelligence (AlienVault),indicator--e31d2b8d-efe6-5750-8b4b-1d6bef620fcc,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+corebridgewellness.com,DNS,VISI Threat Intelligence (AlienVault),indicator--e88b3f13-4bde-5902-ad37-fbcc247a4682,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+cloudfff.com,DNS,VISI Threat Intelligence (AlienVault),indicator--148a6b49-053b-53bb-82ff-fb288994c077,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+carlyraeinteriors.com,DNS,VISI Threat Intelligence (AlienVault),indicator--51ac3ca1-c022-5e5e-9fb3-3c350b4ee936,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+captivationphotography.com,DNS,VISI Threat Intelligence (AlienVault),indicator--80784bf4-f876-59f8-bf1a-30f1d7f2b87c,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+barnum-creative.com,DNS,VISI Threat Intelligence (AlienVault),indicator--831a6e35-ec24-50c1-bf63-98ef31b5f74c,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+baijiasecurity.com,DNS,VISI Threat Intelligence (AlienVault),indicator--d5dbee46-4d4e-5173-9405-0a2a9ff217ca,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+agclead.com,DNS,VISI Threat Intelligence (AlienVault),indicator--b9bfab78-3ad1-592b-a2c6-afdbe50b0a59,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+acdcpowerjam.dk,DNS,VISI Threat Intelligence (AlienVault),indicator--5d38c853-b74b-5256-b8f8-313572547122,60,,,channel-based tracking,2027-04-05T09:27:06.260Z
+45.200.16.159,IPV4,VISI Threat Intelligence (AlienVault),indicator--564361cd-57c6-5682-9bf3-c0b89b13bdc6,60,,,channel-based tracking,2027-01-13T00:06:37.434Z
+103.112.97.105,IPV4,VISI Threat Intelligence (AlienVault),indicator--b272166d-960c-5de6-9b69-0ccf6d5dbf55,60,,,channel-based tracking,2027-01-13T00:06:37.434Z
+qd.typescripthub.com,DNS,VISI Threat Intelligence (AlienVault),indicator--c1887f6a-c437-5636-aeed-8113e3f60fc7,60,,,cdn poisoning,2027-09-25T07:10:09.835Z
+nav.scriptcachehub.com,DNS,VISI Threat Intelligence (AlienVault),indicator--e299374b-e2dc-5e74-8df5-3823cf398431,60,,,cdn poisoning,2027-09-25T07:10:09.835Z
+m.danawo.top,DNS,VISI Threat Intelligence (AlienVault),indicator--1302955d-9a2d-5523-9706-dae8fb02046b,60,,,cdn poisoning,2027-09-25T07:10:09.835Z
+file.cdnfile.io,DNS,VISI Threat Intelligence (AlienVault),indicator--601fd108-56d7-5e1e-b6ba-e5e466acd1f9,60,,,cdn poisoning,2027-09-25T07:10:09.835Z
+aj.typescripthub.com,DNS,VISI Threat Intelligence (AlienVault),indicator--828e2c6d-8de2-5d1f-b5a1-0b5ba19bef10,60,,,cdn poisoning,2027-09-25T07:10:09.835Z
+adm.typescripthub.com,DNS,VISI Threat Intelligence (AlienVault),indicator--b0146724-94fa-50ea-b7db-64b5af184c8c,60,,,cdn poisoning,2027-09-25T07:10:09.835Z
+adm.scriptcachehub.com,DNS,VISI Threat Intelligence (AlienVault),indicator--08210fcd-a3dc-5733-b416-f5af1d0196c7,60,,,cdn poisoning,2027-09-25T07:10:09.835Z
+usyjbmzvbldtgxq.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--f8ca80be-7213-50e6-a04e-f21184623034,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+tempb.work,DNS,VISI Threat Intelligence (AlienVault),indicator--12ab198c-805d-5d94-8f0e-5decf0a55149,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+splflu3jk8hpf6u.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--d309fd00-316c-5183-828c-52d5415e7c66,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+sofascoree.top,DNS,VISI Threat Intelligence (AlienVault),indicator--130ebb2c-c3cf-54ee-a215-572a6a411082,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+sa8o30vilxyddm5.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--de12bfce-0276-5cd7-933f-b9f358977c52,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+rwfed7fg8h9b90h.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--ac4b5698-f6bb-5f0c-8401-24e4b18b5834,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+rheetlan446qu9p.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--83b432e1-3900-5714-adfd-e44b4f8ea86e,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+replicawrist.top,DNS,VISI Threat Intelligence (AlienVault),indicator--5ee1b43e-449d-5246-acf9-4d39f10097a3,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+rabbitio.top,DNS,VISI Threat Intelligence (AlienVault),indicator--770084ff-e8b5-5e02-97e2-00f79a0b3960,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+pumpfun.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--1e3b4585-1c04-5df3-8417-d20b4f0ee0be,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+oj0p0prcubv3fd2.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--544b0280-c2ca-577e-917f-b1097f83ce4a,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+ntudakvh55dpndc.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--9f1a78cb-a188-560a-a7e7-9fe33dc1ab44,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+ncrhs4rgw10p0uo.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--ed069b7f-c507-5d15-adcb-6f747e968e08,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+nairobichamber.co.ke,DNS,VISI Threat Intelligence (AlienVault),indicator--11edb8d3-bdb5-58d3-b064-dfdc6a42fda7,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+mintybrook.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--7b63986f-4814-58b2-9c11-bf5f43f42711,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+mineshop.top,DNS,VISI Threat Intelligence (AlienVault),indicator--5c307314-62af-5216-80dc-b83c020fe742,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+luckyminer04.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--a4876b88-ef4a-5e45-8630-23d310cc5f0e,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+luckyminer01.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--bb7b9d96-a2f2-50e9-9549-4dbd2c54cdfc,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+luckyminer.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--e3fd18b4-df4b-5b8b-acdb-2d74722475dd,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+lianliwork.top,DNS,VISI Threat Intelligence (AlienVault),indicator--797af799-3e9e-5a56-89e1-351a3e4eb11f,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+lgxklbgqojd0qx5.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--3a03c8fa-49e5-5ca9-806c-f88a1865d649,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+kimgoontv.com,DNS,VISI Threat Intelligence (AlienVault),indicator--eac053bf-924d-589e-87e1-7dd8be242d5a,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+ironafrica.com,DNS,VISI Threat Intelligence (AlienVault),indicator--3766c19f-2dc4-56bf-a56f-6502ccbab4d7,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+ironafrica.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--e37e7626-e3e6-5d8d-8454-c6385630d5a7,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+indiaa.top,DNS,VISI Threat Intelligence (AlienVault),indicator--c9c32c4a-e474-598e-b23f-16cfd3e5f484,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+hive-hash.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--492f8457-605a-5e1d-b0ca-c7ef676fb7ac,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+hdfcsec.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--955d874b-e037-597e-a097-0203f5eeedb0,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+globalinktrade.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--0a7175d1-80cf-5715-afbe-dd5777e7612b,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+galaagame.cc,DNS,VISI Threat Intelligence (AlienVault),indicator--92625786-9427-59a8-ba60-f9dcde6ad337,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+g1e9cnvdr4nityn.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--684c71ce-a0b2-57e2-9c89-36d456340826,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+elclasificado.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--048ea081-6f33-5ea9-be4e-7b70cfd87466,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+cubr.in,DNS,VISI Threat Intelligence (AlienVault),indicator--89028ab8-f0ea-5e00-a9ad-84df66131504,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+contract8.work,DNS,VISI Threat Intelligence (AlienVault),indicator--c18541c8-c2a9-5cb8-991e-97fe1df64368,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+cjcib.in,DNS,VISI Threat Intelligence (AlienVault),indicator--044ce861-4ae5-5d5d-ae01-0be005cae063,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+christpucr.org,DNS,VISI Threat Intelligence (AlienVault),indicator--8da7ab2d-e1c0-5ab1-a2f8-e32e346a6eac,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+ca4p13b0iulw24y.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--6c7c7060-3381-542c-907b-90abf92068c4,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+c512l53wklxd6g6.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--f160525d-3396-5290-91aa-a07c47488b9d,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+b4bchm8h92o3bnt.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--fc8fdf20-b4a4-5991-a4bc-957488f8d413,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+aeromall.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--31ce3439-f321-5abf-98a3-7c47909e7607,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+7fs6ykkmeetvzco.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--8f771df9-e9e8-512c-9c97-2bc4a6fcab41,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+6f17mdd8vzki5o8.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--c56f60da-f484-541f-a98e-7e5b90d7052f,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+47wy5ngzul2dfjl.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--f6715c15-0766-5cfa-8dfe-6c4e8afe39f5,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+30krubju1dfpds9.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--db8c45a7-ff3c-5d4f-ab8e-7cd118ff1db9,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+2whcg8c7y2hnvty.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--ab4d0d60-4aa2-54a0-83fb-1fd9d07da0e0,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+20hk6kyjca7dg69.icu,DNS,VISI Threat Intelligence (AlienVault),indicator--729d7f3f-ee02-5129-b8dd-138618018cf4,60,,,cdn poisoning,2027-04-06T00:45:46.260Z
+https://file.cdnfile.io/upload/m/file/2024-09/6-btn-1.js,URL,VISI Threat Intelligence (AlienVault),indicator--523ca09a-ff16-5481-8603-b030753f5646,60,,,cdn poisoning,2027-01-13T15:25:17.434Z
+https://aj.scriptcachehub.com,URL,VISI Threat Intelligence (AlienVault),indicator--3ee6c17b-8fca-510a-94b3-02b17c500198,60,,,cdn poisoning,2027-01-13T15:25:17.434Z
+http://scriptcachehub.com/adm/login,URL,VISI Threat Intelligence (AlienVault),indicator--14c64e3f-9eb6-5032-ba66-3e382e91416b,60,,,cdn poisoning,2027-01-13T15:25:17.434Z
+http://qd.scriptcachehub.com/channel/Z.M.LI/weifile/weifile.html,URL,VISI Threat Intelligence (AlienVault),indicator--0d63ca64-1ef0-59c8-bcdd-2507e0dde19e,60,,,cdn poisoning,2027-01-13T15:25:17.434Z
+http://aj.scriptcachehub.com/next-chain/frame.html,URL,VISI Threat Intelligence (AlienVault),indicator--21e0b532-025d-5dac-8b1c-aae0d51427bf,60,,,cdn poisoning,2027-01-13T15:25:17.434Z
+43.162.217.241,IPV4,VISI Threat Intelligence (AlienVault),indicator--5c336c00-4a7d-5f3d-97a7-4ddfe7324d18,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.162.133.89,IPV4,VISI Threat Intelligence (AlienVault),indicator--a3945dbf-cb42-5f6c-acc5-e4866938df9a,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.162.132.81,IPV4,VISI Threat Intelligence (AlienVault),indicator--6a588baf-51fa-5a30-a70a-92f54d6b90e3,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.159.193.195,IPV4,VISI Threat Intelligence (AlienVault),indicator--80bdea6c-6a73-512a-b9d8-b6d5ee6cda15,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.154.207.124,IPV4,VISI Threat Intelligence (AlienVault),indicator--d90411dd-ffe1-528f-b8b3-0ab6ac0c4304,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.135.87.132,IPV4,VISI Threat Intelligence (AlienVault),indicator--5a2faf26-ee78-53e4-b2fc-3ead90e4d3c1,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.135.41.35,IPV4,VISI Threat Intelligence (AlienVault),indicator--68e9b924-a2d5-5b6c-bf9d-ba10666ac164,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.135.19.148,IPV4,VISI Threat Intelligence (AlienVault),indicator--b6524eb2-cc24-5fe1-8e84-4c24faf1b92e,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.135.15.21,IPV4,VISI Threat Intelligence (AlienVault),indicator--c039b0c4-7bf1-5493-8f59-eff1e8be5bb1,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.132.198.185,IPV4,VISI Threat Intelligence (AlienVault),indicator--37cfbf1d-9db4-5b0f-a2b0-371eb5d32b12,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.132.193.105,IPV4,VISI Threat Intelligence (AlienVault),indicator--0289c010-74f4-532c-8046-39ec93fc2781,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.132.192.10,IPV4,VISI Threat Intelligence (AlienVault),indicator--9cec8e96-db40-546e-b016-24f55d5181a7,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.132.131.52,IPV4,VISI Threat Intelligence (AlienVault),indicator--505d4a92-9e92-5479-a8cb-516662008cc0,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.132.115.221,IPV4,VISI Threat Intelligence (AlienVault),indicator--b1e2c18f-4e5d-51f4-9c6d-47b9bef09788,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+43.129.162.44,IPV4,VISI Threat Intelligence (AlienVault),indicator--ec010436-b9d4-50ef-bb0e-d58095e5e5f2,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+150.109.104.46,IPV4,VISI Threat Intelligence (AlienVault),indicator--12a0916c-4892-5e36-be77-291caff7b01c,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+129.226.67.248,IPV4,VISI Threat Intelligence (AlienVault),indicator--d10caed1-1826-52ef-b548-712bc6f7bdb7,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+129.226.120.225,IPV4,VISI Threat Intelligence (AlienVault),indicator--fd3678e8-1d06-5343-b393-d22d40276b06,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+124.156.107.54,IPV4,VISI Threat Intelligence (AlienVault),indicator--2695f5dc-ed4d-5f4b-8a75-225ebcf2a00c,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+119.28.10.96,IPV4,VISI Threat Intelligence (AlienVault),indicator--0ae3fff3-1fa0-5e69-8a69-576217d2daee,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+101.32.76.2,IPV4,VISI Threat Intelligence (AlienVault),indicator--64028bbd-71dd-5bd7-bd26-1e61164f59c4,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+101.32.72.225,IPV4,VISI Threat Intelligence (AlienVault),indicator--d952d88b-a974-55b5-a852-f737f498828b,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+101.32.207.229,IPV4,VISI Threat Intelligence (AlienVault),indicator--f46c471e-bb8f-56f0-97a5-9b2a455e4c3a,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
+101.32.202.214,IPV4,VISI Threat Intelligence (AlienVault),indicator--5308382e-89cc-563c-8d05-9fea580e9b17,60,,,agentic offensive framework,2027-01-13T15:48:11.434Z
