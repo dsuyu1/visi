@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:40:02Z",
+  "generated": "2026-12-24T19:40:05Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
     "detonations": 24,
@@ -28,11 +28,11 @@
           "count": 1
         },
         {
-          "name": "NemesIISAutohunt",
+          "name": "CoinMiner",
           "count": 1
         },
         {
-          "name": "Panchan",
+          "name": "NemesIISAutohunt",
           "count": 1
         },
         {

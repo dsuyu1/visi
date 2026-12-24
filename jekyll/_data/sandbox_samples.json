@@ -1,7 +1,47 @@
 {
-  "generated": "2026-12-24T13:40:04Z",
+  "generated": "2026-12-24T19:40:07Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "bb4fd317e25647d1f0ee34436876dfc78096a3dfca4ce9606db359e9db5d4bb9",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-24",
+      "runs": 1,
+      "family": "CoinMiner",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
+        "<sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/bb4fd317e25647d1f0ee34436876dfc78096a3dfca4ce9606db359e9db5d4bb9/"
+    },
     {
       "sha256": "73fbcf643e9ba0601d8c67a08e6ae5574ea8b6afb8f57bf3f4abd103f94dff15",
       "md5": "",
@@ -41,47 +81,6 @@
         "/usr/libexec/qemu-binfmt/mipsel-binfmt-P <sample> <sample>"
       ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/73fbcf643e9ba0601d8c67a08e6ae5574ea8b6afb8f57bf3f4abd103f94dff15/"
-    },
-    {
-      "sha256": "a64fa8fd3a6e0639f7e091d412bf8da98bd5d037d757d144bea5d7a773431cd5",
-      "md5": "",
-      "sha1": "",
-      "file_type": "elf",
-      "size": null,
-      "os": "linux",
-      "guest": "Debian Linux",
-      "engine": "VISI Linux sandbox",
-      "date": "2026-12-24",
-      "runs": 1,
-      "family": "Panchan",
-      "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
-      "malscore": null,
-      "contained": true,
-      "attack": [],
-      "signatures": [],
-      "network": {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "contacted": [],
-        "http": [],
-        "dns": []
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [],
-      "mutexes": [],
-      "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) /usr/bin/qemu-x86_64 <sample>",
-        "/usr/bin/qemu-x86_64 <sample>"
-      ],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/a64fa8fd3a6e0639f7e091d412bf8da98bd5d037d757d144bea5d7a773431cd5/"
     },
     {
       "sha256": "adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42",
