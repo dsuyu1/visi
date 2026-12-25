@@ -1,10 +1,9 @@
 {
-  "generated": "2026-12-25T20:40:01Z",
+  "generated": "2026-12-25T22:04:48Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
     "detonations": 28,
-    "families": 15,
-    "contained": 28
+    "families": 15
   },
   "weeks": [
     {
@@ -13,7 +12,6 @@
       "detonations": 13,
       "linux": 9,
       "windows": 4,
-      "contained": 13,
       "families": [
         {
           "name": "Mirai",
@@ -103,7 +101,6 @@
       "detonations": 15,
       "linux": 1,
       "windows": 14,
-      "contained": 15,
       "families": [
         {
           "name": "DarkComet",

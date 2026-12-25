@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:40:03Z",
+  "generated": "2026-12-25T22:04:50Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -7,7 +7,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 6111380,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -18,7 +18,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -52,9 +51,22 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "<sample>"
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "arch": "x86_64, 64-bit little-endian",
+        "tlsh": "T13D564A03FCA555E9C0AAE2318A629253BB717C485F3123D73B50F7282F76BD06AB9750"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/e1711d12aadbf99d88134cbc9dcb9c9bb994fb201fc72e4ef48ee9c033b199f7/"
     },
     {
@@ -73,7 +85,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": 2.2,
-      "contained": true,
       "attack": [
         "T1036"
       ],
@@ -119,12 +130,31 @@
         "deleted": []
       },
       "registry_written": [],
-      "mutexes": [
-        "Local\\SM0:4688:304:WilStaging_02"
-      ],
+      "mutexes": [],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\246359a93a19e01aa6e3.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "mutexes": {
+          "count": 1,
+          "list": [
+            "Local\\SM0:4688:304:WilStaging_02"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T11DE65CD1D0ED93FB0E45056B7A2B9123E17788F68AFB931250B3E03169E15E375237A8"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211/"
     },
     {
@@ -143,7 +173,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 10,
-      "contained": true,
       "attack": [
         "T1047",
         "T1053.005",
@@ -379,162 +408,195 @@
         ]
       },
       "files": {
-        "dropped": [
-          {
-            "sha256": "c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
-            "name": "WmiApRpl.ini",
-            "type": "Unicode text, UTF-16, little-endian text, with very long lines (405), with CRLF line terminators",
-            "size": 29736
-          },
-          {
-            "sha256": "ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15",
-            "name": "WmiApRpl.h",
-            "type": "ASCII text, with CRLF line terminators",
-            "size": 3444
-          }
-        ],
+        "dropped": [],
         "written": [
           "C:\\Users\\<user>\\AppData\\Roaming\\GoogleUpdate.exe",
           "C:\\Users\\<user>\\AppData\\Local\\Temp\\tmp2A8E.tmp.bat",
-          "C:\\Windows\\System32\\wbem\\repository\\WRITABLE.TST",
-          "C:\\Windows\\System32\\wbem\\repository\\MAPPING1.MAP",
-          "C:\\Windows\\System32\\wbem\\repository\\MAPPING2.MAP",
-          "C:\\Windows\\System32\\wbem\\repository\\MAPPING3.MAP",
-          "C:\\Windows\\System32\\wbem\\repository\\OBJECTS.DATA",
-          "C:\\Windows\\System32\\wbem\\repository\\INDEX.BTR",
-          "\\Device\\KsecDD",
-          "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
-          "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2WMI SELF-INSTRUMENTATION EVENT PROVIDER",
-          "\\??\\WMIDataDevice",
-          "\\??\\PIPE\\lsarpc",
-          "\\??\\PIPE\\srvsvc",
-          "\\??\\PIPE\\wkssvc",
-          "\\??\\NUL",
-          "C:\\Windows\\System32\\Tasks\\GoogleUpdate",
-          "C:\\Windows\\System32\\Tasks\\OneDrive Standalone Update Task-S-1-5-21-1307227024-2560622824-3020216-1002",
-          "C:\\Windows\\System32\\Tasks\\OneDrive Reporting Task-S-1-5-21-1307227024-2560622824-3020216-1002",
-          "C:\\Windows\\System32\\Tasks\\OneDrive Startup Task-S-1-5-21-1307227024-2560622824-3020216-1002",
-          "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\perfTMP.dat",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP",
-          "C:\\Windows\\System32\\PerfStringBackup.INI"
+          "C:\\Windows\\System32\\Tasks\\GoogleUpdate"
         ],
         "deleted": [
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{AFBF9F1A-8EE8-4C77-AF34-C647E37CA0D9}.1.ver0x0000000000000000.db",
-          "C:\\Windows\\Tasks\\GoogleUpdate.job",
-          "C:\\Windows\\Tasks\\OneDrive Standalone Update Task-S-1-5-21-1307227024-2560622824-3020216-1002.job",
-          "C:\\Windows\\Tasks\\OneDrive Reporting Task-S-1-5-21-1307227024-2560622824-3020216-1002.job",
-          "C:\\Windows\\Tasks\\OneDrive Startup Task-S-1-5-21-1307227024-2560622824-3020216-1002.job",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl",
-          "C:\\Windows\\INF\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP"
+          "C:\\Windows\\Tasks\\GoogleUpdate.job"
         ]
       },
-      "registry_written": [
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProxyBypass",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\IntranetName",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\UNCAsIntranet",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\AutoDetect",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
-        "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
-        "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134426399102873049"
-      ],
+      "registry_written": [],
       "mutexes": [
-        "Local\\SM0:8832:168:WilStaging_02",
-        "PJ3l0HIyWiLH",
-        "Local\\SM0:8832:64:WilError_03",
-        "Local\\ZonesCacheCounterMutex",
-        "Local\\ZonesLockedCacheCounterMutex",
-        "Local\\SM0:7420:168:WilStaging_02",
-        "Local\\SM0:9212:168:WilStaging_02",
-        "Local\\SM0:4748:168:WilStaging_02",
-        "Local\\SM0:3476:168:WilStaging_02",
-        "Local\\SM0:9116:304:WilStaging_02",
-        "Local\\SM0:6816:304:WilStaging_02",
-        "Local\\SM0:6780:304:WilStaging_02",
-        "Local\\SM0:8484:304:WilStaging_02",
-        "Local\\SM0:8484:120:WilError_03",
-        "Local\\SM0:9112:304:WilStaging_02",
-        "Local\\C9E8AF12-FA27-4748-EC04-38CA71239739_RegisterDevice",
-        "Local\\SM0:8892:304:WilStaging_02",
-        "Local\\SM0:9024:304:WilStaging_02",
-        "Global\\ADAP_WMI_ENTRY",
-        "Global\\RefreshRA_Mutex",
-        "Global\\RefreshRA_Mutex_Lib",
-        "Global\\RefreshRA_Mutex_Flag",
-        "Installing",
-        "Local\\SM0:1000:304:WilStaging_02"
+        "PJ3l0HIyWiLH"
       ],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\c48104caf420b7600485.exe\"",
-        "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
-        "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
         "\"C:\\Windows\\System32\\cmd.exe\" /c schtasks /create /f /sc onlogon /rl highest /tn \"GoogleUpdate\" /tr '\"C:\\Users\\<user>\\AppData\\Roaming\\GoogleUpdate.exe\"' & exit",
         "C:\\WINDOWS\\system32\\cmd.exe /c \"\"C:\\Users\\<user>\\AppData\\Local\\Temp\\tmp2A8E.tmp.bat\"\"",
         "schtasks  /create /f /sc onlogon /rl highest /tn \"GoogleUpdate\" /tr '\"C:\\Users\\<user>\\AppData\\Roaming\\GoogleUpdate.exe\"'",
         "timeout  3",
-        "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p -s Schedule",
-        "\"C:\\Users\\<user>\\AppData\\Roaming\\GoogleUpdate.exe\"",
-        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
-        "taskhostw.exe",
-        "C:\\Windows\\System32\\smartscreen.exe -Embedding",
-        "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
-        "taskhostw.exe -RegisterDevice -ProtectionStateChanged -FreeNetworkOnly",
-        "wmiadap.exe /F /T /R",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+        "\"C:\\Users\\<user>\\AppData\\Roaming\\GoogleUpdate.exe\""
       ],
+      "totals": {
+        "processes": 6,
+        "written": 3,
+        "deleted": 1,
+        "registry_written": 0,
+        "mutexes": 1
+      },
+      "background": {
+        "processes": {
+          "count": 11,
+          "list": [
+            "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p -s Schedule",
+            "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
+            "taskhostw.exe",
+            "C:\\Windows\\System32\\smartscreen.exe -Embedding",
+            "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
+            "taskhostw.exe -RegisterDevice -ProtectionStateChanged -FreeNetworkOnly",
+            "wmiadap.exe /F /T /R",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+          ]
+        },
+        "written": {
+          "count": 27,
+          "list": [
+            "C:\\Windows\\System32\\wbem\\repository\\WRITABLE.TST",
+            "C:\\Windows\\System32\\wbem\\repository\\MAPPING1.MAP",
+            "C:\\Windows\\System32\\wbem\\repository\\MAPPING2.MAP",
+            "C:\\Windows\\System32\\wbem\\repository\\MAPPING3.MAP",
+            "C:\\Windows\\System32\\wbem\\repository\\OBJECTS.DATA",
+            "C:\\Windows\\System32\\wbem\\repository\\INDEX.BTR",
+            "\\Device\\KsecDD",
+            "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
+            "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2WMI SELF-INSTRUMENTATION EVENT PROVIDER",
+            "\\??\\WMIDataDevice",
+            "\\??\\PIPE\\lsarpc",
+            "\\??\\PIPE\\srvsvc",
+            "\\??\\PIPE\\wkssvc",
+            "\\??\\NUL",
+            "C:\\Windows\\System32\\Tasks\\OneDrive Standalone Update Task-S-1-5-21-1307227024-2560622824-3020216-1002",
+            "C:\\Windows\\System32\\Tasks\\OneDrive Reporting Task-S-1-5-21-1307227024-2560622824-3020216-1002",
+            "C:\\Windows\\System32\\Tasks\\OneDrive Startup Task-S-1-5-21-1307227024-2560622824-3020216-1002",
+            "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\perfTMP.dat",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP",
+            "C:\\Windows\\System32\\PerfStringBackup.INI"
+          ]
+        },
+        "deleted": {
+          "count": 16,
+          "list": [
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{AFBF9F1A-8EE8-4C77-AF34-C647E37CA0D9}.1.ver0x0000000000000000.db",
+            "C:\\Windows\\Tasks\\OneDrive Standalone Update Task-S-1-5-21-1307227024-2560622824-3020216-1002.job",
+            "C:\\Windows\\Tasks\\OneDrive Reporting Task-S-1-5-21-1307227024-2560622824-3020216-1002.job",
+            "C:\\Windows\\Tasks\\OneDrive Startup Task-S-1-5-21-1307227024-2560622824-3020216-1002.job",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl",
+            "C:\\Windows\\INF\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP"
+          ]
+        },
+        "registry_written": {
+          "count": 43,
+          "list": [
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProxyBypass",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\IntranetName",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\UNCAsIntranet",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\AutoDetect",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134426399102873049"
+          ]
+        },
+        "mutexes": {
+          "count": 23,
+          "list": [
+            "Local\\SM0:8832:168:WilStaging_02",
+            "Local\\SM0:8832:64:WilError_03",
+            "Local\\ZonesCacheCounterMutex",
+            "Local\\ZonesLockedCacheCounterMutex",
+            "Local\\SM0:7420:168:WilStaging_02",
+            "Local\\SM0:9212:168:WilStaging_02",
+            "Local\\SM0:4748:168:WilStaging_02",
+            "Local\\SM0:3476:168:WilStaging_02",
+            "Local\\SM0:9116:304:WilStaging_02",
+            "Local\\SM0:6816:304:WilStaging_02",
+            "Local\\SM0:6780:304:WilStaging_02",
+            "Local\\SM0:8484:304:WilStaging_02",
+            "Local\\SM0:8484:120:WilError_03",
+            "Local\\SM0:9112:304:WilStaging_02",
+            "Local\\C9E8AF12-FA27-4748-EC04-38CA71239739_RegisterDevice",
+            "Local\\SM0:8892:304:WilStaging_02",
+            "Local\\SM0:9024:304:WilStaging_02",
+            "Global\\ADAP_WMI_ENTRY",
+            "Global\\RefreshRA_Mutex",
+            "Global\\RefreshRA_Mutex_Lib",
+            "Global\\RefreshRA_Mutex_Flag",
+            "Installing",
+            "Local\\SM0:1000:304:WilStaging_02"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "WmiApRpl.ini c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
+            "WmiApRpl.h ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86",
+        "tlsh": "T1D5233B003BE9C13AF2BE4F7469F22205867AB2637603D64A1CC451D75723FC69A525FE"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/c48104caf420b760048570b9d525b5ab2fb07c00c7c7bd83c6fca527004f94af/"
     },
     {
@@ -542,7 +604,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 1244088,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -553,7 +615,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -593,7 +654,6 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
         "sh -c (crontab -l 2&gt;/dev/null | grep -v -F '/tmp/.kfd/x'; echo '*/10 * * * * /tmp/.kfd/x &gt;/dev/null 2&gt;&amp;1') | crontab - 2&gt;/dev/null",
         "grep -v -F /tmp/.kfd/x",
@@ -605,6 +665,33 @@
         "sh -c echo 'LD_PRELOAD=/tmp/.kfd/.h /tmp/.kfd/x &gt;/dev/null 2&gt;&amp;1 &amp;' &gt;&gt; ~/.bashrc 2&gt;/dev/null",
         "sh -c echo 'LD_PRELOAD=/tmp/.kfd/.h /tmp/.kfd/x &gt;/dev/null 2&gt;&amp;1 &amp;' &gt;&gt; ~/.profile 2&gt;/dev/null"
       ],
+      "totals": {
+        "processes": 10,
+        "written": 3,
+        "deleted": 1,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "arm, 32-bit little-endian",
+        "tlsh": "T1F445D713FFD8D91AC5461076CF2F87842722E9086F856B07B349A3BC3CE625998B75D8"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/84aa683bdb6cfb314958572e98adb9e40e1415f30cbe4876c0d78d78b26f832e/"
     },
     {
@@ -612,7 +699,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 5948864,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -623,7 +710,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -643,9 +729,22 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "<sample>"
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "arch": "x86_64, 64-bit little-endian",
+        "tlsh": "T13E566D1BB6A254FCC17AC870865FD572BE70B8884221797B33949B302E67F605B1DFA1"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/bb4fd317e25647d1f0ee34436876dfc78096a3dfca4ce9606db359e9db5d4bb9/"
     },
     {
@@ -653,7 +752,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 30408,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -664,7 +763,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -684,9 +782,36 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "/usr/libexec/qemu-binfmt/mipsel-binfmt-P <sample> <sample>"
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "mips, 32-bit little-endian",
+        "tlsh": "T10BD2F1582A02894BC032297E754BED99B9E3175A249F4D1C22FBD0299BF371C67F1319",
+        "expected_size": 137110
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/73fbcf643e9ba0601d8c67a08e6ae5574ea8b6afb8f57bf3f4abd103f94dff15/"
     },
     {
@@ -694,7 +819,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 1393070,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -705,7 +830,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -727,7 +851,6 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
         "/bin/sh /usr/bin/lsb_release -i",
         "sh -c lsb_release -i 2&gt;/dev/null",
@@ -742,6 +865,39 @@
         "grep -v ^/bin\\|^/sbin\\|^/dev\\|^/lib64\\|^/lib\\|^pipe\\|^/usr/lib64\\|^/usr/lib\\|^/var\\|^/usr/sbin",
         "sh -c vim-cmd vmsvc/getallvms 2&gt;/dev/null"
       ],
+      "totals": {
+        "processes": 13,
+        "written": 1,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "arm, 32-bit little-endian",
+        "tlsh": "T1AB552B87F4809F42CAD466BAF35D4388770217FBD1E971069D254A347BCA8AB0E3F946"
+      },
+      "rules": [
+        {
+          "name": "linux_shell_vmware_esxi_version_check",
+          "title": "Linux VMware ESXi Version Check Through a Shell (Akira-Style Host Discovery)",
+          "matches": 1
+        }
+      ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/adef929e7c44596ed1cb4c1300826874fc48d6adc9edde45f0cfa45e9792ef42/"
     },
     {
@@ -749,7 +905,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 6968,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -760,7 +916,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -795,9 +950,35 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "/usr/libexec/qemu-binfmt/i386-binfmt-P <sample> <sample>"
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86, 32-bit little-endian",
+        "tlsh": "T1B7E17217E2E2CD32D8D4177E45930A1A223DC8659E83DF132E0C896D2E537DCBA72B56"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/0f0c453298cc29b18b311de4252ee06e324d2b54c092f00ebf0bc6ebbd065ea7/"
     },
     {
@@ -805,7 +986,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 65428,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -816,7 +997,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -836,9 +1016,36 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "/usr/libexec/qemu-binfmt/mipsel-binfmt-P <sample> <sample>"
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "mips, 32-bit little-endian",
+        "tlsh": "T11E530268671308DDC4363CBAB58FD66329C72F29305B40650079E2BA2FF315CA8ED222",
+        "expected_size": 137110
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/14d1e53f337b1709ef6ed6cd8a91686a59ffc2a5f7ccca97e292cd876e0f36c5/"
     },
     {
@@ -846,7 +1053,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 154860,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -857,7 +1064,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -928,10 +1134,38 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
         "/bin/su chmod u+s <sample>"
       ],
+      "totals": {
+        "processes": 2,
+        "written": 12,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "arm, 32-bit little-endian",
+        "packer": [
+          "UPX"
+        ]
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/fa853ea4c86cda4bbbebff06c6c4b2b49ac5e0b1d43329fe9ce1ef23cea33a2c/"
     },
     {
@@ -939,7 +1173,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 284868,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -950,7 +1184,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -1021,10 +1254,36 @@
       "registry_written": [],
       "mutexes": [],
       "processes": [
-        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
         "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
         "/bin/su chmod u+s <sample>"
       ],
+      "totals": {
+        "processes": 2,
+        "written": 12,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "arm, 32-bit little-endian",
+        "tlsh": "T102541965F890EE62CAC02B7ABB5D839833131B74D3DE3106CD149F3466EA95B0F3A546"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/3141ddd7799faeb0254fbcb27030f8e666019b316cfb14479586bc2e581cd254/"
     },
     {
@@ -1043,7 +1302,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 9,
-      "contained": true,
       "attack": [
         "T1012",
         "T1082",
@@ -1287,12 +1545,31 @@
         ]
       },
       "registry_written": [],
-      "mutexes": [
-        "Local\\SM0:8424:304:WilStaging_02"
-      ],
+      "mutexes": [],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\ee149a058f0bfc8c9268.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 4,
+        "deleted": 1,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "mutexes": {
+          "count": 1,
+          "list": [
+            "Local\\SM0:8424:304:WilStaging_02"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T1FF1633795680EF1EE468B13E737E19A71BF2E611352B2A43D5473B2B909B4DC37AE000"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/ee149a058f0bfc8c926888de0c80efe6ce600138437f60b26ef5ea8aa46de0d7/"
     },
     {
@@ -1311,7 +1588,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 7,
-      "contained": true,
       "attack": [
         "T1055"
       ],
@@ -1472,203 +1748,204 @@
         "indicators": []
       },
       "files": {
-        "dropped": [
-          {
-            "sha256": "80105efd25c5cff69aae3c7b02c9ec8566ffb794d7205df22a98fb769f4ed93b",
-            "name": "thumbcache_256.db",
-            "type": "data",
-            "size": 1048576
-          },
-          {
-            "sha256": "bf58173e9b334d93935c1fefb798496b5f9c22d3bb61c921f9ba4efa1038f4a5",
-            "name": "{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000008.db",
-            "type": "data",
-            "size": 61000
-          },
-          {
-            "sha256": "fc938a1b0d625789c6638aa54c1d00444c01acaf0804433ff47ec1abd43fd716",
-            "name": "{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000009.db",
-            "type": "data",
-            "size": 59016
-          },
-          {
-            "sha256": "c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
-            "name": "WmiApRpl.ini",
-            "type": "Unicode text, UTF-16, little-endian text, with very long lines (405), with CRLF line terminators",
-            "size": 29736
-          },
-          {
-            "sha256": "7647dedafb2dde8c28bde6b83dc631cf2d84f16dd652e25f817085b45317662c",
-            "name": "cversions.3.db",
-            "type": "data",
-            "size": 16384
-          },
-          {
-            "sha256": "d45d43295f4c1a879b8460d7ec93c4350bacf76b8a16000a56f49d724b0610d0",
-            "name": "thumbcache_idx.db",
-            "type": "data",
-            "size": 7416
-          },
-          {
-            "sha256": "ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15",
-            "name": "WmiApRpl.h",
-            "type": "ASCII text, with CRLF line terminators",
-            "size": 3444
-          },
-          {
-            "sha256": "d3c9d1ff7b54b653c6a1125cac49f52070338a2dd271817bba8853e99c0f33a9",
-            "name": "thumbcache_48.db",
-            "type": "data",
-            "size": 24
-          }
-        ],
-        "written": [
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_idx.db",
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_48.db",
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_256.db",
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\cversions.3.db",
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000009.db",
-          "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
-          "\\??\\WMIDataDevice",
-          "\\??\\PIPE\\lsarpc",
-          "\\??\\PIPE\\srvsvc",
-          "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\perfTMP.dat",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP",
-          "C:\\Windows\\System32\\PerfStringBackup.INI",
-          "\\Device\\KsecDD"
-        ],
-        "deleted": [
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\CloudStore\\windows.data.apps.unpackagedproducts\\data.dat",
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000008.db",
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000009.db",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl",
-          "C:\\Windows\\INF\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP"
-        ]
+        "dropped": [],
+        "written": [],
+        "deleted": []
       },
       "registry_written": [
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SessionInfo\\1\\ApplicationViewManagement\\W32:000000000027031E",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SessionInfo\\1\\ApplicationViewManagement\\W32:000000000027031E\\VirtualDesktop",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\ZFRqtr",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\HRZR_PGYFRFFVBA",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\ZvpebfbsgJvaqbjf.Pyvrag.POF_pj5a1u2gklrjl!PbegnanHV",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\IconLayouts",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\IconNameVersion",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\Cloud\\default$windows.data.apps.unpackagedproducts\\windows.data.apps.unpackagedproducts",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\Cloud\\default$windows.data.apps.unpackagedproducts\\windows.data.apps.unpackagedproducts\\Data",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\CloudCacheInvalidator\\6afe800c-34c4-1cab-5a87-6a6cd4905647",
         "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ParseAutoexec",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\InstalledWin32AppsRevision",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\Cache\\DefaultAccount\\$de${c6f36eac-8841-4201-89dc-093edd2ec0fd}$$windows.data.unifiedtile.localstartvolatiletilepropertiesmap\\Current\\Data",
-        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582",
-        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\UID",
-        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\ExecutablePath",
-        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\InitialTooltip",
-        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\UIOrderList",
-        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\IconSnapshot",
-        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\IsPromoted",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Security and Maintenance\\Checks\\{E8433B72-5842-4d43-8645-BC2C35960837}.check.102\\CheckSetting",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
-        "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
-        "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134424401574824985"
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Security and Maintenance\\Checks\\{E8433B72-5842-4d43-8645-BC2C35960837}.check.102\\CheckSetting"
       ],
-      "mutexes": [
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwWriterMutex",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_16.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_32.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_96.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_256.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_1280.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_1920.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_sr.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_wide.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_exif.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_custom_stream.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!ThumbnailCacheInit",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwReaderRefs",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_48.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_768.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_2560.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_wide_alternate.db!dfMaintainer",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!418",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!4a0",
-        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!4f8",
-        "cversions.3.m",
-        "Local\\SM0:8944:304:WilStaging_02",
-        "Local\\SM0:8024:304:WilStaging_02",
-        "Local\\SM0:8024:120:WilError_03",
-        "Local\\SM0:1568:304:WilStaging_02",
-        "Global\\ADAP_WMI_ENTRY",
-        "Global\\RefreshRA_Mutex",
-        "Global\\RefreshRA_Mutex_Lib",
-        "Global\\RefreshRA_Mutex_Flag",
-        "Installing",
-        "Local\\SM0:6768:304:WilStaging_02"
-      ],
+      "mutexes": [],
       "processes": [
-        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\7488801d785f31a0f5e5.exe\"",
-        "C:\\WINDOWS\\Explorer.EXE",
-        "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
-        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
-        "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
-        "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
-        "C:\\Windows\\System32\\smartscreen.exe -Embedding",
-        "wmiadap.exe /F /T /R",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\7488801d785f31a0f5e5.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 2,
+        "mutexes": 0
+      },
+      "background": {
+        "processes": {
+          "count": 9,
+          "list": [
+            "C:\\WINDOWS\\Explorer.EXE",
+            "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
+            "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
+            "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
+            "C:\\Windows\\System32\\smartscreen.exe -Embedding",
+            "wmiadap.exe /F /T /R",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+          ]
+        },
+        "written": {
+          "count": 20,
+          "list": [
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_idx.db",
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_48.db",
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_256.db",
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\cversions.3.db",
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000009.db",
+            "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
+            "\\??\\WMIDataDevice",
+            "\\??\\PIPE\\lsarpc",
+            "\\??\\PIPE\\srvsvc",
+            "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\perfTMP.dat",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP",
+            "C:\\Windows\\System32\\PerfStringBackup.INI",
+            "\\Device\\KsecDD"
+          ]
+        },
+        "deleted": {
+          "count": 15,
+          "list": [
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\CloudStore\\windows.data.apps.unpackagedproducts\\data.dat",
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000008.db",
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000009.db",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl",
+            "C:\\Windows\\INF\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP"
+          ]
+        },
+        "registry_written": {
+          "count": 58,
+          "list": [
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SessionInfo\\1\\ApplicationViewManagement\\W32:000000000027031E",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\SessionInfo\\1\\ApplicationViewManagement\\W32:000000000027031E\\VirtualDesktop",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\ZFRqtr",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\HRZR_PGYFRFFVBA",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\ZvpebfbsgJvaqbjf.Pyvrag.POF_pj5a1u2gklrjl!PbegnanHV",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\IconLayouts",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\IconNameVersion",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\Cloud\\default$windows.data.apps.unpackagedproducts\\windows.data.apps.unpackagedproducts",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\Cloud\\default$windows.data.apps.unpackagedproducts\\windows.data.apps.unpackagedproducts\\Data",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\CloudCacheInvalidator\\6afe800c-34c4-1cab-5a87-6a6cd4905647",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Search\\InstalledWin32AppsRevision",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\Cache\\DefaultAccount\\$de${c6f36eac-8841-4201-89dc-093edd2ec0fd}$$windows.data.unifiedtile.localstartvolatiletilepropertiesmap\\Current\\Data",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\UID",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\ExecutablePath",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\InitialTooltip",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\UIOrderList",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\IconSnapshot",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\6694204228944737582\\IsPromoted",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134424401574824985"
+          ]
+        },
+        "mutexes": {
+          "count": 31,
+          "list": [
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwWriterMutex",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_16.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_32.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_96.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_256.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_1280.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_1920.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_sr.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_wide.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_exif.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_custom_stream.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!ThumbnailCacheInit",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwReaderRefs",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_48.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_768.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_2560.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_wide_alternate.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!418",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!4a0",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!4f8",
+            "cversions.3.m",
+            "Local\\SM0:8944:304:WilStaging_02",
+            "Local\\SM0:8024:304:WilStaging_02",
+            "Local\\SM0:8024:120:WilError_03",
+            "Local\\SM0:1568:304:WilStaging_02",
+            "Global\\ADAP_WMI_ENTRY",
+            "Global\\RefreshRA_Mutex",
+            "Global\\RefreshRA_Mutex_Lib",
+            "Global\\RefreshRA_Mutex_Flag",
+            "Installing",
+            "Local\\SM0:6768:304:WilStaging_02"
+          ]
+        },
+        "dropped": {
+          "count": 8,
+          "list": [
+            "thumbcache_256.db 80105efd25c5cff69aae3c7b02c9ec8566ffb794d7205df22a98fb769f4ed93b",
+            "{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000008.db bf58173e9b334d93935c1fefb798496b5f9c22d3bb61c921f9ba4efa1038f4a5",
+            "{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x0000000000000009.db fc938a1b0d625789c6638aa54c1d00444c01acaf0804433ff47ec1abd43fd716",
+            "WmiApRpl.ini c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
+            "cversions.3.db 7647dedafb2dde8c28bde6b83dc631cf2d84f16dd652e25f817085b45317662c",
+            "thumbcache_idx.db d45d43295f4c1a879b8460d7ec93c4350bacf76b8a16000a56f49d724b0610d0",
+            "WmiApRpl.h ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15",
+            "thumbcache_48.db d3c9d1ff7b54b653c6a1125cac49f52070338a2dd271817bba8853e99c0f33a9"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T1D705024AF79905FAD025C97887426946DA607C074760AEFF03D58A273F336F28E39B16"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/7488801d785f31a0f5e5a42382d48a73d87c350ec15ea7e007890227f5d885ba/"
     },
     {
@@ -1687,7 +1964,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": 2.8,
-      "contained": true,
       "attack": [],
       "signatures": [
         {
@@ -1733,12 +2009,28 @@
       "registry_written": [
         "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows Script Host\\Settings"
       ],
-      "mutexes": [
-        "Local\\SM0:3140:168:WilStaging_02"
-      ],
+      "mutexes": [],
       "processes": [
         "\"C:\\WINDOWS\\system32\\wscript.exe\" \"C:\\Users\\<user>\\AppData\\Local\\Temp\\cefa9bc89963083bf70db.js\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 1,
+        "mutexes": 0
+      },
+      "background": {
+        "mutexes": {
+          "count": 1,
+          "list": [
+            "Local\\SM0:3140:168:WilStaging_02"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {},
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/cefa9bc89963083bf70db9e16d189a87fa45f52e12c0423f55aa29e2457134cc/"
     },
     {
@@ -1757,7 +2049,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 10,
-      "contained": true,
       "attack": [],
       "signatures": [
         {
@@ -1861,21 +2152,45 @@
       "files": {
         "dropped": [],
         "written": [],
-        "deleted": [
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{AFBF9F1A-8EE8-4C77-AF34-C647E37CA0D9}.1.ver0x0000000000000000.db"
-        ]
+        "deleted": []
       },
       "registry_written": [
         "HKEY_CURRENT_USER\\Software\\DC3_FEXEC"
       ],
       "mutexes": [
-        "Local\\SM0:6820:168:WilStaging_02",
-        "DC_MUTEX-4R0QGKX",
-        "Local\\SM0:6820:64:WilError_03"
+        "DC_MUTEX-4R0QGKX"
       ],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\a6dde74f2aef78bce659.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 1,
+        "mutexes": 1
+      },
+      "background": {
+        "deleted": {
+          "count": 1,
+          "list": [
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{AFBF9F1A-8EE8-4C77-AF34-C647E37CA0D9}.1.ver0x0000000000000000.db"
+          ]
+        },
+        "mutexes": {
+          "count": 2,
+          "list": [
+            "Local\\SM0:6820:168:WilStaging_02",
+            "Local\\SM0:6820:64:WilError_03"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86",
+        "tlsh": "T123E46E31F5808837DD721A789C5B81E698267E212E39754B3BE62F0C5F3D6C2391A2D7"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/a6dde74f2aef78bce659bc9d83ca48768f727aafbcddde4290376e5fc61e1f1a/"
     },
     {
@@ -1894,7 +2209,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 10,
-      "contained": true,
       "attack": [
         "T1112",
         "T1547.001",
@@ -2138,18 +2452,6 @@
             "size": 3364888
           },
           {
-            "sha256": "c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
-            "name": "WmiApRpl.ini",
-            "type": "Unicode text, UTF-16, little-endian text, with very long lines (405), with CRLF line terminators",
-            "size": 29736
-          },
-          {
-            "sha256": "ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15",
-            "name": "WmiApRpl.h",
-            "type": "ASCII text, with CRLF line terminators",
-            "size": 3444
-          },
-          {
             "sha256": "15a6510aef6f8fe6014f2f124233caeecba20b3f5c690086a7ab6ee9a7f8ff3e",
             "name": "version.dat",
             "type": "data",
@@ -2159,51 +2461,14 @@
         "written": [
           "C:\\Users\\<user>\\Documents\\MSDCSC\\msdcsc.exe",
           "C:\\Users\\<user>\\AppData\\Local\\Temp\\WINRAR.EXE",
-          "\\??\\CONIN$",
-          "\\??\\CONOUT$",
-          "C:\\Users\\<user>\\AppData\\Roaming\\WinRAR\\version.dat",
-          "\\??\\PIPE\\wkssvc",
-          "\\??\\PIPE\\DAV RPC SERVICE",
-          "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
-          "\\??\\WMIDataDevice",
-          "\\??\\PIPE\\lsarpc",
-          "\\??\\PIPE\\srvsvc",
-          "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\perfTMP.dat",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP",
-          "C:\\Windows\\System32\\PerfStringBackup.INI",
-          "\\Device\\KsecDD"
+          "C:\\Users\\<user>\\AppData\\Roaming\\WinRAR\\version.dat"
         ],
-        "deleted": [
-          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{AFBF9F1A-8EE8-4C77-AF34-C647E37CA0D9}.1.ver0x0000000000000000.db",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl",
-          "C:\\Windows\\INF\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP"
-        ]
+        "deleted": []
       },
       "registry_written": [
         "HKEY_CURRENT_USER\\Software\\DC3_FEXEC",
         "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\MicroUpdate",
         "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\UserInit",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProxyBypass",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\IntranetName",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\UNCAsIntranet",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\AutoDetect",
         "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0",
         "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\Name",
         "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\Default",
@@ -2256,57 +2521,146 @@
         "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\VersionControl",
         "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\BLAKE2",
         "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\FileCopies",
-        "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\OrigArcData"
+        "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\OrigArcData",
+        "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\QuickOpen",
+        "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\GenerateMask",
+        "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\FileTimeMode",
+        "HKEY_CURRENT_USER\\Software\\WinRAR\\Profiles\\0\\FileDays"
       ],
       "mutexes": [
-        "Local\\SM0:3424:168:WilStaging_02",
-        "Local\\SM0:3424:64:WilError_03",
-        "Local\\ZonesCacheCounterMutex",
-        "Local\\ZonesLockedCacheCounterMutex",
-        "Local\\SM0:7008:168:WilStaging_02",
-        "Local\\SM0:8584:168:WilStaging_02",
-        "Local\\SM0:8472:304:WilStaging_02",
-        "Local\\SM0:8472:120:WilError_03",
         "WinRAR_Busy",
-        "Local\\MSCTF.Asm.MutexDefault1",
-        "CicLoadWinStaWinSta0",
-        "Local\\MSCTF.CtfMonitorInstMutexDefault1",
-        "DefaultTabtip-MainUI",
-        "Local\\SM0:8972:168:WilStaging_02",
-        "Local\\SM0:8972:64:WilError_03",
-        "DC_MUTEX-292B98C",
-        "Local\\SM0:9028:304:WilStaging_02",
-        "Local\\SM0:9028:120:WilError_03",
-        "Local\\SM0:2028:304:WilStaging_02",
-        "Local\\SM0:8048:304:WilStaging_02",
-        "Local\\SM0:4864:304:WilStaging_02",
-        "Local\\SM0:4864:120:WilError_03",
-        "Local\\SM0:7000:304:WilStaging_02",
-        "Global\\ADAP_WMI_ENTRY",
-        "Global\\RefreshRA_Mutex",
-        "Global\\RefreshRA_Mutex_Lib",
-        "Global\\RefreshRA_Mutex_Flag",
-        "Installing",
-        "Local\\SM0:8776:304:WilStaging_02"
+        "DC_MUTEX-292B98C"
       ],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\e62b248d1dab0ee19cc5.exe\"",
-        "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
         "\"C:\\Windows\\System32\\cmd.exe\" /k attrib \"C:\\Users\\<user>\\AppData\\Local\\Temp\\e62b248d1dab0ee19cc5.exe\" +s +h",
         "\"C:\\Windows\\System32\\cmd.exe\" /k attrib \"C:\\Users\\<user>\\AppData\\Local\\Temp\" +s +h",
         "attrib  \"C:\\Users\\<user>\\AppData\\Local\\Temp\" +s +h",
         "attrib  \"C:\\Users\\<user>\\AppData\\Local\\Temp\\e62b248d1dab0ee19cc5.exe\" +s +h",
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\WINRAR.EXE\"",
         "\"C:\\Users\\<user>\\Documents\\MSDCSC\\msdcsc.exe\"",
-        "notepad",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
-        "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
-        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
-        "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
-        "C:\\Windows\\System32\\smartscreen.exe -Embedding",
-        "wmiadap.exe /F /T /R",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+        "notepad"
       ],
+      "totals": {
+        "processes": 8,
+        "written": 3,
+        "deleted": 0,
+        "registry_written": 146,
+        "mutexes": 2
+      },
+      "background": {
+        "processes": {
+          "count": 8,
+          "list": [
+            "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
+            "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
+            "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
+            "C:\\Windows\\System32\\smartscreen.exe -Embedding",
+            "wmiadap.exe /F /T /R",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+          ]
+        },
+        "written": {
+          "count": 19,
+          "list": [
+            "\\??\\CONIN$",
+            "\\??\\CONOUT$",
+            "\\??\\PIPE\\wkssvc",
+            "\\??\\PIPE\\DAV RPC SERVICE",
+            "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
+            "\\??\\WMIDataDevice",
+            "\\??\\PIPE\\lsarpc",
+            "\\??\\PIPE\\srvsvc",
+            "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\perfTMP.dat",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP",
+            "C:\\Windows\\System32\\PerfStringBackup.INI",
+            "\\Device\\KsecDD"
+          ]
+        },
+        "deleted": {
+          "count": 13,
+          "list": [
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{AFBF9F1A-8EE8-4C77-AF34-C647E37CA0D9}.1.ver0x0000000000000000.db",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl",
+            "C:\\Windows\\INF\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP"
+          ]
+        },
+        "registry_written": {
+          "count": 4,
+          "list": [
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProxyBypass",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\IntranetName",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\UNCAsIntranet",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\AutoDetect"
+          ]
+        },
+        "mutexes": {
+          "count": 27,
+          "list": [
+            "Local\\SM0:3424:168:WilStaging_02",
+            "Local\\SM0:3424:64:WilError_03",
+            "Local\\ZonesCacheCounterMutex",
+            "Local\\ZonesLockedCacheCounterMutex",
+            "Local\\SM0:7008:168:WilStaging_02",
+            "Local\\SM0:8584:168:WilStaging_02",
+            "Local\\SM0:8472:304:WilStaging_02",
+            "Local\\SM0:8472:120:WilError_03",
+            "Local\\MSCTF.Asm.MutexDefault1",
+            "CicLoadWinStaWinSta0",
+            "Local\\MSCTF.CtfMonitorInstMutexDefault1",
+            "DefaultTabtip-MainUI",
+            "Local\\SM0:8972:168:WilStaging_02",
+            "Local\\SM0:8972:64:WilError_03",
+            "Local\\SM0:9028:304:WilStaging_02",
+            "Local\\SM0:9028:120:WilError_03",
+            "Local\\SM0:2028:304:WilStaging_02",
+            "Local\\SM0:8048:304:WilStaging_02",
+            "Local\\SM0:4864:304:WilStaging_02",
+            "Local\\SM0:4864:120:WilError_03",
+            "Local\\SM0:7000:304:WilStaging_02",
+            "Global\\ADAP_WMI_ENTRY",
+            "Global\\RefreshRA_Mutex",
+            "Global\\RefreshRA_Mutex_Lib",
+            "Global\\RefreshRA_Mutex_Flag",
+            "Installing",
+            "Local\\SM0:8776:304:WilStaging_02"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "WmiApRpl.ini c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
+            "WmiApRpl.h ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15"
+          ]
+        }
+      },
+      "cut": [
+        "registry_written"
+      ],
+      "details": {
+        "arch": "x86",
+        "tlsh": "T14716AE1AB3E446BCE0B7C679CE96C553DB36B8090B70B68F06D0995A4F772609E39313"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/e62b248d1dab0ee19cc57182864ad1d7bf0e34aef9dc5a3db525dbdbeb91da0d/"
     },
     {
@@ -2325,7 +2679,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 9,
-      "contained": true,
       "attack": [
         "T1057"
       ],
@@ -2581,37 +2934,55 @@
         ]
       },
       "files": {
-        "dropped": [
-          {
-            "sha256": "9d35172bb9eb56a3f207e179241a8deddf79202ae9567fc4b2bba5dbe44a46fc",
-            "name": "77EC63BDA74BD0D0E0426DC8F8008506",
-            "type": "data",
-            "size": 290
-          },
-          {
-            "sha256": "f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0",
-            "name": "77EC63BDA74BD0D0E0426DC8F8008506",
-            "type": "HTML document, ASCII text",
-            "size": 258
-          }
-        ],
-        "written": [
-          "\\Device\\RasAcd",
-          "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
-          "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
-        ],
+        "dropped": [],
+        "written": [],
         "deleted": []
       },
       "registry_written": [
         "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\TS_b2b144d5"
       ],
       "mutexes": [
-        "3tbg666y1khi",
-        "Local\\SM0:2720:304:WilStaging_02"
+        "3tbg666y1khi"
       ],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\ae3d123f708cd522a716.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 1,
+        "mutexes": 1
+      },
+      "background": {
+        "written": {
+          "count": 3,
+          "list": [
+            "\\Device\\RasAcd",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
+          ]
+        },
+        "mutexes": {
+          "count": 1,
+          "list": [
+            "Local\\SM0:2720:304:WilStaging_02"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "77EC63BDA74BD0D0E0426DC8F8008506 9d35172bb9eb56a3f207e179241a8deddf79202ae9567fc4b2bba5dbe44a46fc",
+            "77EC63BDA74BD0D0E0426DC8F8008506 f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T1ECC723077BA400E8D4A2DB38C17793216775FC8D873237A76E11AAB82F353D19A76B14"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/ae3d123f708cd522a71605e6038d02a7f0d1f7e26beb2807a0ec50ff1ffecd11/"
     },
     {
@@ -2630,7 +3001,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 9,
-      "contained": true,
       "attack": [
         "T1057"
       ],
@@ -2891,37 +3261,55 @@
         ]
       },
       "files": {
-        "dropped": [
-          {
-            "sha256": "cedc4c26a6ec092c210568727b2d8f5c8ce39746965e7ec6c0bfbddbf6f955e0",
-            "name": "77EC63BDA74BD0D0E0426DC8F8008506",
-            "type": "data",
-            "size": 290
-          },
-          {
-            "sha256": "f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0",
-            "name": "77EC63BDA74BD0D0E0426DC8F8008506",
-            "type": "HTML document, ASCII text",
-            "size": 258
-          }
-        ],
-        "written": [
-          "\\Device\\RasAcd",
-          "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
-          "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
-        ],
+        "dropped": [],
+        "written": [],
         "deleted": []
       },
       "registry_written": [
         "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\TS_b2b144d5"
       ],
       "mutexes": [
-        "3tbg666y1khi",
-        "Local\\SM0:7320:304:WilStaging_02"
+        "3tbg666y1khi"
       ],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\e8ea1f088f39052cd565.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 1,
+        "mutexes": 1
+      },
+      "background": {
+        "written": {
+          "count": 3,
+          "list": [
+            "\\Device\\RasAcd",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
+          ]
+        },
+        "mutexes": {
+          "count": 1,
+          "list": [
+            "Local\\SM0:7320:304:WilStaging_02"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "77EC63BDA74BD0D0E0426DC8F8008506 cedc4c26a6ec092c210568727b2d8f5c8ce39746965e7ec6c0bfbddbf6f955e0",
+            "77EC63BDA74BD0D0E0426DC8F8008506 f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T1C9B72207699825F4C06AEA3CD47B9353BA243C58873633EB6D60EA352F717D0B976B04"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92/"
     },
     {
@@ -2940,7 +3328,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 10,
-      "contained": true,
       "attack": [],
       "signatures": [
         {
@@ -3039,42 +3426,63 @@
         "indicators": []
       },
       "files": {
-        "dropped": [
-          {
-            "sha256": "014ad3b20d7ee31b621c4ef860dee06d5b87cb0fd1d66281ef93efb92b6fb063",
-            "name": "77EC63BDA74BD0D0E0426DC8F8008506",
-            "type": "data",
-            "size": 290
-          },
-          {
-            "sha256": "f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0",
-            "name": "77EC63BDA74BD0D0E0426DC8F8008506",
-            "type": "HTML document, ASCII text",
-            "size": 258
-          }
-        ],
-        "written": [
-          "\\Device\\KsecDD",
-          "\\Device\\RasAcd",
-          "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
-          "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
-        ],
+        "dropped": [],
+        "written": [],
         "deleted": []
       },
-      "registry_written": [
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProxyBypass",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\IntranetName",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\UNCAsIntranet",
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\AutoDetect"
-      ],
-      "mutexes": [
-        "Local\\ZonesCacheCounterMutex",
-        "Local\\ZonesLockedCacheCounterMutex",
-        "Local\\SM0:2696:304:WilStaging_02"
-      ],
+      "registry_written": [],
+      "mutexes": [],
       "processes": [
         "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\627c25710ba676445a14.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 4,
+          "list": [
+            "\\Device\\KsecDD",
+            "\\Device\\RasAcd",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
+          ]
+        },
+        "registry_written": {
+          "count": 4,
+          "list": [
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\ProxyBypass",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\IntranetName",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\UNCAsIntranet",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\ZoneMap\\AutoDetect"
+          ]
+        },
+        "mutexes": {
+          "count": 3,
+          "list": [
+            "Local\\ZonesCacheCounterMutex",
+            "Local\\ZonesLockedCacheCounterMutex",
+            "Local\\SM0:2696:304:WilStaging_02"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "77EC63BDA74BD0D0E0426DC8F8008506 014ad3b20d7ee31b621c4ef860dee06d5b87cb0fd1d66281ef93efb92b6fb063",
+            "77EC63BDA74BD0D0E0426DC8F8008506 f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T10F64BEECE5A5D86ADFFF98B7591B3B63E046FA6F041490A98E8EE404C140482F775F90"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/627c25710ba676445a1460aa18572429523e14b157331b224981e761c5f3b875/"
     },
     {
@@ -3093,7 +3501,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": 1.5,
-      "contained": true,
       "attack": [],
       "signatures": [
         {
@@ -3156,6 +3563,20 @@
       "processes": [
         "\"C:\\WINDOWS\\sysnative\\rundll32.exe\" \"C:\\Users\\<user>\\AppData\\Local\\Temp\\fa4184bbc54d96dd968f.exe.dll\",#1"
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T13025AD768A426335D815F6B55A14D072F286F1BC7B1F91B2B9CE606A32025FC8B78CD3"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/fa4184bbc54d96dd968fb6d62d772f5feee6aef12bc4ce1d40a34cd959cf56a8/"
     },
     {
@@ -3174,7 +3595,6 @@
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
       "malscore": 10,
-      "contained": true,
       "attack": [
         "T1047"
       ],
@@ -3401,131 +3821,161 @@
         ]
       },
       "files": {
-        "dropped": [
-          {
-            "sha256": "c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
-            "name": "WmiApRpl.ini",
-            "type": "Unicode text, UTF-16, little-endian text, with very long lines (405), with CRLF line terminators",
-            "size": 29736
-          },
-          {
-            "sha256": "ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15",
-            "name": "WmiApRpl.h",
-            "type": "ASCII text, with CRLF line terminators",
-            "size": 3444
-          }
-        ],
-        "written": [
-          "\\Device\\RasAcd",
-          "C:\\Windows\\System32\\wbem\\repository\\WRITABLE.TST",
-          "C:\\Windows\\System32\\wbem\\repository\\MAPPING1.MAP",
-          "C:\\Windows\\System32\\wbem\\repository\\MAPPING2.MAP",
-          "C:\\Windows\\System32\\wbem\\repository\\MAPPING3.MAP",
-          "C:\\Windows\\System32\\wbem\\repository\\OBJECTS.DATA",
-          "C:\\Windows\\System32\\wbem\\repository\\INDEX.BTR",
-          "\\Device\\KsecDD",
-          "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2WMI SELF-INSTRUMENTATION EVENT PROVIDER",
-          "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
-          "\\??\\PIPE\\wkssvc",
-          "\\??\\PIPE\\srvsvc",
-          "\\??\\WMIDataDevice",
-          "\\??\\PIPE\\lsarpc",
-          "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\perfTMP.dat",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP",
-          "C:\\Windows\\System32\\PerfStringBackup.INI"
-        ],
-        "deleted": [
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\0009",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl",
-          "C:\\Windows\\INF\\WmiApRpl.ini",
-          "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
-          "C:\\Windows\\System32\\PerfStringBackup.TMP"
-        ]
+        "dropped": [],
+        "written": [],
+        "deleted": []
       },
-      "registry_written": [
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
-        "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
-        "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
-        "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
-        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134423749172744831"
-      ],
-      "mutexes": [
-        "Local\\SM0:8852:304:WilStaging_02",
-        "Local\\SM0:8516:304:WilStaging_02",
-        "Local\\SM0:2152:304:WilStaging_02",
-        "Local\\SM0:8744:304:WilStaging_02",
-        "Local\\SM0:8744:120:WilError_03",
-        "Local\\SM0:7932:304:WilStaging_02",
-        "Global\\ADAP_WMI_ENTRY",
-        "Global\\RefreshRA_Mutex",
-        "Global\\RefreshRA_Mutex_Lib",
-        "Global\\RefreshRA_Mutex_Flag",
-        "Installing",
-        "Local\\SM0:4680:304:WilStaging_02",
-        "Local\\SM0:2828:304:WilStaging_02",
-        "Local\\SM0:2828:120:WilError_03",
-        "Local\\SM0:8804:304:WilStaging_02",
-        "Local\\SM0:8804:120:WilError_03"
-      ],
+      "registry_written": [],
+      "mutexes": [],
       "processes": [
-        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\2e44cd37557321d7a03e.exe\"",
-        "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
-        "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
-        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
-        "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
-        "C:\\Windows\\System32\\smartscreen.exe -Embedding",
-        "wmiadap.exe /F /T /R",
-        "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\2e44cd37557321d7a03e.exe\""
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "processes": {
+          "count": 8,
+          "list": [
+            "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
+            "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
+            "\"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\OneDrive\\25.087.0506.0001_2\\FileCoAuth.exe\" -Embedding",
+            "C:\\Windows\\System32\\smartscreen.exe -Embedding",
+            "wmiadap.exe /F /T /R",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+          ]
+        },
+        "written": {
+          "count": 24,
+          "list": [
+            "\\Device\\RasAcd",
+            "C:\\Windows\\System32\\wbem\\repository\\WRITABLE.TST",
+            "C:\\Windows\\System32\\wbem\\repository\\MAPPING1.MAP",
+            "C:\\Windows\\System32\\wbem\\repository\\MAPPING2.MAP",
+            "C:\\Windows\\System32\\wbem\\repository\\MAPPING3.MAP",
+            "C:\\Windows\\System32\\wbem\\repository\\OBJECTS.DATA",
+            "C:\\Windows\\System32\\wbem\\repository\\INDEX.BTR",
+            "\\Device\\KsecDD",
+            "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2WMI SELF-INSTRUMENTATION EVENT PROVIDER",
+            "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
+            "\\??\\PIPE\\wkssvc",
+            "\\??\\PIPE\\srvsvc",
+            "\\??\\WMIDataDevice",
+            "\\??\\PIPE\\lsarpc",
+            "\\??\\DD9ADAAA-2585-41C5-9847-28A19BA9F344",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\perfTMP.dat",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP",
+            "C:\\Windows\\System32\\PerfStringBackup.INI"
+          ]
+        },
+        "deleted": {
+          "count": 12,
+          "list": [
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl",
+            "C:\\Windows\\INF\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP"
+          ]
+        },
+        "registry_written": {
+          "count": 39,
+          "list": [
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134423749172744831"
+          ]
+        },
+        "mutexes": {
+          "count": 16,
+          "list": [
+            "Local\\SM0:8852:304:WilStaging_02",
+            "Local\\SM0:8516:304:WilStaging_02",
+            "Local\\SM0:2152:304:WilStaging_02",
+            "Local\\SM0:8744:304:WilStaging_02",
+            "Local\\SM0:8744:120:WilError_03",
+            "Local\\SM0:7932:304:WilStaging_02",
+            "Global\\ADAP_WMI_ENTRY",
+            "Global\\RefreshRA_Mutex",
+            "Global\\RefreshRA_Mutex_Lib",
+            "Global\\RefreshRA_Mutex_Flag",
+            "Installing",
+            "Local\\SM0:4680:304:WilStaging_02",
+            "Local\\SM0:2828:304:WilStaging_02",
+            "Local\\SM0:2828:120:WilError_03",
+            "Local\\SM0:8804:304:WilStaging_02",
+            "Local\\SM0:8804:120:WilError_03"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "WmiApRpl.ini c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
+            "WmiApRpl.h ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64",
+        "tlsh": "T18C954B067C9105EDC099B73248F23681BB35F8180B3627D32E95AA783E37BE05D7675A"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/2e44cd37557321d7a03eae26b4c8f124c458c1771bb3c427774276d272ac6718/"
     },
     {
@@ -3533,7 +3983,7 @@
       "md5": "",
       "sha1": "",
       "file_type": "elf",
-      "size": null,
+      "size": 9848,
       "os": "linux",
       "guest": "Debian Linux",
       "engine": "VISI Linux sandbox",
@@ -3544,7 +3994,6 @@
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
       "malscore": null,
-      "contained": true,
       "attack": [],
       "signatures": [],
       "network": {
@@ -3598,6 +4047,33 @@
       "processes": [
         "<sample>"
       ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "arch": "x86_64, 64-bit little-endian",
+        "tlsh": "T1E8126147A2D1CE7FC8E813384457122472BBD47ADFA29713050C65766E923DC1E6DF8A"
+      },
+      "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/35f0b7ca6cf1ec5e98eae0041f81a63fb724e23347133c87cd5ec1184c06fc6e/"
     }
   ],
@@ -3699,5 +4175,37 @@
         "the same import hash"
       ]
     }
-  ]
+  ],
+  "hosts": {
+    "103.187.27.149": {
+      "asn": 55720,
+      "owner": "Gigabit Hosting Sdn Bhd",
+      "country": "MY"
+    },
+    "172.235.164.185": {
+      "asn": 63949,
+      "owner": "Akamai Technologies, Inc.",
+      "country": "NL"
+    },
+    "202.79.169.158": {
+      "asn": 152194,
+      "owner": "CTG Server Limited",
+      "country": "KR"
+    },
+    "45.152.65.39": {
+      "asn": 139659,
+      "owner": "LUCIDACLOUD LIMITED",
+      "country": "HK"
+    },
+    "iuta.today": {
+      "domain": "iuta.today",
+      "registered": "2026-03-04",
+      "registrar": "PDR Ltd. d/b/a PublicDomainRegistry.com"
+    },
+    "uu8899.info": {
+      "domain": "uu8899.info",
+      "registered": "2026-11-26",
+      "registrar": "NameCheap, Inc."
+    }
+  }
 }
