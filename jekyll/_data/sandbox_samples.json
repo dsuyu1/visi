@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T01:40:07Z",
+  "generated": "2026-12-25T04:50:49Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -53,7 +53,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [],
@@ -302,6 +303,18 @@
             "type": "A",
             "request": "uu8899.info"
           }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "uu8899.info",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          }
         ]
       },
       "files": {
@@ -492,7 +505,18 @@
           "45.152.65.39:10443"
         ],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": [
+          {
+            "type": "ip",
+            "value": "45.152.65.39",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          }
+        ]
       },
       "files": {
         "dropped": [],
@@ -547,7 +571,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [],
@@ -587,7 +612,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [],
@@ -627,7 +653,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [],
@@ -685,7 +712,19 @@
           "202.79.169.158:8084"
         ],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": [
+          {
+            "type": "ip",
+            "value": "202.79.169.158",
+            "sources": [
+              "configuration",
+              "network"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          }
+        ]
       },
       "files": {
         "dropped": [],
@@ -725,7 +764,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [],
@@ -760,13 +800,11 @@
       "attack": [],
       "signatures": [],
       "network": {
-        "ips": [
-          "8.8.8.8",
-          "1.1.1.1",
-          "8.8.4.4"
-        ],
+        "ips": [],
         "domains": [
-          "hotbabe723.duckdns.org"
+          "hotbabe723.duckdns.org",
+          "evenhotterbabe723.duckdns.org",
+          "kazuwallah.duckdns.org"
         ],
         "urls": [],
         "contacted": [],
@@ -775,6 +813,36 @@
           {
             "type": "A",
             "request": "hotbabe723.duckdns.org"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "hotbabe723.duckdns.org",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "evenhotterbabe723.duckdns.org",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "kazuwallah.duckdns.org",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
           }
         ]
       },
@@ -825,13 +893,11 @@
       "attack": [],
       "signatures": [],
       "network": {
-        "ips": [
-          "8.8.8.8",
-          "1.1.1.1",
-          "8.8.4.4"
-        ],
+        "ips": [],
         "domains": [
-          "hotbabe723.duckdns.org"
+          "hotbabe723.duckdns.org",
+          "evenhotterbabe723.duckdns.org",
+          "kazuwallah.duckdns.org"
         ],
         "urls": [],
         "contacted": [],
@@ -840,6 +906,36 @@
           {
             "type": "A",
             "request": "hotbabe723.duckdns.org"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "hotbabe723.duckdns.org",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "evenhotterbabe723.duckdns.org",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "kazuwallah.duckdns.org",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
           }
         ]
       },
@@ -987,9 +1083,7 @@
       ],
       "network": {
         "ips": [],
-        "domains": [
-          "www.ipdeny.com"
-        ],
+        "domains": [],
         "urls": [],
         "contacted": [],
         "http": [
@@ -1088,6 +1182,17 @@
           {
             "type": "A",
             "request": "www.ipdeny.com"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "www.ipdeny.com",
+            "sources": [
+              "network"
+            ],
+            "confidence": "low",
+            "shared_service": true
           }
         ]
       },
@@ -1296,7 +1401,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [
@@ -1549,7 +1655,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [],
@@ -1669,6 +1776,18 @@
           {
             "type": "A",
             "request": "9rjgxaliq5.localto.net"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "9rjgxaliq5.localto.net",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
           }
         ]
       },
@@ -1924,6 +2043,18 @@
           {
             "type": "A",
             "request": "cw8e5rgx1o.localto.net"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "cw8e5rgx1o.localto.net",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
           }
         ]
       },
@@ -2301,11 +2432,12 @@
         "ips": [
           "172.235.164.185"
         ],
-        "domains": [
-          "t.me",
-          "steamcommunity.com"
+        "domains": [],
+        "urls": [
+          "https://172.235.164.185/gate",
+          "https://t.me/kg03rs",
+          "https://steamcommunity.com/profiles/76561198589331741"
         ],
-        "urls": [],
         "contacted": [],
         "http": [],
         "dns": [
@@ -2316,6 +2448,62 @@
           {
             "type": "A",
             "request": "steamcommunity.com"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "t.me",
+            "sources": [
+              "network"
+            ],
+            "confidence": "low",
+            "shared_service": true
+          },
+          {
+            "type": "domain",
+            "value": "steamcommunity.com",
+            "sources": [
+              "network"
+            ],
+            "confidence": "low",
+            "shared_service": true
+          },
+          {
+            "type": "ip",
+            "value": "172.235.164.185",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://172.235.164.185/gate",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://t.me/kg03rs",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://steamcommunity.com/profiles/76561198589331741",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
           }
         ]
       },
@@ -2552,12 +2740,12 @@
         "ips": [
           "172.235.164.185"
         ],
-        "domains": [
-          "t.me",
-          "steamcommunity.com",
-          "xpaycdn-prod.azureedge.net"
+        "domains": [],
+        "urls": [
+          "https://172.235.164.185/gate",
+          "https://t.me/kg03rs",
+          "https://steamcommunity.com/profiles/76561198589331741"
         ],
-        "urls": [],
         "contacted": [],
         "http": [],
         "dns": [
@@ -2568,10 +2756,62 @@
           {
             "type": "A",
             "request": "steamcommunity.com"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "t.me",
+            "sources": [
+              "network"
+            ],
+            "confidence": "low",
+            "shared_service": true
           },
           {
-            "type": "A",
-            "request": "xpaycdn-prod.azureedge.net"
+            "type": "domain",
+            "value": "steamcommunity.com",
+            "sources": [
+              "network"
+            ],
+            "confidence": "low",
+            "shared_service": true
+          },
+          {
+            "type": "ip",
+            "value": "172.235.164.185",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://172.235.164.185/gate",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://t.me/kg03rs",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://steamcommunity.com/profiles/76561198589331741",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
           }
         ]
       },
@@ -2720,7 +2960,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [
@@ -2827,7 +3068,8 @@
         "urls": [],
         "contacted": [],
         "http": [],
-        "dns": []
+        "dns": [],
+        "indicators": []
       },
       "files": {
         "dropped": [],
@@ -3041,7 +3283,9 @@
         "domains": [
           "iuta.today"
         ],
-        "urls": [],
+        "urls": [
+          "http://iuta.today:8521/"
+        ],
         "contacted": [],
         "http": [
           {
@@ -3054,6 +3298,28 @@
           {
             "type": "A",
             "request": "iuta.today"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "iuta.today",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "http://iuta.today:8521/",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
           }
         ]
       },
@@ -3222,7 +3488,28 @@
             "uri": "/?a=l64&h=202.79.169.158&t=ws_&p=8084"
           }
         ],
-        "dns": []
+        "dns": [],
+        "indicators": [
+          {
+            "type": "ip",
+            "value": "202.79.169.158",
+            "sources": [
+              "configuration",
+              "network"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "http://202.79.169.158:8084/?a=l64&h=202.79.169.158&t=ws_&p=8084",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          }
+        ]
       },
       "files": {
         "dropped": [],
@@ -3235,6 +3522,105 @@
         "<sample>"
       ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/35f0b7ca6cf1ec5e98eae0041f81a63fb724e23347133c87cd5ec1184c06fc6e/"
+    }
+  ],
+  "groups": [
+    {
+      "basis": "operator",
+      "samples": [
+        "0f0c453298cc29b18b311de4252ee06e324d2b54c092f00ebf0bc6ebbd065ea7",
+        "35f0b7ca6cf1ec5e98eae0041f81a63fb724e23347133c87cd5ec1184c06fc6e"
+      ],
+      "families": [
+        "VShell"
+      ],
+      "shared": [
+        "the same control server"
+      ]
+    },
+    {
+      "basis": "operator",
+      "samples": [
+        "3141ddd7799faeb0254fbcb27030f8e666019b316cfb14479586bc2e581cd254",
+        "fa853ea4c86cda4bbbebff06c6c4b2b49ac5e0b1d43329fe9ce1ef23cea33a2c"
+      ],
+      "families": [
+        "Mirai"
+      ],
+      "shared": [
+        "the same control server",
+        "the same encryption key"
+      ]
+    },
+    {
+      "basis": "operator",
+      "samples": [
+        "ae3d123f708cd522a71605e6038d02a7f0d1f7e26beb2807a0ec50ff1ffecd11",
+        "e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92"
+      ],
+      "families": [
+        "Vidar"
+      ],
+      "shared": [
+        "the same campaign or build ID",
+        "the same control server"
+      ]
+    },
+    {
+      "basis": "code",
+      "samples": [
+        "14d1e53f337b1709ef6ed6cd8a91686a59ffc2a5f7ccca97e292cd876e0f36c5",
+        "73fbcf643e9ba0601d8c67a08e6ae5574ea8b6afb8f57bf3f4abd103f94dff15"
+      ],
+      "families": [
+        "Mozi"
+      ],
+      "shared": [
+        "the same first 16 KB, so parts of one file or builds of one program"
+      ]
+    },
+    {
+      "basis": "code",
+      "samples": [
+        "3141ddd7799faeb0254fbcb27030f8e666019b316cfb14479586bc2e581cd254",
+        "fa853ea4c86cda4bbbebff06c6c4b2b49ac5e0b1d43329fe9ce1ef23cea33a2c"
+      ],
+      "families": [
+        "Mirai"
+      ],
+      "shared": [
+        "identical program code",
+        "near-identical files (TLSH)",
+        "the same program once unpacked"
+      ]
+    },
+    {
+      "basis": "code",
+      "samples": [
+        "a6dde74f2aef78bce659bc9d83ca48768f727aafbcddde4290376e5fc61e1f1a",
+        "e62b248d1dab0ee19cc57182864ad1d7bf0e34aef9dc5a3db525dbdbeb91da0d"
+      ],
+      "families": [
+        "DarkComet"
+      ],
+      "shared": [
+        "identical program code",
+        "the same import hash"
+      ]
+    },
+    {
+      "basis": "code",
+      "samples": [
+        "ae3d123f708cd522a71605e6038d02a7f0d1f7e26beb2807a0ec50ff1ffecd11",
+        "e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92"
+      ],
+      "families": [
+        "Vidar"
+      ],
+      "shared": [
+        "identical program code",
+        "the same import hash"
+      ]
     }
   ]
 }
