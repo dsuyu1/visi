@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:40:05Z",
+  "generated": "2026-12-25T20:40:03Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -74,7 +74,9 @@
       "sandbox_verdict": "unknown",
       "malscore": 2.2,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1036"
+      ],
       "signatures": [
         {
           "name": "antivm_checks_available_memory",
@@ -142,7 +144,11 @@
       "sandbox_verdict": "malicious",
       "malscore": 10,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1047",
+        "T1053.005",
+        "T1518.001"
+      ],
       "signatures": [
         {
           "name": "antivm_checks_available_memory",
@@ -1038,7 +1044,11 @@
       "sandbox_verdict": "malicious",
       "malscore": 9,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1012",
+        "T1082",
+        "T1106"
+      ],
       "signatures": [
         {
           "name": "dead_connect",
@@ -1302,7 +1312,9 @@
       "sandbox_verdict": "malicious",
       "malscore": 7,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1055"
+      ],
       "signatures": [
         {
           "name": "stealth_network",
@@ -1883,7 +1895,11 @@
       "sandbox_verdict": "malicious",
       "malscore": 10,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1112",
+        "T1547.001",
+        "T1547.004"
+      ],
       "signatures": [
         {
           "name": "queries_keyboard_layout",
@@ -2310,7 +2326,9 @@
       "sandbox_verdict": "malicious",
       "malscore": 9,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1057"
+      ],
       "signatures": [
         {
           "name": "dead_connect",
@@ -2613,7 +2631,9 @@
       "sandbox_verdict": "malicious",
       "malscore": 9,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1057"
+      ],
       "signatures": [
         {
           "name": "dead_connect",
@@ -3155,7 +3175,9 @@
       "sandbox_verdict": "malicious",
       "malscore": 10,
       "contained": true,
-      "attack": [],
+      "attack": [
+        "T1047"
+      ],
       "signatures": [
         {
           "name": "queries_computer_name",
