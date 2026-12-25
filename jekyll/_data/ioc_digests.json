@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "IoC digest Dec. 25, 2026",
+    "summary": "Sources reported 29,177 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 25. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 5 of the 25 highlighted indicators are on legitimate services (GitHub).",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-25.pdf",
+    "size_kb": 59,
+    "indicators": 29177,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-25.csv",
+    "csv_kb": 10311,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-25.stix.json",
+    "stix_kb": 22238,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-25.s1-1.csv",
+    "s1_kb": 976,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-25.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-25.s1-2.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-25.s1-3.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-25.s1-4.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-25.s1-5.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-25.s1-6.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-25.s1-7.csv",
+        "kb": 519
+      }
+    ],
+    "exported": 29177,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-24",
     "title": "IoC digest Dec. 24, 2026",
     "summary": "Sources reported 22,888 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 24. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 6 of the 25 highlighted indicators are on legitimate services (GitHub and Cloudflare). Today's threat reports named ARTEX, Cairn and Coruna and 14 more, each in one report. CISA added 4 entries to the catalog on Dec. 23, affecting Six Apart Movable Type, Six Apart Movable Type, Quantum CatDV and Quantum CatDV.",
