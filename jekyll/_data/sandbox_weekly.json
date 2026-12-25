@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T18:40:03Z",
+  "generated": "2026-12-25T20:40:01Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
     "detonations": 28,
@@ -52,7 +52,40 @@
           "count": 1
         }
       ],
-      "techniques": [],
+      "techniques": [
+        {
+          "id": "T1012",
+          "count": 1
+        },
+        {
+          "id": "T1036",
+          "count": 1
+        },
+        {
+          "id": "T1047",
+          "count": 1
+        },
+        {
+          "id": "T1053.005",
+          "count": 1
+        },
+        {
+          "id": "T1055",
+          "count": 1
+        },
+        {
+          "id": "T1082",
+          "count": 1
+        },
+        {
+          "id": "T1106",
+          "count": 1
+        },
+        {
+          "id": "T1518.001",
+          "count": 1
+        }
+      ],
       "file_types": [
         {
           "type": "elf",
@@ -101,7 +134,28 @@
           "count": 1
         }
       ],
-      "techniques": [],
+      "techniques": [
+        {
+          "id": "T1057",
+          "count": 2
+        },
+        {
+          "id": "T1047",
+          "count": 1
+        },
+        {
+          "id": "T1112",
+          "count": 1
+        },
+        {
+          "id": "T1547.001",
+          "count": 1
+        },
+        {
+          "id": "T1547.004",
+          "count": 1
+        }
+      ],
       "file_types": [
         {
           "type": "exe",
