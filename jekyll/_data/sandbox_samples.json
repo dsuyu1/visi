@@ -1,7 +1,62 @@
 {
-  "generated": "2026-12-25T04:50:49Z",
+  "generated": "2026-12-25T18:40:05Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "e1711d12aadbf99d88134cbc9dcb9c9bb994fb201fc72e4ef48ee9c033b199f7",
+      "md5": "",
+      "sha1": "",
+      "file_type": "elf",
+      "size": null,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-25",
+      "runs": 1,
+      "family": "Mirai",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "malscore": null,
+      "contained": true,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [
+          "103.187.27.149"
+        ],
+        "domains": [],
+        "urls": [],
+        "contacted": [
+          "103.187.27.149:9001"
+        ],
+        "http": [],
+        "dns": [],
+        "indicators": [
+          {
+            "type": "ip",
+            "value": "103.187.27.149",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          }
+        ]
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/bin/python3 -I -c import os, sys; os.execv(sys.argv[1], sys.argv[1:]) <sample>",
+        "<sample>"
+      ],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/e1711d12aadbf99d88134cbc9dcb9c9bb994fb201fc72e4ef48ee9c033b199f7/"
+    },
     {
       "sha256": "246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211",
       "md5": "a3ba4e108660a20afc4064749271d971",
