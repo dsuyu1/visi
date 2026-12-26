@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T01:40:10Z",
+  "generated": "2026-12-26T01:55:45Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -17,6 +17,14 @@
       "verdict": "malicious",
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but showed too little to judge: harmless programs show these signs too.",
+        "reasons": [
+          "It contacted a public address written into it, with no name lookup"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -83,7 +91,15 @@
       "family": "MopsStealer",
       "verdict": "malicious",
       "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "sandbox_verdict": "suspicious",
+      "assessment": {
+        "result": "suspicious",
+        "ran": true,
+        "why": "Something here is unusual for an ordinary program, but it is not enough to call it malware.",
+        "reasons": [
+          "It ran under another program's name (CAPE)"
+        ]
+      },
       "malscore": 2.2,
       "attack": [
         "T1036"
@@ -297,6 +313,18 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "CAPE took the AsyncRAT configuration out of the program while it ran",
+          "CAPE's rules recognise the file or its memory as AsyncRAT",
+          "It set a program to start again by itself",
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 6 signatures)",
+          "CAPE's own score for the run is high"
+        ]
+      },
       "malscore": 10,
       "attack": [
         "T1047",
@@ -792,8 +820,22 @@
       "runs": 1,
       "family": "CoinMiner",
       "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the CoinMiner configuration out of the file",
+          "It set a program in a temporary folder to start by itself",
+          "It loads its own library into other programs, a way to hide",
+          "It set itself to start again in 3 different ways",
+          "It deleted its own file",
+          "It contacted a public address written into it, with no name lookup",
+          "It kept running in the background after it had seemed to finish"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -888,7 +930,15 @@
       "family": "CoinMiner",
       "verdict": "malicious",
       "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "sandbox_verdict": "suspicious",
+      "assessment": {
+        "result": "suspicious",
+        "ran": true,
+        "why": "Something here is unusual for an ordinary program, but it is not enough to call it malware.",
+        "reasons": [
+          "The file is a cryptocurrency mining program or holds a miner's settings"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -942,6 +992,12 @@
       "verdict": "malicious",
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "did_not_run",
+        "ran": false,
+        "why": "It crashed before it did anything we could see. The file is cut short, so parts it needs are missing.",
+        "reasons": []
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -1007,8 +1063,16 @@
       "runs": 1,
       "family": "Akira",
       "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the Akira configuration out of the file"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -1093,8 +1157,17 @@
       "runs": 1,
       "family": "VShell",
       "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the VShell configuration out of the file",
+          "It contacted a public address written into it, with no name lookup"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -1176,6 +1249,12 @@
       "verdict": "malicious",
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "did_not_run",
+        "ran": false,
+        "why": "It crashed before it did anything we could see. The file is cut short, so parts it needs are missing.",
+        "reasons": []
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -1241,8 +1320,20 @@
       "runs": 1,
       "family": "Mirai",
       "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the Kazu configuration out of the file",
+          "It kept 12 hidden files in temporary folders",
+          "It tried to give itself administrator rights through a file's permissions",
+          "It kept running in the background after it had seemed to finish",
+          "The file is packed, which hides its code"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -1361,8 +1452,19 @@
       "runs": 1,
       "family": "Mirai",
       "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the Kazu configuration out of the file",
+          "It kept 12 hidden files in temporary folders",
+          "It tried to give itself administrator rights through a file's permissions",
+          "It kept running in the background after it had seemed to finish"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
@@ -1479,8 +1581,19 @@
       "runs": 1,
       "family": "NemesIISAutohunt",
       "verdict": "malicious",
-      "verdict_by": "sandbox",
-      "sandbox_verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "suspicious",
+      "assessment": {
+        "result": "suspicious",
+        "ran": true,
+        "why": "Something here is unusual for an ordinary program, but it is not enough to call it malware.",
+        "reasons": [
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 5 signatures)",
+          "CAPE's YARA rules matched the file or its memory",
+          "CAPE's own score for the run is high",
+          "The file is packed, which hides its code"
+        ]
+      },
       "malscore": 9,
       "attack": [
         "T1012",
@@ -1878,6 +1991,16 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "It ran code inside another program (CAPE)",
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 4 signatures)",
+          "CAPE's own score for the run is high"
+        ]
+      },
       "malscore": 7,
       "attack": [
         "T1055"
@@ -2457,6 +2580,12 @@
       "verdict": "malicious",
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but did next to nothing, so there was too little to judge.",
+        "reasons": []
+      },
       "malscore": 2.8,
       "attack": [],
       "signatures": [
@@ -2545,6 +2674,15 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the DarkComet configuration out of the file",
+          "CAPE's own score for the run is high"
+        ]
+      },
       "malscore": 10,
       "attack": [],
       "signatures": [
@@ -3155,6 +3293,19 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the DarkComet configuration out of the file",
+          "It turned off Windows protections (CAPE)",
+          "It set a program to start again by itself",
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 3 signatures)",
+          "CAPE's own score for the run is high",
+          "The file is packed, which hides its code"
+        ]
+      },
       "malscore": 10,
       "attack": [
         "T1112",
@@ -4075,6 +4226,16 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "It ran code that exists only in memory (CAPE, 11 signatures)",
+          "CAPE's own score for the run is high",
+          "The file is signed with a certificate its author made (CAPE)"
+        ]
+      },
       "malscore": 9,
       "attack": [
         "T1057"
@@ -4525,6 +4686,17 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "It ran code that exists only in memory (CAPE, 11 signatures)",
+          "CAPE's YARA rules matched the file or its memory",
+          "CAPE's own score for the run is high",
+          "The file is signed with a certificate its author made (CAPE)"
+        ]
+      },
       "malscore": 9,
       "attack": [
         "T1057"
@@ -4980,6 +5152,19 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the CobaltStrike configuration out of the file",
+          "CAPE took the CobaltStrikeBeacon configuration out of the program while it ran",
+          "It ran code that exists only in memory (CAPE, 4 signatures)",
+          "CAPE's rules recognise the file or its memory as CobaltStrikeBeacon",
+          "CAPE's own score for the run is high",
+          "The file is packed, which hides its code"
+        ]
+      },
       "malscore": 10,
       "attack": [],
       "signatures": [
@@ -5309,6 +5494,12 @@
       "verdict": "malicious",
       "verdict_by": "MalwareBazaar",
       "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but did next to nothing, so there was too little to judge.",
+        "reasons": []
+      },
       "malscore": 1.5,
       "attack": [],
       "signatures": [
@@ -5606,6 +5797,18 @@
       "verdict": "malicious",
       "verdict_by": "sandbox",
       "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "It ran code that exists only in memory (CAPE, 8 signatures)",
+          "CAPE's rules recognise the file or its memory as Remus",
+          "The file holds web addresses that were encrypted",
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 3 signatures)",
+          "CAPE's own score for the run is high"
+        ]
+      },
       "malscore": 10,
       "attack": [
         "T1047"
@@ -6132,8 +6335,17 @@
       "runs": 1,
       "family": "VShell",
       "verdict": "malicious",
-      "verdict_by": "MalwareBazaar",
-      "sandbox_verdict": "unknown",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the VShell configuration out of the file",
+          "It contacted a public address written into it, with no name lookup"
+        ]
+      },
       "malscore": null,
       "attack": [],
       "signatures": [],
