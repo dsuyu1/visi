@@ -1,7 +1,484 @@
 {
-  "generated": "2026-12-26T06:40:17Z",
+  "generated": "2026-12-26T18:40:05Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92",
+      "md5": "c92e730ad3dbfe37110a339ebef27a58",
+      "sha1": "a230c7328c97b93eca9ddcd552c3d1f510386646",
+      "file_type": "exe",
+      "size": 50388992,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-26",
+      "runs": 2,
+      "family": "Vidar",
+      "verdict": "malicious",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "It ran code that exists only in memory (CAPE, 11 signatures)",
+          "CAPE's YARA rules matched the file or its memory",
+          "CAPE's own score for the run is high",
+          "The file is signed with a certificate its author made (CAPE)"
+        ]
+      },
+      "malscore": 9,
+      "attack": [
+        "T1057"
+      ],
+      "signatures": [
+        {
+          "name": "dead_connect",
+          "description": "Attempts to connect to a dead IP:Port (3 unique times)",
+          "severity": 1
+        },
+        {
+          "name": "queries_keyboard_layout",
+          "description": "Queries the keyboard layout",
+          "severity": 1
+        },
+        {
+          "name": "overlay",
+          "description": "Sample contains Overlay data",
+          "severity": 1
+        },
+        {
+          "name": "static_authenticode",
+          "description": "Presents an Authenticode digital signature",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "language_check_registry",
+          "description": "Checks system language via registry key (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "antisandbox_sleep",
+          "description": "A process attempted to delay the analysis task.",
+          "severity": 2
+        },
+        {
+          "name": "privilege_elevation_check",
+          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
+          "severity": 2
+        },
+        {
+          "name": "encrypted_ioc",
+          "description": "At least one IP Address, Domain, or File Name was found in a crypto call",
+          "severity": 2
+        },
+        {
+          "name": "registers_vectored_exception_handler",
+          "description": "Registers a vectored exception handler (VEH), possibly to hijack execution flow",
+          "severity": 2
+        },
+        {
+          "name": "suspicious_communication_trusted_site",
+          "description": "Suspicious communication with abused trusted site",
+          "severity": 2
+        },
+        {
+          "name": "enumerates_running_processes",
+          "description": "Enumerates running processes",
+          "severity": 2
+        },
+        {
+          "name": "reads_self",
+          "description": "Reads data out of its own binary image",
+          "severity": 2
+        },
+        {
+          "name": "pe_section_vsize_rsize_anomaly",
+          "description": "A PE section has a virtual size significantly larger than its raw size, consistent with packed code expanding into virtual memory at runtime",
+          "severity": 2
+        },
+        {
+          "name": "packer_unknown_pe_section_name",
+          "description": "The binary contains an unknown PE section name indicative of packing",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "contains_pe_overlay",
+          "description": "The PE file contains an overlay",
+          "severity": 2
+        },
+        {
+          "name": "injection_rwx",
+          "description": "Creates RWX memory",
+          "severity": 2
+        },
+        {
+          "name": "network_cnc_https_generic",
+          "description": "Establishes an encrypted HTTPS connection",
+          "severity": 2
+        },
+        {
+          "name": "hardware_id_profiling",
+          "description": "Queries the Volume Serial Number or Physical Hardware ID, possibly for anti-sandbox, <user> profiling or environmental keying",
+          "severity": 3
+        },
+        {
+          "name": "exception_driven_execution",
+          "description": "Registered a Vectored Exception Handler (VEH) and intentionally triggered exceptions or manipulated thread contexts. May be used to hijack the OS error dispatcher to execute a payload or shellcode",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_exception_filter",
+          "description": "Modified exception handling mechanisms (UEF/VEH) from dynamically allocated (unbacked) memory, indicative of fileless anti-debugging or silent crash suppression",
+          "severity": 3
+        },
+        {
+          "name": "thread_unbacked_memory",
+          "description": "Creates a thread executing from dynamically allocated (unbacked) memory rather than a file on disk, likely to execute shellcode",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_api_resolution",
+          "description": "Manually resolves API addresses from dynamically allocated (unbacked) memory, indicative of shellcode or an unpacker",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_library_load",
+          "description": "Loads a new DLL where the caller address originates from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_memory_protection_alteration",
+          "description": "Altered memory protections from dynamically allocated (unbacked) memory, indicative of self-modifying shellcode or memory patching",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_mutex_creation",
+          "description": "Created or queried a mutex from dynamically allocated (unbacked) memory, indicative of a fileless payload checking or creating an infection marker",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_crypto_operations",
+          "description": "Invoked native Windows cryptographic APIs from dynamically allocated (unbacked) memory, possible encryption/decryption of payloads, c2, files or data",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_delay_execution",
+          "description": "Paused execution (sleep/delay) in a thread executing in dynamically allocated (unbacked) memory, indicative of sandbox evasion or C2 sleeping between callbacks",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_process_enumeration",
+          "description": "Attempted to enumerate running processes from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_registry_modification",
+          "description": "Attempted to modify the Windows registry from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_memory_network_connection",
+          "description": "Network connection initiated from dynamically allocated (unbacked) memory, indicative of fileless C2 activity",
+          "severity": 3
+        },
+        {
+          "name": "binary_yara",
+          "description": "Binary file triggered YARA rule",
+          "severity": 3
+        },
+        {
+          "name": "pe_cert_self_signed",
+          "description": "PE is signed with a self-signed certificate (no trusted CA chain)",
+          "severity": 3
+        },
+        {
+          "name": "static_pe_anomaly",
+          "description": "Anomalous binary characteristics",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [
+          "172.235.164.185"
+        ],
+        "domains": [],
+        "urls": [
+          "https://172.235.164.185/gate",
+          "https://t.me/kg03rs",
+          "https://steamcommunity.com/profiles/76561198589331741"
+        ],
+        "contacted": [],
+        "http": [],
+        "dns": [
+          {
+            "type": "A",
+            "request": "t.me"
+          },
+          {
+            "type": "A",
+            "request": "steamcommunity.com"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "t.me",
+            "sources": [
+              "network"
+            ],
+            "confidence": "low",
+            "shared_service": true
+          },
+          {
+            "type": "domain",
+            "value": "steamcommunity.com",
+            "sources": [
+              "network"
+            ],
+            "confidence": "low",
+            "shared_service": true
+          },
+          {
+            "type": "ip",
+            "value": "172.235.164.185",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://172.235.164.185/gate",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://t.me/kg03rs",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "url",
+            "value": "https://steamcommunity.com/profiles/76561198589331741",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          }
+        ]
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\TS_b2b144d5"
+      ],
+      "mutexes": [
+        "3tbg666y1khi"
+      ],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\e8ea1f088f39052cd565.exe\""
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 1,
+        "mutexes": 1
+      },
+      "background": {
+        "written": {
+          "count": 3,
+          "list": [
+            "\\Device\\RasAcd",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
+            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
+          ]
+        },
+        "mutexes": {
+          "count": 1,
+          "list": [
+            "Local\\SM0:1144:304:WilStaging_02"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "77EC63BDA74BD0D0E0426DC8F8008506 91fea3e341bb1a685e1a9cb0889d2d145011da378a7f2cf9077134593a68e40a",
+            "77EC63BDA74BD0D0E0426DC8F8008506 f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "ssdeep": "786432:KAYKidEYy1/x6eeq5y5eVlNDl3ZlMSwaeUtUHe/Xb5pF1ql2WTab5fy08i:K8vhxfocR3zMLaeUW+Pb5/El2T6Ji",
+        "imphash": "4f2f006e2ecf7172ad368f8289dc96c1",
+        "type": "PE32+ executable (GUI) x86-64, for MS Windows, 8 sections",
+        "kind": "executable",
+        "entry": "0x5e980",
+        "subsystem": "graphical",
+        "linker": "3.0",
+        "arch": "x86_64",
+        "tlsh": "T1C9B72207699825F4C06AEA3CD47B9353BA243C58873633EB6D60EA352F717D0B976B04",
+        "compiler": [
+          "Go 1.21.2"
+        ],
+        "libraries": [
+          "kernel32.dll"
+        ],
+        "overlay": 42974720,
+        "sections_total": 8,
+        "imports_total": 45,
+        "signed": true,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 3175424,
+            "virtual_size": 3174984,
+            "entropy": 6.18,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 3951616,
+            "virtual_size": 3951288,
+            "entropy": 4.27,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 50688,
+            "virtual_size": 416080,
+            "entropy": 4.07,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 32768,
+            "virtual_size": 32556,
+            "entropy": 5.3,
+            "flags": "r"
+          },
+          {
+            "name": ".xdata",
+            "size": 512,
+            "virtual_size": 156,
+            "entropy": 1.54,
+            "flags": "r"
+          },
+          {
+            "name": ".idata",
+            "size": 1536,
+            "virtual_size": 1302,
+            "entropy": 3.87,
+            "flags": "rw"
+          },
+          {
+            "name": ".reloc",
+            "size": 27648,
+            "virtual_size": 27466,
+            "entropy": 5.39,
+            "flags": "r"
+          },
+          {
+            "name": ".symtab",
+            "size": 172544,
+            "virtual_size": 172524,
+            "entropy": 5.33,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "kernel32.dll",
+            "count": 45,
+            "names": [
+              "WriteFile",
+              "WriteConsoleW",
+              "WerSetFlags",
+              "WerGetFlags",
+              "WaitForMultipleObjects",
+              "WaitForSingleObject",
+              "VirtualQuery",
+              "VirtualFree",
+              "VirtualAlloc",
+              "TlsAlloc",
+              "SwitchToThread",
+              "SuspendThread",
+              "SetWaitableTimer",
+              "SetUnhandledExceptionFilter",
+              "SetProcessPriorityBoost",
+              "SetEvent",
+              "SetErrorMode",
+              "SetConsoleCtrlHandler",
+              "ResumeThread",
+              "RaiseFailFastException",
+              "PostQueuedCompletionStatus",
+              "LoadLibraryW",
+              "LoadLibraryExW",
+              "SetThreadContext",
+              "GetThreadContext",
+              "GetSystemInfo",
+              "GetSystemDirectoryA",
+              "GetStdHandle",
+              "GetQueuedCompletionStatusEx",
+              "GetProcessAffinityMask",
+              "GetProcAddress",
+              "GetErrorMode",
+              "GetEnvironmentStringsW",
+              "GetCurrentThreadId",
+              "GetConsoleMode",
+              "FreeEnvironmentStringsW",
+              "ExitProcess",
+              "DuplicateHandle",
+              "CreateWaitableTimerExW",
+              "CreateThread",
+              "CreateIoCompletionPort",
+              "CreateFileA",
+              "CreateEventA",
+              "CloseHandle",
+              "AddVectoredExceptionHandler"
+            ]
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
     {
       "sha256": "ae3d123f708cd522a71605e6038d02a7f0d1f7e26beb2807a0ec50ff1ffecd11",
       "md5": "d2465e0b81634dedb9636f4ffd921568",
@@ -4798,472 +5275,6 @@
       },
       "rules": [],
       "bazaar_url": "https://bazaar.abuse.ch/sample/7488801d785f31a0f5e5a42382d48a73d87c350ec15ea7e007890227f5d885ba/"
-    },
-    {
-      "sha256": "e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92",
-      "md5": "c92e730ad3dbfe37110a339ebef27a58",
-      "sha1": "a230c7328c97b93eca9ddcd552c3d1f510386646",
-      "file_type": "exe",
-      "size": 50388992,
-      "os": "windows",
-      "guest": "Windows 11",
-      "engine": "CAPEv2",
-      "date": "2026-12-21",
-      "runs": 1,
-      "family": "Vidar",
-      "verdict": "malicious",
-      "verdict_by": "sandbox",
-      "sandbox_verdict": "malicious",
-      "assessment": {
-        "result": "malicious",
-        "ran": true,
-        "why": "The evidence points to malware.",
-        "reasons": [
-          "It ran code that exists only in memory (CAPE, 11 signatures)",
-          "CAPE's YARA rules matched the file or its memory",
-          "CAPE's own score for the run is high",
-          "The file is signed with a certificate its author made (CAPE)"
-        ]
-      },
-      "malscore": 9,
-      "attack": [
-        "T1057"
-      ],
-      "signatures": [
-        {
-          "name": "dead_connect",
-          "description": "Attempts to connect to a dead IP:Port (3 unique times)",
-          "severity": 1
-        },
-        {
-          "name": "queries_keyboard_layout",
-          "description": "Queries the keyboard layout",
-          "severity": 1
-        },
-        {
-          "name": "overlay",
-          "description": "Sample contains Overlay data",
-          "severity": 1
-        },
-        {
-          "name": "static_authenticode",
-          "description": "Presents an Authenticode digital signature",
-          "severity": 1
-        },
-        {
-          "name": "antidebug_setunhandledexceptionfilter",
-          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
-          "severity": 1
-        },
-        {
-          "name": "language_check_registry",
-          "description": "Checks system language via registry key (possible geofencing)",
-          "severity": 1
-        },
-        {
-          "name": "antisandbox_sleep",
-          "description": "A process attempted to delay the analysis task.",
-          "severity": 2
-        },
-        {
-          "name": "privilege_elevation_check",
-          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
-          "severity": 2
-        },
-        {
-          "name": "encrypted_ioc",
-          "description": "At least one IP Address, Domain, or File Name was found in a crypto call",
-          "severity": 2
-        },
-        {
-          "name": "registers_vectored_exception_handler",
-          "description": "Registers a vectored exception handler (VEH), possibly to hijack execution flow",
-          "severity": 2
-        },
-        {
-          "name": "suspicious_communication_trusted_site",
-          "description": "Suspicious communication with abused trusted site",
-          "severity": 2
-        },
-        {
-          "name": "enumerates_running_processes",
-          "description": "Enumerates running processes",
-          "severity": 2
-        },
-        {
-          "name": "reads_self",
-          "description": "Reads data out of its own binary image",
-          "severity": 2
-        },
-        {
-          "name": "pe_section_vsize_rsize_anomaly",
-          "description": "A PE section has a virtual size significantly larger than its raw size, consistent with packed code expanding into virtual memory at runtime",
-          "severity": 2
-        },
-        {
-          "name": "packer_unknown_pe_section_name",
-          "description": "The binary contains an unknown PE section name indicative of packing",
-          "severity": 2
-        },
-        {
-          "name": "invalid_authenticode_signature",
-          "description": "Authenticode signature is invalid",
-          "severity": 2
-        },
-        {
-          "name": "contains_pe_overlay",
-          "description": "The PE file contains an overlay",
-          "severity": 2
-        },
-        {
-          "name": "injection_rwx",
-          "description": "Creates RWX memory",
-          "severity": 2
-        },
-        {
-          "name": "network_cnc_https_generic",
-          "description": "Establishes an encrypted HTTPS connection",
-          "severity": 2
-        },
-        {
-          "name": "hardware_id_profiling",
-          "description": "Queries the Volume Serial Number or Physical Hardware ID, possibly for anti-sandbox, <user> profiling or environmental keying",
-          "severity": 3
-        },
-        {
-          "name": "exception_driven_execution",
-          "description": "Registered a Vectored Exception Handler (VEH) and intentionally triggered exceptions or manipulated thread contexts. May be used to hijack the OS error dispatcher to execute a payload or shellcode",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_exception_filter",
-          "description": "Modified exception handling mechanisms (UEF/VEH) from dynamically allocated (unbacked) memory, indicative of fileless anti-debugging or silent crash suppression",
-          "severity": 3
-        },
-        {
-          "name": "thread_unbacked_memory",
-          "description": "Creates a thread executing from dynamically allocated (unbacked) memory rather than a file on disk, likely to execute shellcode",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_api_resolution",
-          "description": "Manually resolves API addresses from dynamically allocated (unbacked) memory, indicative of shellcode or an unpacker",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_library_load",
-          "description": "Loads a new DLL where the caller address originates from dynamically allocated (unbacked) memory",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_memory_protection_alteration",
-          "description": "Altered memory protections from dynamically allocated (unbacked) memory, indicative of self-modifying shellcode or memory patching",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_mutex_creation",
-          "description": "Created or queried a mutex from dynamically allocated (unbacked) memory, indicative of a fileless payload checking or creating an infection marker",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_crypto_operations",
-          "description": "Invoked native Windows cryptographic APIs from dynamically allocated (unbacked) memory, possible encryption/decryption of payloads, c2, files or data",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_delay_execution",
-          "description": "Paused execution (sleep/delay) in a thread executing in dynamically allocated (unbacked) memory, indicative of sandbox evasion or C2 sleeping between callbacks",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_process_enumeration",
-          "description": "Attempted to enumerate running processes from dynamically allocated (unbacked) memory",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_registry_modification",
-          "description": "Attempted to modify the Windows registry from dynamically allocated (unbacked) memory",
-          "severity": 3
-        },
-        {
-          "name": "unbacked_memory_network_connection",
-          "description": "Network connection initiated from dynamically allocated (unbacked) memory, indicative of fileless C2 activity",
-          "severity": 3
-        },
-        {
-          "name": "binary_yara",
-          "description": "Binary file triggered YARA rule",
-          "severity": 3
-        },
-        {
-          "name": "pe_cert_self_signed",
-          "description": "PE is signed with a self-signed certificate (no trusted CA chain)",
-          "severity": 3
-        },
-        {
-          "name": "static_pe_anomaly",
-          "description": "Anomalous binary characteristics",
-          "severity": 3
-        }
-      ],
-      "network": {
-        "ips": [
-          "172.235.164.185"
-        ],
-        "domains": [],
-        "urls": [
-          "https://172.235.164.185/gate",
-          "https://t.me/kg03rs",
-          "https://steamcommunity.com/profiles/76561198589331741"
-        ],
-        "contacted": [],
-        "http": [],
-        "dns": [
-          {
-            "type": "A",
-            "request": "t.me"
-          },
-          {
-            "type": "A",
-            "request": "steamcommunity.com"
-          }
-        ],
-        "indicators": [
-          {
-            "type": "domain",
-            "value": "t.me",
-            "sources": [
-              "network"
-            ],
-            "confidence": "low",
-            "shared_service": true
-          },
-          {
-            "type": "domain",
-            "value": "steamcommunity.com",
-            "sources": [
-              "network"
-            ],
-            "confidence": "low",
-            "shared_service": true
-          },
-          {
-            "type": "ip",
-            "value": "172.235.164.185",
-            "sources": [
-              "network"
-            ],
-            "confidence": "medium",
-            "shared_service": false
-          },
-          {
-            "type": "url",
-            "value": "https://172.235.164.185/gate",
-            "sources": [
-              "network"
-            ],
-            "confidence": "medium",
-            "shared_service": false
-          },
-          {
-            "type": "url",
-            "value": "https://t.me/kg03rs",
-            "sources": [
-              "network"
-            ],
-            "confidence": "medium",
-            "shared_service": false
-          },
-          {
-            "type": "url",
-            "value": "https://steamcommunity.com/profiles/76561198589331741",
-            "sources": [
-              "network"
-            ],
-            "confidence": "medium",
-            "shared_service": false
-          }
-        ]
-      },
-      "files": {
-        "dropped": [],
-        "written": [],
-        "deleted": []
-      },
-      "registry_written": [
-        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\TS_b2b144d5"
-      ],
-      "mutexes": [
-        "3tbg666y1khi"
-      ],
-      "processes": [
-        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\e8ea1f088f39052cd565.exe\""
-      ],
-      "totals": {
-        "processes": 1,
-        "written": 0,
-        "deleted": 0,
-        "registry_written": 1,
-        "mutexes": 1
-      },
-      "background": {
-        "written": {
-          "count": 3,
-          "list": [
-            "\\Device\\RasAcd",
-            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\77EC63BDA74BD0D0E0426DC8F8008506",
-            "C:\\Users\\<user>\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\77EC63BDA74BD0D0E0426DC8F8008506"
-          ]
-        },
-        "mutexes": {
-          "count": 1,
-          "list": [
-            "Local\\SM0:7320:304:WilStaging_02"
-          ]
-        },
-        "dropped": {
-          "count": 2,
-          "list": [
-            "77EC63BDA74BD0D0E0426DC8F8008506 cedc4c26a6ec092c210568727b2d8f5c8ce39746965e7ec6c0bfbddbf6f955e0",
-            "77EC63BDA74BD0D0E0426DC8F8008506 f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0"
-          ]
-        }
-      },
-      "cut": [],
-      "details": {
-        "ssdeep": "786432:KAYKidEYy1/x6eeq5y5eVlNDl3ZlMSwaeUtUHe/Xb5pF1ql2WTab5fy08i:K8vhxfocR3zMLaeUW+Pb5/El2T6Ji",
-        "imphash": "4f2f006e2ecf7172ad368f8289dc96c1",
-        "type": "PE32+ executable (GUI) x86-64, for MS Windows, 8 sections",
-        "kind": "executable",
-        "entry": "0x5e980",
-        "subsystem": "graphical",
-        "linker": "3.0",
-        "arch": "x86_64",
-        "tlsh": "T1C9B72207699825F4C06AEA3CD47B9353BA243C58873633EB6D60EA352F717D0B976B04",
-        "compiler": [
-          "Go 1.21.2"
-        ],
-        "libraries": [
-          "kernel32.dll"
-        ],
-        "overlay": 42974720,
-        "sections_total": 8,
-        "imports_total": 45,
-        "signed": true,
-        "sections": [
-          {
-            "name": ".text",
-            "size": 3175424,
-            "virtual_size": 3174984,
-            "entropy": 6.18,
-            "flags": "rx"
-          },
-          {
-            "name": ".rdata",
-            "size": 3951616,
-            "virtual_size": 3951288,
-            "entropy": 4.27,
-            "flags": "r"
-          },
-          {
-            "name": ".data",
-            "size": 50688,
-            "virtual_size": 416080,
-            "entropy": 4.07,
-            "flags": "rw"
-          },
-          {
-            "name": ".pdata",
-            "size": 32768,
-            "virtual_size": 32556,
-            "entropy": 5.3,
-            "flags": "r"
-          },
-          {
-            "name": ".xdata",
-            "size": 512,
-            "virtual_size": 156,
-            "entropy": 1.54,
-            "flags": "r"
-          },
-          {
-            "name": ".idata",
-            "size": 1536,
-            "virtual_size": 1302,
-            "entropy": 3.87,
-            "flags": "rw"
-          },
-          {
-            "name": ".reloc",
-            "size": 27648,
-            "virtual_size": 27466,
-            "entropy": 5.39,
-            "flags": "r"
-          },
-          {
-            "name": ".symtab",
-            "size": 172544,
-            "virtual_size": 172524,
-            "entropy": 5.33,
-            "flags": "r"
-          }
-        ],
-        "imports": [
-          {
-            "library": "kernel32.dll",
-            "count": 45,
-            "names": [
-              "WriteFile",
-              "WriteConsoleW",
-              "WerSetFlags",
-              "WerGetFlags",
-              "WaitForMultipleObjects",
-              "WaitForSingleObject",
-              "VirtualQuery",
-              "VirtualFree",
-              "VirtualAlloc",
-              "TlsAlloc",
-              "SwitchToThread",
-              "SuspendThread",
-              "SetWaitableTimer",
-              "SetUnhandledExceptionFilter",
-              "SetProcessPriorityBoost",
-              "SetEvent",
-              "SetErrorMode",
-              "SetConsoleCtrlHandler",
-              "ResumeThread",
-              "RaiseFailFastException",
-              "PostQueuedCompletionStatus",
-              "LoadLibraryW",
-              "LoadLibraryExW",
-              "SetThreadContext",
-              "GetThreadContext",
-              "GetSystemInfo",
-              "GetSystemDirectoryA",
-              "GetStdHandle",
-              "GetQueuedCompletionStatusEx",
-              "GetProcessAffinityMask",
-              "GetProcAddress",
-              "GetErrorMode",
-              "GetEnvironmentStringsW",
-              "GetCurrentThreadId",
-              "GetConsoleMode",
-              "FreeEnvironmentStringsW",
-              "ExitProcess",
-              "DuplicateHandle",
-              "CreateWaitableTimerExW",
-              "CreateThread",
-              "CreateIoCompletionPort",
-              "CreateFileA",
-              "CreateEventA",
-              "CloseHandle",
-              "AddVectoredExceptionHandler"
-            ]
-          }
-        ]
-      },
-      "rules": [],
-      "bazaar_url": "https://bazaar.abuse.ch/sample/e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92/"
     },
     {
       "sha256": "627c25710ba676445a1460aa18572429523e14b157331b224981e761c5f3b875",
