@@ -238,7 +238,6 @@ main:focus { outline: none; }
 
 /* /join/: two sign-up paths side by side */
 .join-paths { align-items: stretch; gap: 24px; }
-.join-paths > .feature-cell { scroll-margin-top: 96px; }
 .join-paths .section-head { margin-bottom: 0; }
 .join-paths .btn-row { margin-top: auto; padding-top: 8px; }
 .join-steps { margin: 0; padding-left: 1.4em; font-size: 16px; line-height: 1.55; color: var(--text-2); }
