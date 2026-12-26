@@ -26,11 +26,11 @@ shop:
   author: "No Revisions"
   author_url: "https://unsplash.com/@norevisions"
 mission:
-  id: "qtMasDNcPQo"
-  image: "https://images.unsplash.com/photo-1582151767854-e00a6b3151c6?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8OHx8c3R1ZGVudCUyMG1lbnRvciUyMGxhcHRvcCUyMGNvbXB1dGVyJTIwY2xhc3N8ZW58MXwwfHx8MTc5ODMyMjU5OXww&ixlib=rb-4.1.0"
-  color: "#404040"
-  author: "Eliott Reyna"
-  author_url: "https://unsplash.com/@eliottreyna"
+  id: "yDXupL-lvPo"
+  image: "https://images.unsplash.com/photo-1653565685009-8ccebd8ecec1?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8MTB8fHN0dWRlbnQlMjBtZW50b3IlMjBsYXB0b3AlMjBjb21wdXRlciUyMGNsYXNzfGVufDF8MHx8fDE3OTgzMjI1OTl8MA&ixlib=rb-4.1.0"
+  color: "#d9d9c0"
+  author: "UK Black Tech"
+  author_url: "https://unsplash.com/@ukblacktech"
 lilac:
   id: "TtMKq3lJm-U"
   image: "https://images.unsplash.com/photo-1708807472445-d33589e6b090?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8OHx8Y3liZXJzZWN1cml0eSUyMGFuYWx5c3QlMjBtdWx0aXBsZSUyMG1vbml0b3JzfGVufDF8MHx8fDE3OTgzMjI2MzN8MA&ixlib=rb-4.1.0"
