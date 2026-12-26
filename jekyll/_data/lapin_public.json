@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-25T20:50:03Z",
+  "generated": "2026-12-26T06:50:07Z",
   "since": "2026-11-25",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "projects": 23,
   "targets": 35,
-  "runs": 27300000000,
+  "runs": 28100000000,
   "daily": [
     197.9,
     263.4,
@@ -35,14 +35,15 @@
     80,
     140.7,
     172.2,
-    157.2
+    157.2,
+    123.6
   ],
   "languages": [
     {
       "name": "Go and Java",
       "projects": 4,
       "targets": 6,
-      "hours": 1556.1
+      "hours": 1599.4
     },
     {
       "name": "Python",
@@ -54,7 +55,7 @@
       "name": "C and C++",
       "projects": 12,
       "targets": 20,
-      "hours": 662.6
+      "hours": 742.9
     }
   ],
   "findings": []
