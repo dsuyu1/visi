@@ -464,9 +464,8 @@ main:focus { outline: none; }
   .hero { padding-top: 56px; }
   .hero h1, .closing h2 { font-size: 34px; }
   .hero .btn-row, .closing .btn-row { flex-direction: column; align-items: flex-start; }
-  .strip-wrap { margin-top: 40px; }
-  .strip { flex-direction: column; }
-  .strip-link { justify-content: space-between; padding: 20px 24px; }
+  /* The menu already lists the sections, so phones go straight to the page. */
+  .strip-wrap { display: none; }
   .spotlight { padding-top: 40px; }
   .icard, .icard-feature { min-height: 380px; }
   .icard-box { gap: 12px; padding: 20px; }
