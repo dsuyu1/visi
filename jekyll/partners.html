@@ -3,6 +3,7 @@ title: Partners
 permalink: /partners/
 # Priscilla Du Preez · https://unsplash.com/photos/XkKCui44iM0
 banner: /assets/photos/partner-collaboration.webp
+intro: "Who we work with, and how to work with us."
 ---
 <div class="grid">
   {% for partner in site.data.partners %}
@@ -13,4 +14,10 @@ banner: /assets/photos/partner-collaboration.webp
     {% if partner.href %}<a class="text-link" href="{{ partner.href | escape }}">Visit {{ partner.name | escape }} {% include arrow.html %}</a>{% endif %}
   </article>
   {% endfor %}
+  <article class="panel card">
+    <h2>Work with VISI</h2>
+    <p>Tell us about a partnership, sponsorship, mentorship or community event you have in mind. We’ll reply by email.</p>
+    <a class="button small" href="/support/?topic=partnership">Talk about a partnership</a>
+    <p>Run a small business or nonprofit nearby? <a href="/support/?topic=clinic">Ask for free security help</a>.</p>
+  </article>
 </div>

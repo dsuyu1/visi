@@ -21,5 +21,6 @@
       text: The day's top security stories by email, every morning.
 - label: Research
   url: /research/
-- label: Shop
-  url: /shop/
+# Shop goes back here when it opens. Until then it's in the footer.
+- label: Partners
+  url: /partners/

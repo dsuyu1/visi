@@ -65,7 +65,6 @@
             {% if item.children %}<a class="menu-link"{% if current_url == item.url %} aria-current="page"{% endif %} href="{{ item.url }}">{{ item.label }}</a>{% for child in item.children %}<a class="menu-link"{% if current_url == child.url %} aria-current="page"{% endif %} href="{{ child.url }}">{{ child.label }}</a>{% endfor %}
             {% else %}<a class="menu-link"{% if current_url == item.url %} aria-current="page"{% endif %} href="{{ item.url }}">{{ item.label }}</a>{% endif %}
             {% endfor %}
-            <a class="menu-link"{% if current_url == '/partners/' %} aria-current="page"{% endif %} href="/partners/">Partners</a>
           </nav>
           <nav class="menu-ext" aria-label="Account"><a class="menu-link"{% if current_url == '/join/' %} aria-current="page"{% endif %} href="/join/">Join VISI</a><a class="menu-link" href="/support/">Contact</a><a class="menu-link" href="{{ site.login_url }}">Login</a><a class="menu-link" href="{{ site.hub_url }}/">VISI Hub</a></nav>
           <div class="menu-social">{% include social.html cls="sq-link" %}</div>
