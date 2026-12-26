@@ -13,7 +13,7 @@
       {% if card.path %}{% assign href = href | append: card.path %}{% endif %}
       <li class="cell">
         <article class="hcard">
-          <div class="hcard-img"><img src="/assets/photos/hub/{{ card.image | escape }}" width="800" height="500" alt="" loading="lazy" decoding="async"></div>
+          <div class="hcard-img">{% if card.photo %}{% include photo.html name=card.photo w=240 h=180 sizes="180px" lazy=true %}{% else %}<img src="/assets/photos/hub/{{ card.image | escape }}" width="800" height="500" alt="" loading="lazy" decoding="async">{% endif %}</div>
           <div class="hcard-body">
             <div class="meta"><span class="label">VISI Hub</span><span class="meta-item">{{ card.action | escape }}</span></div>
             <h3 class="hcard-title"><a class="stretched" href="{{ href | escape }}">{{ card.title | escape }}</a></h3>
@@ -24,5 +24,6 @@
       </li>
       {% endfor %}
     </ul>
+    {% for card in site.data.hub_cards %}{% if card.photo %}<p class="photo-credit">{% assign lead = card.title | append: " photo" %}{% include photo-credit.html name=card.photo lead=lead %}</p>{% endif %}{% endfor %}
   </div>
 </section>

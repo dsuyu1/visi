@@ -75,7 +75,7 @@
   </header>
 
   <main id="main" tabindex="-1">
-    {% if page.banner %}
+    {% if page.banner or page.photo %}
     <section class="article-hero">
       <div class="container">
         <div class="article-hero-top">
@@ -86,7 +86,7 @@
             <h1 id="page-title">{{ page.heading | default: page.title | escape }}</h1>
             {% if page.intro %}<p class="lede">{{ page.intro | escape }}</p>{% endif %}
           </div>
-          <div class="article-hero-media"><div class="hero-art"><img src="{{ page.banner }}" alt="" fetchpriority="high"></div></div>
+          <div class="article-hero-media"><div class="hero-art">{% if page.photo %}{% include photo.html name=page.photo w=640 h=400 %}{% else %}<img src="{{ page.banner }}" alt="" fetchpriority="high">{% endif %}</div>{% if page.photo %}<p class="photo-credit">{% include photo-credit.html name=page.photo %}</p>{% endif %}</div>
         </div>
       </div>
       <div class="container">{% include strip.html %}</div>

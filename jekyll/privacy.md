@@ -7,7 +7,7 @@ description: What VISI collects on visiutrgv.org and in its emails, and how to h
 
 VISI is a Texas nonprofit. This page covers visiutrgv.org and the emails we send. We collect as little as we can, we never sell or share it for marketing, and we don't use advertising or tracking cookies.
 
-_Last updated December 25, 2026._
+_Last updated December 26, 2026._
 
 ## The IoC digest and VISI Daily emails
 
@@ -55,6 +55,8 @@ We use Cloudflare Web Analytics to count visits and see how fast pages load. For
 - how long the page took to load
 
 It doesn't use cookies or fingerprint you. Your browser's request to Cloudflare includes your IP address, as every request does, but [Cloudflare says](https://developers.cloudflare.com/speed/observatory/rum-beacon/#privacy-information) it discards the address and doesn't keep it with the analytics. We use the numbers to see which pages people read, not who read them.
+
+Some pages show photos from [Unsplash](https://unsplash.com/privacy). Your browser loads them from Unsplash, so Unsplash gets the same basic details: your IP address, your browser and which page of ours sent you.
 
 Browsing the site doesn't save anything in your browser. If you sign up for our emails on the [research pages](/research/reports/), your browser saves which emails you picked and when, so it can keep showing the "check your inbox" note. It doesn't save your address.
 

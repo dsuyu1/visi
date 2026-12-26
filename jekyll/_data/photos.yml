@@ -1,0 +1,39 @@
+# Photos from Unsplash, used by _includes/photo.html and photo-credit.html.
+# Unsplash asks for two things: load the image from images.unsplash.com, and
+# credit the photographer with links. The includes do both.
+blog:
+  id: "6e7F96dBlAA"
+  image: "https://images.unsplash.com/photo-1772396867158-e26d9e6256b2?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8NXx8d3JpdGluZyUyMG5vdGVib29rJTIwbGFwdG9wJTIwZGVza3xlbnwxfDB8fHwxNzk4MzIyNTk5fDA&ixlib=rb-4.1.0"
+  color: "#40260c"
+  author: "Gabriel Cox"
+  author_url: "https://unsplash.com/@pendulumphotographs"
+resources:
+  id: "SFUgDVSkfUM"
+  image: "https://images.unsplash.com/photo-1766506075730-f1d871df530a?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8MTB8fHN0dWRlbnRzJTIwc3R1ZHlpbmclMjBsYXB0b3AlMjBsaWJyYXJ5fGVufDF8MHx8fDE3OTgzMjI1OTl8MA&ixlib=rb-4.1.0"
+  color: "#260c0c"
+  author: "Tat Linh Nguyen"
+  author_url: "https://unsplash.com/@niko_nguyen_10"
+newsletter:
+  id: "gxD8hCmi0IQ"
+  image: "https://images.unsplash.com/photo-1474403078171-7f199e9d1335?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8M3x8Y2hlY2tpbmclMjBlbWFpbCUyMGxhcHRvcCUyMGNvZmZlZSUyMG1vcm5pbmd8ZW58MXwwfHx8MTc5ODMyMjU5OXww&ixlib=rb-4.1.0"
+  color: "#260c0c"
+  author: "Parker Byrd"
+  author_url: "https://unsplash.com/@parkerabyrd"
+shop:
+  id: "kWVImL5QxJI"
+  image: "https://images.unsplash.com/photo-1529720317453-c8da503f2051?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8MXx8YmxhY2slMjB0LXNoaXJ0JTIwcmFja3xlbnwxfDB8fHwxNzk4MzIyNTk5fDA&ixlib=rb-4.1.0"
+  color: "#f3f3f3"
+  author: "No Revisions"
+  author_url: "https://unsplash.com/@norevisions"
+mission:
+  id: "qtMasDNcPQo"
+  image: "https://images.unsplash.com/photo-1582151767854-e00a6b3151c6?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8OHx8c3R1ZGVudCUyMG1lbnRvciUyMGxhcHRvcCUyMGNvbXB1dGVyJTIwY2xhc3N8ZW58MXwwfHx8MTc5ODMyMjU5OXww&ixlib=rb-4.1.0"
+  color: "#404040"
+  author: "Eliott Reyna"
+  author_url: "https://unsplash.com/@eliottreyna"
+lilac:
+  id: "TtMKq3lJm-U"
+  image: "https://images.unsplash.com/photo-1708807472445-d33589e6b090?ixid=M3wxMDAwNDkyfDB8MXxzZWFyY2h8OHx8Y3liZXJzZWN1cml0eSUyMGFuYWx5c3QlMjBtdWx0aXBsZSUyMG1vbml0b3JzfGVufDF8MHx8fDE3OTgzMjI2MzN8MA&ixlib=rb-4.1.0"
+  color: "#262626"
+  author: "Tasha Kostyuk"
+  author_url: "https://unsplash.com/@tashakostyuk"

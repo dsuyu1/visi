@@ -1,0 +1,4 @@
+{%- comment -%} An Unsplash photo from _data/photos.yml. Pass name, w and h (the crop), and optionally cls, sizes and lazy. Always show photo-credit.html nearby. {%- endcomment -%}
+{%- assign p = site.data.photos[include.name] -%}
+{%- assign w2 = include.w | times: 2 -%}{%- assign h2 = include.h | times: 2 -%}
+<img{% if include.cls %} class="{{ include.cls }}"{% endif %} src="{{ p.image | escape }}&amp;fit=crop&amp;auto=format&amp;q=75&amp;w={{ include.w }}&amp;h={{ include.h }}" srcset="{{ p.image | escape }}&amp;fit=crop&amp;auto=format&amp;q=75&amp;w={{ include.w }}&amp;h={{ include.h }} {{ include.w }}w, {{ p.image | escape }}&amp;fit=crop&amp;auto=format&amp;q=75&amp;w={{ w2 }}&amp;h={{ h2 }} {{ w2 }}w" sizes="{{ include.sizes | default: '(max-width: 767px) 100vw, 640px' }}" width="{{ include.w }}" height="{{ include.h }}" alt="" style="background: {{ p.color }}" {% if include.lazy %}loading="lazy" decoding="async"{% else %}fetchpriority="high"{% endif %}>
