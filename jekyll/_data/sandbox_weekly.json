@@ -1,24 +1,36 @@
 {
-  "generated": "2026-12-25T22:04:48Z",
+  "generated": "2026-12-26T06:40:14Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 28,
+    "detonations": 34,
     "families": 15
   },
   "weeks": [
     {
       "week": "2026-12-28",
       "from": "2026-12-22",
-      "detonations": 13,
+      "detonations": 19,
       "linux": 9,
-      "windows": 4,
+      "windows": 10,
       "families": [
         {
           "name": "Mirai",
           "count": 3
         },
         {
+          "name": "AsyncRAT",
+          "count": 2
+        },
+        {
           "name": "CoinMiner",
+          "count": 2
+        },
+        {
+          "name": "DarkComet",
+          "count": 2
+        },
+        {
+          "name": "MopsStealer",
           "count": 2
         },
         {
@@ -30,11 +42,7 @@
           "count": 1
         },
         {
-          "name": "AsyncRAT",
-          "count": 1
-        },
-        {
-          "name": "MopsStealer",
+          "name": "BlackfishSecurity",
           "count": 1
         },
         {
@@ -46,29 +54,41 @@
           "count": 1
         },
         {
+          "name": "Vidar",
+          "count": 1
+        },
+        {
           "name": "WARDENStealer",
           "count": 1
         }
       ],
       "techniques": [
         {
+          "id": "T1036",
+          "count": 2
+        },
+        {
+          "id": "T1047",
+          "count": 2
+        },
+        {
+          "id": "T1053.005",
+          "count": 2
+        },
+        {
+          "id": "T1518.001",
+          "count": 2
+        },
+        {
           "id": "T1012",
           "count": 1
         },
         {
-          "id": "T1036",
-          "count": 1
-        },
-        {
-          "id": "T1047",
-          "count": 1
-        },
-        {
-          "id": "T1053.005",
-          "count": 1
-        },
-        {
           "id": "T1055",
+          "count": 1
+        },
+        {
+          "id": "T1057",
           "count": 1
         },
         {
@@ -80,7 +100,15 @@
           "count": 1
         },
         {
-          "id": "T1518.001",
+          "id": "T1112",
+          "count": 1
+        },
+        {
+          "id": "T1547.001",
+          "count": 1
+        },
+        {
+          "id": "T1547.004",
           "count": 1
         }
       ],
@@ -91,7 +119,11 @@
         },
         {
           "type": "exe",
-          "count": 4
+          "count": 9
+        },
+        {
+          "type": "js",
+          "count": 1
         }
       ]
     },
