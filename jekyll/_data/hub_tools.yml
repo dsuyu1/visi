@@ -7,6 +7,6 @@
 - { name: n8n, icon: n8n.svg }
 - { name: Semaphore, icon: semaphore.svg }
 - { name: CISO Assistant, icon: ciso-assistant.svg }
-- { name: BookStack, icon: bookstack.svg }
+- { name: VISI Wiki, icon: wiki.svg, monochrome: true }
 - { name: Git & GitHub, icon: github.svg, monochrome: true }
 - { name: Notion, icon: notion.svg, monochrome: true }
