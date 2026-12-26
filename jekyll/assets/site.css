@@ -235,6 +235,15 @@ main:focus { outline: none; }
 .feature-cell { display: flex; flex-direction: column; gap: 16px; padding: 32px; border: 1px solid var(--line); }
 .feature-cell h3 { font-size: 24px; line-height: 1.15; }
 .feature-cell p { font-size: 15px; line-height: 1.5; }
+
+/* /join/: two sign-up paths side by side */
+.join-paths { align-items: stretch; gap: 24px; }
+.join-paths > .feature-cell { scroll-margin-top: 96px; }
+.join-paths .section-head { margin-bottom: 0; }
+.join-paths .btn-row { margin-top: auto; padding-top: 8px; }
+.join-steps { margin: 0; padding-left: 1.4em; font-size: 16px; line-height: 1.55; color: var(--text-2); }
+.join-steps li + li { margin-top: 10px; }
+.join-steps strong { color: #fff; }
 .digest-row { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-top: 32px; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: #fff; text-decoration: none; }
 .digest-title { flex: 1; min-width: 200px; font-size: 18px; }
 .digest-row:hover .arrow-sq { background: var(--accent); }
