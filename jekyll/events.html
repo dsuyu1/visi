@@ -18,7 +18,14 @@ intro: "Bring your questions and ideas to our workshops, student sessions, and c
       {% endif %}
     {% endfor %}
   </div>
-  {% unless has_upcoming %}<p class="empty">No upcoming events scheduled yet.</p>{% endunless %}
+  {% unless has_upcoming %}
+  <p class="empty">No events are scheduled right now. Follow VISI to keep up with us, or write to us if you’d like to speak or host an event.</p>
+  <div class="event-actions">
+    <a class="button small" href="https://www.linkedin.com/company/vaquero-information-security-initiative">Follow on LinkedIn</a>
+    <a class="button small" href="https://www.instagram.com/visiutrgv/">Follow on Instagram</a>
+    <a class="button small ghost" href="/support/?topic=event">Speak or host</a>
+  </div>
+  {% endunless %}
 </section>
 <section class="event-section" aria-labelledby="previous-title">
   <h2 id="previous-title">Previous</h2>
