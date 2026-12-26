@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "IoC digest Dec. 26, 2026",
+    "summary": "Sources reported 15,919 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 26. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 3 of the 25 highlighted indicators are on legitimate services (GitHub).",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-26.pdf",
+    "size_kb": 59,
+    "indicators": 15919,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-26.csv",
+    "csv_kb": 5321,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-26.stix.json",
+    "stix_kb": 11770,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-26.s1-1.csv",
+    "s1_kb": 976,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-26.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-26.s1-2.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-26.s1-3.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-26.s1-4.csv",
+        "kb": 405
+      }
+    ],
+    "exported": 15919,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-25",
     "title": "IoC digest Dec. 25, 2026",
     "summary": "Sources reported 29,177 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 25. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 5 of the 25 highlighted indicators are on legitimate services (GitHub).",
@@ -770,11 +808,6 @@
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-26.pdf",
     "size_kb": 83,
     "indicators": 618,
-    "author": "Damian Villarreal",
-    "csv": "/assets/threat-intel/ioc-digest-2026-11-26.csv",
-    "csv_kb": 137,
-    "stix": "/assets/threat-intel/ioc-digest-2026-11-26.stix.json",
-    "stix_kb": 300,
-    "exported": 476
+    "author": "Damian Villarreal"
   }
 ]
