@@ -7,8 +7,7 @@
 
 - title: VISI Lilac
   description: Test and improve detection rules, explore coverage, and share your findings.
-  # https://images.unsplash.com/photo-1461749280684-dccba630e2f6
-  image: detection.webp
+  photo: lilac
   url: https://detect.visiutrgv.org/auth/login
   action: Open VISI Lilac
 

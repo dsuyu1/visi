@@ -1,0 +1,2 @@
+{%- assign p = site.data.photos[include.name] -%}
+{{ include.lead | default: "Photo" }} by <a href="{{ p.author_url | escape }}?utm_source=visi_research&amp;utm_medium=referral" rel="noopener">{{ p.author | escape }}</a> on <a href="https://unsplash.com/?utm_source=visi_research&amp;utm_medium=referral" rel="noopener">Unsplash</a>
