@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T06:36:55Z",
+  "generated": "2026-12-27T11:40:31Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -5682,7 +5682,13 @@
           "OriginalFilename": "MSRSAAP.EXE"
         }
       },
-      "rules": [],
+      "rules": [
+        {
+          "name": "win_attrib_system_hidden_on_user_writable_path",
+          "title": "Windows Attrib Setting System and Hidden Attributes on a User-Writable Path (DarkComet-Style)",
+          "matches": 4
+        }
+      ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/e62b248d1dab0ee19cc57182864ad1d7bf0e34aef9dc5a3db525dbdbeb91da0d/",
       "screens": {
         "changed": false,
@@ -6636,7 +6642,13 @@
           "OriginalFilename": "fontcache.exe"
         }
       },
-      "rules": [],
+      "rules": [
+        {
+          "name": "win_powershell_hidden_window_script_from_stdin",
+          "title": "Windows PowerShell Started Hidden With Its Script Read From Standard Input",
+          "matches": 5
+        }
+      ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/246359a93a19e01aa6e340a8de4aa7991a92a38b7218824d8c975a28f2cfd211/",
       "screens": {
         "changed": false,
