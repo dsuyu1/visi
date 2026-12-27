@@ -1,7 +1,277 @@
 {
-  "generated": "2026-12-27T11:40:31Z",
+  "generated": "2026-12-27T17:40:31Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "2cb3d631fc860f3269ece6116ee3c078dfa8a749d858cde2be832b799d929027",
+      "md5": "0296d12fd284197a39f022b47481d5a2",
+      "sha1": "660832e64cb30d51a53e9c97e361eb2897c205d3",
+      "file_type": "exe",
+      "size": 7652352,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-27",
+      "runs": 1,
+      "family": "OMPHarvester",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but showed too little to judge: harmless programs show these signs too.",
+        "reasons": [
+          "CAPE's YARA rules matched the file or its memory",
+          "CAPE's own score for the run is high"
+        ]
+      },
+      "malscore": 9,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "registers_vectored_exception_handler",
+          "description": "Registers a vectored exception handler (VEH), possibly to hijack execution flow",
+          "severity": 2
+        },
+        {
+          "name": "pe_section_vsize_rsize_anomaly",
+          "description": "A PE section has a virtual size significantly larger than its raw size, consistent with packed code expanding into virtual memory at runtime",
+          "severity": 2
+        },
+        {
+          "name": "packer_unknown_pe_section_name",
+          "description": "The binary contains an unknown PE section name indicative of packing",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "credential_access_via_windows_credential_history",
+          "description": "Attempts to access Users Windows Credential History File that is used by Microsoft's DPAPI",
+          "severity": 2
+        },
+        {
+          "name": "hardware_id_profiling",
+          "description": "Queries the Volume Serial Number or Physical Hardware ID, possibly for anti-sandbox, <user> profiling or environmental keying",
+          "severity": 3
+        },
+        {
+          "name": "exception_driven_execution",
+          "description": "Registered a Vectored Exception Handler (VEH) and intentionally triggered exceptions or manipulated thread contexts. May be used to hijack the OS error dispatcher to execute a payload or shellcode",
+          "severity": 3
+        },
+        {
+          "name": "infostealer_cookies",
+          "description": "Accesses a browser cookie store, possibly for information gathering",
+          "severity": 3
+        },
+        {
+          "name": "binary_yara",
+          "description": "Binary file triggered YARA rule",
+          "severity": 3
+        },
+        {
+          "name": "infostealer_bitcoin",
+          "description": "Attempts to access Bitcoin/ALTCoin/StableCoin wallets",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [
+          {
+            "sha256": "bd9273bd9b6d8dcdfb5173af108c9db06de1472c60f2e3aa27db1631086cd6b7",
+            "name": "latest.txt",
+            "type": "ASCII text",
+            "size": 45
+          }
+        ],
+        "written": [
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\harvester-out\\latest.txt"
+        ],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\2cb3d631fc860f3269ec.exe\""
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 1,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "49152:lBxpawhg0I7jgzK2NvdFhgMGQmVKE/XKctAF+duq6Obx4wioe0hUPOD3JeaGHKCo:lf8sU0K2oQmzgO5ioThUPE/lQWzdeiE",
+        "imphash": "4e2bd2c481372f7ab13b83b63b424e97",
+        "type": "PE32+ executable (console) x86-64, for MS Windows, 8 sections",
+        "kind": "executable",
+        "entry": "0x89760",
+        "subsystem": "console",
+        "linker": "3.0",
+        "arch": "x86_64",
+        "tlsh": "T16D764A03EC5A19E5C0AED23189A69553BB71BC894B3123D31B90F7342F72BE0AD79794",
+        "compiler": [
+          "Go 1.27.2"
+        ],
+        "libraries": [
+          "kernel32.dll"
+        ],
+        "overlay": 0,
+        "sections_total": 8,
+        "imports_total": 48,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 3538432,
+            "virtual_size": 3538001,
+            "entropy": 6.21,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 3554816,
+            "virtual_size": 3554328,
+            "entropy": 5.7,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 413184,
+            "virtual_size": 34330064,
+            "entropy": 5.86,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 75264,
+            "virtual_size": 74844,
+            "entropy": 5.63,
+            "flags": "r"
+          },
+          {
+            "name": ".xdata",
+            "size": 512,
+            "virtual_size": 180,
+            "entropy": 1.79,
+            "flags": "r"
+          },
+          {
+            "name": ".idata",
+            "size": 1536,
+            "virtual_size": 1404,
+            "entropy": 4.21,
+            "flags": "rw"
+          },
+          {
+            "name": ".reloc",
+            "size": 66560,
+            "virtual_size": 66372,
+            "entropy": 5.46,
+            "flags": "r"
+          },
+          {
+            "name": ".symtab",
+            "size": 512,
+            "virtual_size": 4,
+            "entropy": 0.02,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "kernel32.dll",
+            "count": 48,
+            "names": [
+              "WriteFile",
+              "WriteConsoleW",
+              "WerSetFlags",
+              "WerGetFlags",
+              "WaitForMultipleObjects",
+              "WaitForSingleObject",
+              "VirtualQuery",
+              "VirtualFree",
+              "VirtualAlloc",
+              "TlsAlloc",
+              "SwitchToThread",
+              "SuspendThread",
+              "SetWaitableTimer",
+              "SetProcessPriorityBoost",
+              "SetEvent",
+              "SetErrorMode",
+              "SetConsoleCtrlHandler",
+              "RtlVirtualUnwind",
+              "RtlLookupFunctionEntry",
+              "ResumeThread",
+              "RaiseFailFastException",
+              "QueryPerformanceCounter",
+              "PostQueuedCompletionStatus",
+              "LoadLibraryExW",
+              "SetThreadContext",
+              "GetThreadContext",
+              "GetSystemInfo",
+              "GetSystemDirectoryA",
+              "GetStdHandle",
+              "GetQueuedCompletionStatusEx",
+              "GetProcessAffinityMask",
+              "GetProcAddress",
+              "GetErrorMode",
+              "GetEnvironmentStringsW",
+              "GetCurrentThreadId",
+              "GetConsoleMode",
+              "FreeEnvironmentStringsW",
+              "ExitProcess",
+              "DuplicateHandle",
+              "CreateWaitableTimerExW",
+              "CreateThread",
+              "CreateIoCompletionPort",
+              "CreateEventA",
+              "CloseHandle",
+              "AddVectoredExceptionHandler",
+              "AddVectoredContinueHandler",
+              "GetProcAddress",
+              "LoadLibraryExW"
+            ]
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/2cb3d631fc860f3269ece6116ee3c078dfa8a749d858cde2be832b799d929027/",
+      "screens": {
+        "changed": true,
+        "list": [
+          {
+            "file": "2cb3d631fc860f3269ece6116ee3c078dfa8a749d858cde2be832b799d929027-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "e3bb42310b6c26521285c5358028d0797cb3b1a9b75a76ab813998e1d0bc56d0"
+          },
+          {
+            "file": "2cb3d631fc860f3269ece6116ee3c078dfa8a749d858cde2be832b799d929027-2.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "a5a861ad215e1345f1d3fe68d996027313f1646558295a1ca5f66b4cbef460da"
+          }
+        ]
+      }
+    },
     {
       "sha256": "39e1d2a7ecccef691f0220393e2e93ede8dd981224f01d88dc69756e165f3a44",
       "md5": "faefe0723cadd839aee80be7c9c899e7",
@@ -8192,6 +8462,7 @@
     {
       "basis": "code",
       "samples": [
+        "2cb3d631fc860f3269ece6116ee3c078dfa8a749d858cde2be832b799d929027",
         "2e44cd37557321d7a03eae26b4c8f124c458c1771bb3c427774276d272ac6718",
         "5abaed14164005d872896de534a03d18aaae46445c932d657a4cda26da113150",
         "e1711d12aadbf99d88134cbc9dcb9c9bb994fb201fc72e4ef48ee9c033b199f7"
@@ -8199,6 +8470,7 @@
       "families": [
         "AdaptixC2",
         "Mirai",
+        "OMPHarvester",
         "Remus"
       ],
       "shared": [

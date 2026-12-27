@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-27T06:36:52Z",
+  "generated": "2026-12-27T17:40:28Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 43,
-    "families": 18
+    "detonations": 44,
+    "families": 19
   },
   "weeks": [
     {
       "week": "2026-12-28",
       "from": "2026-12-22",
-      "detonations": 28,
+      "detonations": 29,
       "linux": 9,
-      "windows": 19,
+      "windows": 20,
       "families": [
         {
           "name": "Mirai",
@@ -70,7 +70,7 @@
           "count": 1
         },
         {
-          "name": "Phorpiex",
+          "name": "OMPHarvester",
           "count": 1
         }
       ],
@@ -131,7 +131,7 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 18
+          "count": 19
         },
         {
           "type": "elf",
