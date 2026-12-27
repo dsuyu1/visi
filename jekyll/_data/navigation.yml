@@ -19,6 +19,10 @@
       url: /newsletter/
       icon: email
       text: The day's top security stories by email, every morning.
+    - label: VISI Wiki
+      url: https://wiki.visiutrgv.org/
+      icon: book
+      text: How VISI's services work, workshops and reference pages.
 - label: Research
   url: /research/
 - label: Partners
