@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "IoC digest Dec. 27, 2026",
+    "summary": "Sources reported 6,749 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 27. DEVPOPPER, artex and polinrider were the most common feed tags.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-27.pdf",
+    "size_kb": 60,
+    "indicators": 6749,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-27.csv",
+    "csv_kb": 2126,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-27.stix.json",
+    "stix_kb": 4805,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-27.s1-1.csv",
+    "s1_kb": 977,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-27.s1-1.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-27.s1-2.csv",
+        "kb": 346
+      }
+    ],
+    "exported": 6749,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-26",
     "title": "IoC digest Dec. 26, 2026",
     "summary": "Sources reported 15,919 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 26. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 3 of the 25 highlighted indicators are on legitimate services (GitHub).",
@@ -794,12 +824,7 @@
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-27.pdf",
     "size_kb": 62,
     "indicators": 679,
-    "author": "Damian Villarreal",
-    "csv": "/assets/threat-intel/ioc-digest-2026-11-27.csv",
-    "csv_kb": 199,
-    "stix": "/assets/threat-intel/ioc-digest-2026-11-27.stix.json",
-    "stix_kb": 432,
-    "exported": 678
+    "author": "Damian Villarreal"
   },
   {
     "date": "2026-11-26",
