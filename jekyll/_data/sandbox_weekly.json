@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-26T18:40:02Z",
+  "generated": "2026-12-27T05:14:41Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 35,
+    "detonations": 40,
     "families": 15
   },
   "weeks": [
     {
       "week": "2026-12-28",
       "from": "2026-12-22",
-      "detonations": 20,
+      "detonations": 25,
       "linux": 9,
-      "windows": 11,
+      "windows": 16,
       "families": [
         {
           "name": "Mirai",
@@ -38,7 +38,15 @@
           "count": 2
         },
         {
+          "name": "NemesIISAutohunt",
+          "count": 2
+        },
+        {
           "name": "Vidar",
+          "count": 2
+        },
+        {
+          "name": "WARDENStealer",
           "count": 2
         },
         {
@@ -50,25 +58,37 @@
           "count": 1
         },
         {
-          "name": "NemesIISAutohunt",
+          "name": "CobaltStrike",
+          "count": 1
+        },
+        {
+          "name": "CobaltStrikeBeacon",
+          "count": 1
+        },
+        {
+          "name": "Remus",
           "count": 1
         },
         {
           "name": "VShell",
           "count": 1
-        },
-        {
-          "name": "WARDENStealer",
-          "count": 1
         }
       ],
       "techniques": [
         {
-          "id": "T1036",
-          "count": 2
+          "id": "T1012",
+          "count": 3
         },
         {
           "id": "T1047",
+          "count": 3
+        },
+        {
+          "id": "T1082",
+          "count": 3
+        },
+        {
+          "id": "T1036",
           "count": 2
         },
         {
@@ -76,28 +96,20 @@
           "count": 2
         },
         {
+          "id": "T1055",
+          "count": 2
+        },
+        {
           "id": "T1057",
+          "count": 2
+        },
+        {
+          "id": "T1106",
           "count": 2
         },
         {
           "id": "T1518.001",
           "count": 2
-        },
-        {
-          "id": "T1012",
-          "count": 1
-        },
-        {
-          "id": "T1055",
-          "count": 1
-        },
-        {
-          "id": "T1082",
-          "count": 1
-        },
-        {
-          "id": "T1106",
-          "count": 1
         },
         {
           "id": "T1112",
@@ -115,7 +127,7 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 10
+          "count": 15
         },
         {
           "type": "elf",
