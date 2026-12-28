@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Weekly threat report, Dec. 22 to 28, 2026",
+    "summary": "Sources reported 100,475 indicators with a VISI score of 55 or more in the seven days ending at 7:00 a.m. Central on Dec. 28, up 70% from the week before. Each counts once: 29 appeared on more than one day and keep their highest score. DEVPOPPER, polinrider and TxDataHiding were the most common malware families. CISA added 6 vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting ServiceNow AI Platform, Six Apart Movable Type, Quantum CatDV and Apple iOS and iPadOS. Coruna was the malware most named in the week's threat reports.",
+    "pdf": "/assets/threat-intel/weekly-2026-12-28.pdf",
+    "size_kb": 97,
+    "zip": "/assets/threat-intel/weekly-2026-12-28-iocs.zip",
+    "zip_kb": 15412,
+    "indicators": 100475,
+    "files": [
+      "CSV",
+      "STIX 2.1",
+      "SentinelOne"
+    ],
+    "score_version": "2",
+    "selection": "visi55"
+  },
+  {
     "date": "2026-12-21",
     "title": "Weekly threat report, Dec. 15 to 21, 2026",
     "summary": "Sources reported 59,230 indicators with a VISI score of 55 or more in the seven days ending at 7:00 a.m. Central on Dec. 21, down 7% from the week before. Each counts once: 15 appeared on more than one day and keep their highest score. DEVPOPPER, TxDataHiding and polinrider were the most common malware families. CISA added 37 vulnerabilities to its Known Exploited Vulnerabilities catalog, affecting ADOdb, SAP NetWeaver AS ABAP and ABAP Platform, Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software, Mitel MiCollab and MiVoice and others. Cobalt Strike - S0154 was the malware most named in the week's threat reports.",
