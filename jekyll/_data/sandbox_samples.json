@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T17:40:31Z",
+  "generated": "2026-12-28T00:40:14Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -7459,7 +7459,13 @@
           "OriginalFilename": "Stub.exe"
         }
       },
-      "rules": [],
+      "rules": [
+        {
+          "name": "win_asyncrat_style_logon_task_or_temp_batch_relaunch",
+          "title": "Windows AsyncRAT-Style Logon Scheduled Task to a User Folder or Temp Batch Relaunch",
+          "matches": 3
+        }
+      ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/c48104caf420b760048570b9d525b5ab2fb07c00c7c7bd83c6fca527004f94af/",
       "screens": {
         "changed": false,
