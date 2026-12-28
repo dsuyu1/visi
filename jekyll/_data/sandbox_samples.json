@@ -1,7 +1,432 @@
 {
-  "generated": "2026-12-28T06:40:15Z",
+  "generated": "2026-12-28T12:40:15Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "b6d48c125cbc7e307594d69991faeb8b8be83bf3c1ad47fe882fa6a55bee2850",
+      "md5": "33beb19487e83438c3eca1b03de3f41c",
+      "sha1": "ec7cc8f5e5a5da70909bdcab878dc396b27f4771",
+      "file_type": "exe",
+      "size": 3279200,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-28",
+      "runs": 1,
+      "family": "QuasarRAT",
+      "verdict": "malicious",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "CAPE took the QuasarRAT configuration out of the program while it ran",
+          "It ran code that exists only in memory (CAPE, 9 signatures)",
+          "CAPE's rules recognise the file or its memory as QuasarRAT",
+          "It set a program to start again by itself",
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 3 signatures)",
+          "CAPE's own score for the run is high",
+          "The file is signed with a certificate its author made (CAPE)",
+          "The file is packed, which hides its code"
+        ]
+      },
+      "malscore": 10,
+      "attack": [
+        "T1053.005",
+        "T1070"
+      ],
+      "signatures": [
+        {
+          "name": "antivm_checks_available_memory",
+          "description": "Checks available memory",
+          "severity": 1
+        },
+        {
+          "name": "queries_computer_name",
+          "description": "Queries computer hostname",
+          "severity": 1
+        },
+        {
+          "name": "queries_user_name",
+          "description": "Queries the username",
+          "severity": 1
+        },
+        {
+          "name": "queries_keyboard_layout",
+          "description": "Queries the keyboard layout",
+          "severity": 1
+        },
+        {
+          "name": "queries_locale_api",
+          "description": "Queries the computer locale (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "overlay",
+          "description": "Sample contains Overlay data",
+          "severity": 1
+        },
+        {
+          "name": "static_authenticode",
+          "description": "Presents an Authenticode digital signature",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "stealth_timeout",
+          "description": "Possible date expiration check, exits too soon after checking local time",
+          "severity": 1
+        },
+        {
+          "name": "language_check_registry",
+          "description": "Checks system language via registry key (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "privilege_elevation_check",
+          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
+          "severity": 2
+        },
+        {
+          "name": "query_fips_reconnaissance",
+          "description": "Queried the FIPS cryptography policy, can be used to adapt C2 network encryption or by legitimate encryption software",
+          "severity": 2
+        },
+        {
+          "name": "encrypted_ioc",
+          "description": "At least one IP Address, Domain, or File Name was found in a crypto call",
+          "severity": 2
+        },
+        {
+          "name": "registers_vectored_exception_handler",
+          "description": "Registers a vectored exception handler (VEH), possibly to hijack execution flow",
+          "severity": 2
+        },
+        {
+          "name": "allocated_memory_protection_noaccess",
+          "description": "Allocated memory and changed its protection to PAGE_NOACCESS, may be used to hide payloads from memory scanners or to trigger an access violation for exception-driven execution",
+          "severity": 2
+        },
+        {
+          "name": "creates_suspended_process",
+          "description": "Creates a process in a suspended state, likely for injection",
+          "severity": 2
+        },
+        {
+          "name": "resumethread_remote_process",
+          "description": "Resumed a thread in another process",
+          "severity": 2
+        },
+        {
+          "name": "stealth_window",
+          "description": "A process created a hidden window",
+          "severity": 2
+        },
+        {
+          "name": "terminates_remote_process",
+          "description": "Terminates another process",
+          "severity": 2
+        },
+        {
+          "name": "packer_entropy",
+          "description": "The binary likely contains encrypted or compressed data",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "contains_pe_overlay",
+          "description": "The PE file contains an overlay",
+          "severity": 2
+        },
+        {
+          "name": "dropper",
+          "description": "Drops a binary and executes it",
+          "severity": 2
+        },
+        {
+          "name": "injection_rwx",
+          "description": "Creates RWX memory",
+          "severity": 2
+        },
+        {
+          "name": "uses_windows_utilities",
+          "description": "Uses Windows utilities for basic functionality",
+          "severity": 2
+        },
+        {
+          "name": "uses_windows_utilities_to_create_scheduled_task",
+          "description": "Uses Windows utilities to create a scheduled task",
+          "severity": 2
+        },
+        {
+          "name": "antisandbox_unhook",
+          "description": "Tries to unhook or modify Windows functions monitored by CAPE",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_privilege_escalation",
+          "description": "Enabled sensitive privileges (e.g. SeDebugPrivilege, SeTcbPrivilege) via token [redacted] from dynamically allocated (unbacked) memory, indicative of shellcode preparing for privileged operations",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_process_mitigation_alteration",
+          "description": "Manipulated process mitigation policies (CFG/DEP) from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_api_resolution",
+          "description": "Manually resolves API addresses from dynamically allocated (unbacked) memory, indicative of shellcode or an unpacker",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_library_load",
+          "description": "Loads a new DLL where the caller address originates from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_memory_protection_alteration",
+          "description": "Altered memory protections from dynamically allocated (unbacked) memory, indicative of self-modifying shellcode or memory patching",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_mutex_creation",
+          "description": "Created or queried a mutex from dynamically allocated (unbacked) memory, indicative of a fileless payload checking or creating an infection marker",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_process_creation",
+          "description": "Attempted to spawn a new child process from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_crypto_operations",
+          "description": "Invoked native Windows cryptographic APIs from dynamically allocated (unbacked) memory, possible encryption/decryption of payloads, c2, files or data",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_token_manipulation",
+          "description": "Attempted to open, duplicate, or impersonate an access token [redacted] dynamically allocated (unbacked) memory, indicative of credential theft or lateral movement",
+          "severity": 3
+        },
+        {
+          "name": "persistence_autorun_tasks",
+          "description": "Installs itself for autorun at Windows startup",
+          "severity": 3
+        },
+        {
+          "name": "binary_yara",
+          "description": "Binary file triggered YARA rule",
+          "severity": 3
+        },
+        {
+          "name": "pe_cert_self_signed",
+          "description": "PE is signed with a self-signed certificate (no trusted CA chain)",
+          "severity": 3
+        },
+        {
+          "name": "procmem_yara",
+          "description": "Yara detections observed in process dumps, payloads or dropped files",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [
+          {
+            "sha256": "a0b5ee98bfb8f814b0b600f9dbac07d9bf8b34f3b5a8452f5cb86fad3697d289",
+            "name": "BraveSetup.exe",
+            "type": "PE32 executable (GUI) Intel 80386 Mono/.Net assembly, for MS Windows",
+            "size": 3265536
+          }
+        ],
+        "written": [
+          "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\BraveSetup.exe",
+          "C:\\Users\\<user>\\AppData\\Roaming\\SubDir\\BraveUpdate.exe",
+          "C:\\Windows\\System32\\Tasks\\BraveUpdate"
+        ],
+        "deleted": [
+          "C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\BraveSetup.exe:Zone.Identifier",
+          "C:\\Windows\\Tasks\\BraveUpdate.job"
+        ]
+      },
+      "registry_written": [],
+      "mutexes": [
+        "Local\\026b38e3-edef-468f-a58b-2dc188312f21"
+      ],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\b6d48c125cbc7e307594.exe\"",
+        "\"C:\\Users\\<user>\\AppData\\Local\\BraveSoftware\\BraveSetup.exe\"",
+        "\"schtasks\" /create /tn \"BraveUpdate\" /sc ONLOGON /tr \"C:\\Users\\<user>\\AppData\\Roaming\\SubDir\\BraveUpdate.exe\" /rl HIGHEST /f"
+      ],
+      "totals": {
+        "processes": 3,
+        "written": 3,
+        "deleted": 2,
+        "registry_written": 0,
+        "mutexes": 1
+      },
+      "background": {
+        "processes": {
+          "count": 2,
+          "list": [
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p -s Schedule",
+            "taskhostw.exe"
+          ]
+        },
+        "mutexes": {
+          "count": 4,
+          "list": [
+            "Local\\SM0:5176:168:WilStaging_02",
+            "Local\\SM0:1492:304:WilStaging_02",
+            "Local\\SM0:8036:304:WilStaging_02",
+            "Local\\SM0:4652:304:WilStaging_02"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "ssdeep": "49152:iRZQetJ5Y/RrtrbjblUkEf4+w6Vr1jPNIDe5IfIVzp7g1gx0WpA4L6Obk1F22itU:ijnyRrt/7EAxG1jLS06gH1LtbCiKHPV",
+        "imphash": "0bf194f057401ff2eb8fc7b9fddb6446",
+        "type": "PE32 executable (GUI) Intel 80386 (stripped to external PDB), for MS Windows, 6 sections",
+        "kind": "executable",
+        "entry": "0x1184",
+        "compiled": "2026-11-15T01:46:45Z",
+        "subsystem": "graphical",
+        "linker": "2.47",
+        "arch": "x86",
+        "tlsh": "T1A1E5334C33F9AA1ED88B657C29B9C60F4F98088A5C55D74CC8ECA83155D732638B8DB6",
+        "compiler": [
+          "MinGW (GNU linker 2.47)"
+        ],
+        "libraries": [
+          "ADVAPI32.dll",
+          "KERNEL32.dll",
+          "SHELL32.dll",
+          "USER32.dll"
+        ],
+        "overlay": 1376,
+        "sections_total": 6,
+        "imports_total": 7,
+        "signed": true,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 3072,
+            "virtual_size": 2928,
+            "entropy": 5.86,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 1024,
+            "virtual_size": 696,
+            "entropy": 4.06,
+            "flags": "r"
+          },
+          {
+            "name": ".bss",
+            "size": 0,
+            "virtual_size": 104,
+            "entropy": 0,
+            "flags": "rw"
+          },
+          {
+            "name": ".idata",
+            "size": 512,
+            "virtual_size": 392,
+            "entropy": 3.25,
+            "flags": "r"
+          },
+          {
+            "name": ".rsrc",
+            "size": 3271680,
+            "virtual_size": 3271512,
+            "entropy": 8,
+            "flags": "r"
+          },
+          {
+            "name": ".reloc",
+            "size": 512,
+            "virtual_size": 284,
+            "entropy": 4.14,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "ADVAPI32.dll",
+            "count": 1,
+            "names": [
+              "RegOpenKeyExA"
+            ]
+          },
+          {
+            "library": "KERNEL32.dll",
+            "count": 3,
+            "names": [
+              "GetLastError",
+              "GetModuleHandleA",
+              "VirtualProtect"
+            ]
+          },
+          {
+            "library": "SHELL32.dll",
+            "count": 1,
+            "names": [
+              "SHGetFolderPathA"
+            ]
+          },
+          {
+            "library": "USER32.dll",
+            "count": 2,
+            "names": [
+              "GetCursorPos",
+              "MessageBoxA"
+            ]
+          }
+        ],
+        "version_info": {
+          "CompanyName": "FiveM External",
+          "FileVersion": "1.86.142.0",
+          "ProductName": "FiveM External",
+          "InternalName": "fivem_external",
+          "LegalCopyright": "Copyright 2026 FiveM External",
+          "FileDescription": "FiveM External - Private",
+          "OriginalFilename": "BraveBrowserSetup-BRV010.exe"
+        }
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/b6d48c125cbc7e307594d69991faeb8b8be83bf3c1ad47fe882fa6a55bee2850/",
+      "screens": {
+        "changed": true,
+        "list": [
+          {
+            "file": "b6d48c125cbc7e307594d69991faeb8b8be83bf3c1ad47fe882fa6a55bee2850-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c8c0dc083778d532f576a097d8656a24dd570e19ee0a1368a3e455fecd89a11d"
+          }
+        ]
+      }
+    },
     {
       "sha256": "2e7371ac46e29730ed2739b041c619ea86d41a7b5032259a02f9fc8ac397988a",
       "md5": "d58ce3bc7ea80069fbaa79b4db1e77db",
@@ -12057,6 +12482,20 @@
       "shared": [
         "identical program code",
         "the same import hash"
+      ]
+    },
+    {
+      "basis": "code",
+      "samples": [
+        "b6d48c125cbc7e307594d69991faeb8b8be83bf3c1ad47fe882fa6a55bee2850",
+        "e036bd674f7d58645fc68097bad2bebb1f7ec91630003e0a0ce301e3684844ef"
+      ],
+      "families": [
+        "QuasarRAT",
+        "njrat"
+      ],
+      "shared": [
+        "identical program code"
       ]
     }
   ],
