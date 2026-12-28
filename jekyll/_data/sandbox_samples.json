@@ -1,7 +1,475 @@
 {
-  "generated": "2026-12-28T12:40:15Z",
+  "generated": "2026-12-28T18:40:30Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "5aa090e7a0e0da3356e5c136fd9bfb0065478c01d5e3115aed70832822186692",
+      "md5": "7f5a1d64f24f5c2e44d256ed8f62e6ab",
+      "sha1": "e7c1a43940af61ec711f78c67ffdfd8aba77ddc6",
+      "file_type": "exe",
+      "size": 4352876,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-28",
+      "runs": 1,
+      "family": "OMPLocker",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but did next to nothing, so there was too little to judge.",
+        "reasons": []
+      },
+      "malscore": 1.9,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "overlay",
+          "description": "Sample contains Overlay data",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "stealth_timeout",
+          "description": "Possible date expiration check, exits too soon after checking local time",
+          "severity": 1
+        },
+        {
+          "name": "antianalysis_tls_section",
+          "description": "Contains .tls (Thread Local Storage) section",
+          "severity": 2
+        },
+        {
+          "name": "pe_tls_callbacks",
+          "description": "The PE file contains TLS callbacks which execute before the entry point and before debugger attachment, commonly used by packers for anti-analysis or pre-EP decryption",
+          "severity": 2
+        },
+        {
+          "name": "packer_unknown_pe_section_name",
+          "description": "The binary contains an unknown PE section name indicative of packing",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "contains_pe_overlay",
+          "description": "The PE file contains an overlay",
+          "severity": 2
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\5aa090e7a0e0da3356e5.exe\""
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "98304:EdxvEzuyeIo8HpXikmloLYRvJ0Vak3UpezhlV+w6:b/4k3cR2Vak3Upezi",
+        "imphash": "5b7abc1a8d8451c92c202cbfa6579a31",
+        "type": "PE32+ executable (console) x86-64, for MS Windows, 19 sections",
+        "kind": "executable",
+        "entry": "0x1410",
+        "compiled": "2026-11-14T10:15:35Z",
+        "subsystem": "console",
+        "linker": "2.41",
+        "arch": "x86_64",
+        "tlsh": "T110165B67B19668DDC91AD238C66B93333634FC500772BF7B1664AB342E22ED01F5A718",
+        "compiler": [
+          "MinGW (GNU linker 2.41)"
+        ],
+        "libraries": [
+          "ADVAPI32.dll",
+          "bcrypt.dll",
+          "CRYPT32.dll",
+          "KERNEL32.dll",
+          "msvcrt.dll",
+          "SHELL32.dll",
+          "USER32.dll",
+          "WS2_32.dll"
+        ],
+        "overlay": 799596,
+        "sections_total": 19,
+        "imports_total": 257,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 2210304,
+            "virtual_size": 2210248,
+            "entropy": 6.33,
+            "flags": "rx"
+          },
+          {
+            "name": ".data",
+            "size": 9216,
+            "virtual_size": 9184,
+            "entropy": 2.74,
+            "flags": "rw"
+          },
+          {
+            "name": ".rdata",
+            "size": 748544,
+            "virtual_size": 748224,
+            "entropy": 5.15,
+            "flags": "r"
+          },
+          {
+            "name": ".pdata",
+            "size": 111104,
+            "virtual_size": 111012,
+            "entropy": 6.19,
+            "flags": "r"
+          },
+          {
+            "name": ".xdata",
+            "size": 95744,
+            "virtual_size": 95504,
+            "entropy": 4.21,
+            "flags": "r"
+          },
+          {
+            "name": ".bss",
+            "size": 0,
+            "virtual_size": 174816,
+            "entropy": 0,
+            "flags": "rw"
+          },
+          {
+            "name": ".idata",
+            "size": 9728,
+            "virtual_size": 9532,
+            "entropy": 4.54,
+            "flags": "rw"
+          },
+          {
+            "name": ".CRT",
+            "size": 512,
+            "virtual_size": 96,
+            "entropy": 0.32,
+            "flags": "rw"
+          },
+          {
+            "name": ".tls",
+            "size": 512,
+            "virtual_size": 16,
+            "entropy": 0,
+            "flags": "rw"
+          },
+          {
+            "name": ".reloc",
+            "size": 34816,
+            "virtual_size": 34448,
+            "entropy": 5.44,
+            "flags": "r"
+          },
+          {
+            "name": "/4",
+            "size": 3072,
+            "virtual_size": 2912,
+            "entropy": 2,
+            "flags": "r"
+          },
+          {
+            "name": "/19",
+            "size": 139776,
+            "virtual_size": 139725,
+            "entropy": 5.85,
+            "flags": "r"
+          },
+          {
+            "name": "/31",
+            "size": 23552,
+            "virtual_size": 23426,
+            "entropy": 4.82,
+            "flags": "r"
+          },
+          {
+            "name": "/45",
+            "size": 59392,
+            "virtual_size": 59050,
+            "entropy": 5.05,
+            "flags": "r"
+          },
+          {
+            "name": "/57",
+            "size": 10240,
+            "virtual_size": 9768,
+            "entropy": 4.81,
+            "flags": "r"
+          },
+          {
+            "name": "/70",
+            "size": 1536,
+            "virtual_size": 1026,
+            "entropy": 3.9,
+            "flags": "r"
+          },
+          {
+            "name": "/81",
+            "size": 16384,
+            "virtual_size": 15994,
+            "entropy": 4.83,
+            "flags": "r"
+          },
+          {
+            "name": "/97",
+            "size": 74240,
+            "virtual_size": 73824,
+            "entropy": 5.93,
+            "flags": "r"
+          },
+          {
+            "name": "/113",
+            "size": 3072,
+            "virtual_size": 2629,
+            "entropy": 5.73,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "ADVAPI32.dll",
+            "count": 19,
+            "names": [
+              "AdjustTokenPrivileges",
+              "CryptAcquireContextW",
+              "CryptCreateHash",
+              "CryptDecrypt",
+              "CryptDestroyHash",
+              "CryptDestroyKey",
+              "CryptEnumProvidersW",
+              "CryptExportKey",
+              "CryptGenRandom",
+              "CryptGetProvParam",
+              "CryptGetUserKey",
+              "CryptReleaseContext",
+              "CryptSetHashParam",
+              "CryptSignHashW",
+              "DeregisterEventSource",
+              "LookupPrivilegeValueW",
+              "OpenProcessToken",
+              "RegisterEventSourceW",
+              "ReportEventW"
+            ]
+          },
+          {
+            "library": "bcrypt.dll",
+            "count": 1,
+            "names": [
+              "BCryptGenRandom"
+            ]
+          },
+          {
+            "library": "CRYPT32.dll",
+            "count": 7,
+            "names": [
+              "CertCloseStore",
+              "CertDuplicateCertificateContext",
+              "CertEnumCertificatesInStore",
+              "CertFindCertificateInStore",
+              "CertFreeCertificateContext",
+              "CertGetCertificateContextProperty",
+              "CertOpenStore"
+            ]
+          },
+          {
+            "library": "KERNEL32.dll",
+            "count": 100,
+            "names": [
+              "AcquireSRWLockExclusive",
+              "AcquireSRWLockShared",
+              "CloseHandle",
+              "CompareFileTime",
+              "ConvertFiberToThread",
+              "ConvertThreadToFiberEx",
+              "CreateDirectoryW",
+              "CreateEventW",
+              "CreateFiberEx",
+              "CreateFileW",
+              "CreateMutexW",
+              "CreateProcessW",
+              "CreateThread",
+              "DeleteCriticalSection",
+              "DeleteFiber",
+              "DeleteFileW",
+              "DeviceIoControl",
+              "EnterCriticalSection",
+              "FindClose",
+              "FindFirstFileW",
+              "FindNextFileW",
+              "FlushFileBuffers",
+              "FormatMessageW",
+              "FreeLibrary",
+              "GetACP",
+              "GetActiveProcessorCount",
+              "GetCommandLineW",
+              "GetComputerNameA",
+              "GetConsoleMode",
+              "GetCurrentProcess",
+              "GetCurrentProcessId",
+              "GetCurrentThread",
+              "GetCurrentThreadId",
+              "GetEnvironmentVariableW",
+              "GetExitCodeProcess",
+              "GetFileAttributesW",
+              "GetFileInformationByHandleEx",
+              "GetFileSizeEx",
+              "GetFileType",
+              "GetFinalPathNameByHandleW",
+              "GetFullPathNameW",
+              "GetLastError",
+              "GetModuleFileNameW",
+              "GetModuleHandleExW",
+              "GetModuleHandleW",
+              "GetOverlappedResult",
+              "GetProcAddress",
+              "GetStdHandle",
+              "GetSystemDirectoryA",
+              "GetSystemDirectoryW",
+              "GetSystemInfo",
+              "GetSystemTimeAsFileTime",
+              "GetTickCount64",
+              "GetVersion",
+              "GetWindowsDirectoryW",
+              "InitializeCriticalSection",
+              "InitializeSRWLock",
+              "IsDBCSLeadByteEx",
+              "LeaveCriticalSection",
+              "LoadLibraryA",
+              "LoadLibraryW",
+              "LocalFree",
+              "MoveFileExW",
+              "MultiByteToWideChar",
+              "QueryPerformanceCounter",
+              "ReadConsoleA",
+              "ReadConsoleW",
+              "ReadFile",
+              "ReleaseMutex",
+              "ReleaseSRWLockExclusive",
+              "ReleaseSRWLockShared",
+              "RemoveDirectoryW",
+              "ResetEvent",
+              "SetConsoleCtrlHandler",
+              "SetConsoleMode",
+              "SetEndOfFile",
+              "SetEvent",
+              "SetFileAttributesW",
+              "SetFilePointerEx",
+              "SetFileTime",
+              "SetLastError",
+              "SetThreadPriority",
+              "SetUnhandledExceptionFilter",
+              "Sleep",
+              "SwitchToFiber",
+              "TerminateProcess",
+              "TlsAlloc",
+              "TlsFree",
+              "TlsGetValue",
+              "TlsSetValue",
+              "VirtualAlloc",
+              "VirtualFree",
+              "VirtualLock",
+              "VirtualProtect",
+              "VirtualQuery",
+              "WaitForMultipleObjects",
+              "WaitForSingleObject",
+              "WideCharToMultiByte",
+              "WriteConsoleW",
+              "WriteFile"
+            ]
+          },
+          {
+            "library": "msvcrt.dll",
+            "count": 99,
+            "names": [
+              "__C_specific_handler",
+              "___lc_codepage_func",
+              "___mb_cur_max_func",
+              "__getmainargs",
+              "__initenv",
+              "__iob_func",
+              "__set_app_type",
+              "__setusermatherr",
+              "_amsg_exit",
+              "_beginthreadex",
+              "_cexit",
+              "_chsize",
+              "_close",
+              "_commit",
+              "_commode",
+              "_errno",
+              "_exit",
+              "_fileno",
+              "_fmode",
+              "_fstat64",
+              "_get_osfhandle",
+              "_gmtime64",
+              "_initterm"
+            ]
+          },
+          {
+            "library": "SHELL32.dll",
+            "count": 1,
+            "names": []
+          },
+          {
+            "library": "USER32.dll",
+            "count": 3,
+            "names": []
+          },
+          {
+            "library": "WS2_32.dll",
+            "count": 27,
+            "names": []
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/5aa090e7a0e0da3356e5c136fd9bfb0065478c01d5e3115aed70832822186692/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "5aa090e7a0e0da3356e5c136fd9bfb0065478c01d5e3115aed70832822186692-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
     {
       "sha256": "b6d48c125cbc7e307594d69991faeb8b8be83bf3c1ad47fe882fa6a55bee2850",
       "md5": "33beb19487e83438c3eca1b03de3f41c",
@@ -1326,7 +1794,13 @@
           }
         ]
       },
-      "rules": [],
+      "rules": [
+        {
+          "name": "win_cmd_ver_spawned_by_user_writable_folder_program",
+          "title": "Windows Command Shell Version Check Started by a Program in a User-Writable Folder",
+          "matches": 1
+        }
+      ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/2e7371ac46e29730ed2739b041c619ea86d41a7b5032259a02f9fc8ac397988a/",
       "screens": {
         "changed": true,
