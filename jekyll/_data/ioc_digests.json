@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "IoC digest Dec. 28, 2026",
+    "summary": "Sources reported 10,764 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 28. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 6 of the 25 highlighted indicators are on legitimate services (GitHub). Today's threat reports named BLINDINGCAN - S0520, ChatSDK and ChromElevator and 7 more, each in one report.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-28.pdf",
+    "size_kb": 418,
+    "indicators": 10764,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-28.csv",
+    "csv_kb": 3580,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-28.stix.json",
+    "stix_kb": 7910,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-28.s1-1.csv",
+    "s1_kb": 976,
+    "s1_parts": [
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-28.s1-1.csv",
+        "kb": 976
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-28.s1-2.csv",
+        "kb": 977
+      },
+      {
+        "url": "/assets/threat-intel/ioc-digest-2026-12-28.s1-3.csv",
+        "kb": 284
+      }
+    ],
+    "exported": 10764,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-27",
     "title": "IoC digest Dec. 27, 2026",
     "summary": "Sources reported 6,749 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 27. DEVPOPPER, artex and polinrider were the most common feed tags.",
@@ -807,15 +841,7 @@
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-28.pdf",
     "size_kb": 61,
     "indicators": 767,
-    "author": "Damian Villarreal",
-    "csv": "/assets/threat-intel/ioc-digest-2026-11-28.csv",
-    "csv_kb": 639,
-    "stix": "/assets/threat-intel/ioc-digest-2026-11-28.stix.json",
-    "stix_kb": 1531,
-    "exported": 2488,
-    "s1": "/assets/threat-intel/ioc-digest-2026-11-28.s1.csv",
-    "s1_kb": 416,
-    "score": "visi"
+    "author": "Damian Villarreal"
   },
   {
     "date": "2026-11-27",
