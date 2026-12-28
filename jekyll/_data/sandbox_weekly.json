@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-27T17:40:28Z",
+  "generated": "2026-12-28T06:40:11Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 44,
-    "families": 19
+    "detonations": 51,
+    "families": 25
   },
   "weeks": [
     {
       "week": "2026-12-28",
       "from": "2026-12-22",
-      "detonations": 29,
-      "linux": 9,
-      "windows": 20,
+      "detonations": 36,
+      "linux": 10,
+      "windows": 26,
       "families": [
         {
           "name": "Mirai",
@@ -42,6 +42,10 @@
           "count": 2
         },
         {
+          "name": "VShell",
+          "count": 2
+        },
+        {
           "name": "Vidar",
           "count": 2
         },
@@ -68,23 +72,27 @@
         {
           "name": "CobaltStrikeBeacon",
           "count": 1
-        },
-        {
-          "name": "OMPHarvester",
-          "count": 1
         }
       ],
       "techniques": [
         {
           "id": "T1012",
-          "count": 3
+          "count": 4
+        },
+        {
+          "id": "T1082",
+          "count": 4
         },
         {
           "id": "T1047",
           "count": 3
         },
         {
-          "id": "T1082",
+          "id": "T1057",
+          "count": 3
+        },
+        {
+          "id": "T1547.001",
           "count": 3
         },
         {
@@ -100,19 +108,11 @@
           "count": 2
         },
         {
-          "id": "T1057",
-          "count": 2
-        },
-        {
           "id": "T1106",
           "count": 2
         },
         {
           "id": "T1518.001",
-          "count": 2
-        },
-        {
-          "id": "T1547.001",
           "count": 2
         },
         {
@@ -131,11 +131,15 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 19
+          "count": 24
         },
         {
           "type": "elf",
-          "count": 9
+          "count": 10
+        },
+        {
+          "type": "dll",
+          "count": 1
         },
         {
           "type": "js",
