@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-28T12:40:11Z",
+  "generated": "2026-12-28T18:40:26Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 52,
-    "families": 26
+    "detonations": 53,
+    "families": 27
   },
   "weeks": [
     {
       "week": "2026-12-28",
       "from": "2026-12-22",
-      "detonations": 37,
+      "detonations": 38,
       "linux": 10,
-      "windows": 27,
+      "windows": 28,
       "families": [
         {
           "name": "Mirai",
@@ -131,7 +131,7 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 25
+          "count": 26
         },
         {
           "type": "elf",
