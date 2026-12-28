@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-28T06:40:11Z",
+  "generated": "2026-12-28T12:40:11Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 51,
-    "families": 25
+    "detonations": 52,
+    "families": 26
   },
   "weeks": [
     {
       "week": "2026-12-28",
       "from": "2026-12-22",
-      "detonations": 36,
+      "detonations": 37,
       "linux": 10,
-      "windows": 26,
+      "windows": 27,
       "families": [
         {
           "name": "Mirai",
@@ -88,6 +88,10 @@
           "count": 3
         },
         {
+          "id": "T1053.005",
+          "count": 3
+        },
+        {
           "id": "T1057",
           "count": 3
         },
@@ -100,11 +104,11 @@
           "count": 2
         },
         {
-          "id": "T1053.005",
+          "id": "T1055",
           "count": 2
         },
         {
-          "id": "T1055",
+          "id": "T1070",
           "count": 2
         },
         {
@@ -114,10 +118,6 @@
         {
           "id": "T1518.001",
           "count": 2
-        },
-        {
-          "id": "T1070",
-          "count": 1
         },
         {
           "id": "T1112",
@@ -131,7 +131,7 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 24
+          "count": 25
         },
         {
           "type": "elf",
