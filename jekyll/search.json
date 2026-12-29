@@ -1,0 +1,35 @@
+---
+layout: null
+permalink: /search.json
+---
+{%- comment -%}
+What the search finds on this site, read by /research/search.js (visiutrgv/visi-research, which
+has the format in src/search.mjs). It holds only what the pages show. Pages are listed in
+_data/search_pages.yml; events, posts and partners come from their own data.
+{%- endcomment -%}
+{%- assign start = "/join/,/events/,/newsletter/,/about/,/support/" | split: "," -%}
+{%- capture picks -%}
+{%- for url in start -%}{%- for p in site.data.search_pages -%}{%- if p.url == url -%}{{ forloop.index0 }},{%- endif -%}{%- endfor -%}{%- endfor -%}
+{%- endcapture -%}
+{
+"kinds": [["page","Page","Pages"],["event","Event","Events"],["post","Blog post","Blog"],["partner","Partner","Pages"]],
+"start": [{{ picks | split: "," | join: "," }}],
+"rows": [
+{%- for p in site.data.search_pages %}
+[0,{{ p.url | jsonify }},{{ p.title | jsonify }},{{ p.text | jsonify }},{{ p.words | default: "" | replace: ", ", "|" | jsonify }}],
+{%- endfor %}
+{%- for event in site.data.events %}
+{%- capture note %}{% if event.date %}{{ event.date | date: "%b %-d, %Y" }}{% else %}{{ event.dateLabel | default: "Date TBD" }}{% endif %}{% if event.location %}, {{ event.location }}{% endif %}{% endcapture %}
+{%- capture words %}event{% if event.date %}|{{ event.date }}|{{ event.date | date: "%B %-d, %Y" }}|{{ event.date | date: "%-m/%-d/%Y" }}{% endif %}|{{ event.details | default: event.description | normalize_whitespace | truncate: 400 | replace: "|", " " }}{% endcapture %}
+[1,{{ event.title | append: " " | append: event.date | slugify | prepend: "/events/#" | jsonify }},{{ event.title | jsonify }},{{ note | jsonify }},{{ words | jsonify }}],
+{%- endfor %}
+{%- for post in site.posts %}
+{%- capture words %}blog|{{ post.date | date: "%Y-%m-%d" }}|{{ post.date | date: "%B %-d, %Y" }}|{{ post.author | replace: "|", " " }}|{{ post.tags | join: "|" }}{% endcapture %}
+[2,{{ post.url | jsonify }},{{ post.title | jsonify }},{{ post.description | default: "" | normalize_whitespace | truncate: 120 | jsonify }},{{ words | jsonify }}],
+{%- endfor %}
+{%- for partner in site.data.partners %}
+[3,"/partners/",{{ partner.name | jsonify }},{{ partner.description | default: "" | normalize_whitespace | truncate: 120 | jsonify }},"partner"],
+{%- endfor %}
+[0,"https://hub.visiutrgv.org/","VISI Hub","Sign in to VISI's tools, your lab and the member pages","login|sign in|account|portal|range|dashboard"]
+]
+}
