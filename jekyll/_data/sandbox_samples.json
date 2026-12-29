@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T18:40:30Z",
+  "generated": "2026-12-29T00:40:10Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
     {
@@ -881,7 +881,13 @@
           "OriginalFilename": "BraveBrowserSetup-BRV010.exe"
         }
       },
-      "rules": [],
+      "rules": [
+        {
+          "name": "win_brave_updater_name_dropped_outside_brave_folders",
+          "title": "Windows Brave Updater or Setup Program Dropped Outside Brave's Own Folders",
+          "matches": 2
+        }
+      ],
       "bazaar_url": "https://bazaar.abuse.ch/sample/b6d48c125cbc7e307594d69991faeb8b8be83bf3c1ad47fe882fa6a55bee2850/",
       "screens": {
         "changed": true,
