@@ -1,18 +1,22 @@
 {
-  "generated": "2026-12-29T06:40:28Z",
+  "generated": "2026-12-29T12:40:02Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 59,
-    "families": 33
+    "detonations": 60,
+    "families": 34
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 2,
+      "detonations": 3,
       "linux": 0,
-      "windows": 2,
+      "windows": 3,
       "families": [
+        {
+          "name": "AgentTesla",
+          "count": 1
+        },
         {
           "name": "MeterpreterStager",
           "count": 1
@@ -22,11 +26,20 @@
           "count": 1
         }
       ],
-      "techniques": [],
+      "techniques": [
+        {
+          "id": "T1055",
+          "count": 1
+        },
+        {
+          "id": "T1547.001",
+          "count": 1
+        }
+      ],
       "file_types": [
         {
           "type": "exe",
-          "count": 2
+          "count": 3
         }
       ]
     },
