@@ -11,9 +11,6 @@
   <link rel="icon" href="/final_finished_visilogo.png">
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
-  {%- comment -%} The search bubble comes from VISI Research (visiutrgv/visi-research, public/search.js), on this address; previews without it just have no search. {%- endcomment %}
-  <link rel="stylesheet" href="/research/search.css">
-  <script src="/research/search.js" data-index="/search.json search.json" data-gsap="vendor/gsap.min.js" data-results="search/" defer></script>
   <script src="/assets/site.js" defer></script>
   <script src="/assets/nav-menu.js" defer></script>
   {% if page.layout == 'post' %}
@@ -157,5 +154,8 @@
       </div>
     </div>
   </footer>
+  {%- comment -%} The search bubble comes from VISI Research (visiutrgv/visi-research, public/search.js), on this address. It is last so that a slow answer from there holds up nothing here; previews without it just have no search. {%- endcomment %}
+  <link rel="stylesheet" href="/research/search.css">
+  <script src="/research/search.js" data-index="/search.json search.json" data-gsap="vendor/gsap.min.js" data-results="search/" defer></script>
 </body>
 </html>

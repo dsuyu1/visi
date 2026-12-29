@@ -4,7 +4,7 @@
 - { url: "/", title: VISI home, text: "The Vaquero Information Security Initiative, a Texas nonprofit", words: "homepage, main site, vaquero information security initiative" }
 - { url: "/about/", title: About VISI, text: "Our mission, our pillars and who we are", words: "who we are, mission, team, nonprofit, officers" }
 - { url: "/join/", title: Join VISI, text: "How to become a member. It's free", words: "sign up, membership, member, register, account, get involved, volunteer" }
-- { url: "/events/", title: Events and workshops, text: "What's coming up, and what we've done", words: "calendar, workshops, meetings, schedule" }
+- { url: "/events/", title: Events and workshops, text: "What's coming up, and what we've done", words: "event, workshop, meeting, calendar, workshops, meetings, schedule" }
 - { url: "/resources/", title: Resources, text: "The blog, threat intelligence, VISI Daily and the wiki", words: "learn, guides" }
 - { url: "/blog/", title: Blog, text: "Write-ups, lab notes and research from members", words: "posts, articles, news" }
 - { url: "/newsletter/", title: VISI Daily, text: "The day's top security stories by email, every morning", words: "newsletter, subscribe, email, news, issues" }

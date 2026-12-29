@@ -18,9 +18,10 @@ _data/search_pages.yml; events, posts and partners come from their own data.
 {%- for p in site.data.search_pages %}
 [0,{{ p.url | jsonify }},{{ p.title | jsonify }},{{ p.text | jsonify }},{{ p.words | default: "" | replace: ", ", "|" | jsonify }}],
 {%- endfor %}
-{%- for event in site.data.events %}
+{%- assign events = site.data.events | sort: "date", "last" | reverse -%}
+{%- for event in events %}
 {%- capture note %}{% if event.date %}{{ event.date | date: "%b %-d, %Y" }}{% else %}{{ event.dateLabel | default: "Date TBD" }}{% endif %}{% if event.location %}, {{ event.location }}{% endif %}{% endcapture %}
-{%- capture words %}event{% if event.date %}|{{ event.date }}|{{ event.date | date: "%B %-d, %Y" }}|{{ event.date | date: "%-m/%-d/%Y" }}{% endif %}|{{ event.details | default: event.description | normalize_whitespace | truncate: 400 | replace: "|", " " }}{% endcapture %}
+{%- capture words %}{% if event.date %}{{ event.date }}|{{ event.date | date: "%B %-d, %Y" }}|{{ event.date | date: "%-m/%-d/%Y" }}{% endif %}|{{ event.details | default: event.description | normalize_whitespace | truncate: 400 | replace: "|", " " }}{% endcapture %}
 [1,{{ event.title | append: " " | append: event.date | slugify | prepend: "/events/#" | jsonify }},{{ event.title | jsonify }},{{ note | jsonify }},{{ words | jsonify }}],
 {%- endfor %}
 {%- for post in site.posts %}
