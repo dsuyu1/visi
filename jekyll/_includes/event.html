@@ -1,6 +1,7 @@
 {%- comment -%} Times are typed in Control Center, often as "CST" for a summer date. "Central" is right all year. {%- endcomment -%}
 {%- assign event_time = event.time | replace: "CST", "Central" | replace: "CDT", "Central" -%}
-<article class="event-row{% if include.past %} past{% endif %}">
+{%- comment -%} The search links here: search.json makes the same id. {%- endcomment -%}
+<article class="event-row{% if include.past %} past{% endif %}" id="{{ event.title | append: " " | append: event.date | slugify }}">
   <div class="date-tile{% unless include.past %} pastel{% endunless %}" aria-hidden="true">{% if event.date %}<span>{{ event.date | date: "%b" }}</span><strong>{{ event.date | date: "%-d" }}</strong>{% else %}<strong>TBD</strong>{% endif %}</div>
   <div class="event-copy">
     <h3>{{ event.title | escape }}</h3>

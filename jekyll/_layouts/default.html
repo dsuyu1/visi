@@ -154,5 +154,7 @@
       </div>
     </div>
   </footer>
+  {%- comment -%} The search bubble comes from VISI Research (visiutrgv/visi-research, public/search.js), on this address. It is last, and loads its own stylesheet, so that a slow answer from there holds up nothing here; previews without it just have no search. {%- endcomment %}
+  <script src="/research/search.js" data-css="search.css" data-index="/search.json search.json" data-gsap="vendor/gsap.min.js" data-results="search/" defer></script>
 </body>
 </html>
