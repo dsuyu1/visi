@@ -1,7 +1,382 @@
 {
-  "generated": "2026-12-29T12:40:07Z",
+  "generated": "2026-12-29T18:40:15Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "fa92e7703b0a1b7398284620cb368d0de790cf7f2534dda2739725924f7a38bb",
+      "md5": "f0efb7939a8d0e2b3484bc0a550237ea",
+      "sha1": "52e049d4daa6934e35dcaaa20fa208179738449c",
+      "file_type": "exe",
+      "size": 11327488,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-29",
+      "runs": 1,
+      "family": "VoidRAT",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but showed too little to judge: harmless programs show these signs too.",
+        "reasons": [
+          "It set a program to start again by itself"
+        ]
+      },
+      "malscore": 6,
+      "attack": [
+        "T1547.001"
+      ],
+      "signatures": [
+        {
+          "name": "dead_connect",
+          "description": "Attempts to connect to a dead IP:Port (1 unique times)",
+          "severity": 1
+        },
+        {
+          "name": "antivm_network_adapters",
+          "description": "Checks adapter addresses which can be used to detect virtual network interfaces",
+          "severity": 1
+        },
+        {
+          "name": "stealth_timeout",
+          "description": "Possible date expiration check, exits too soon after checking local time",
+          "severity": 1
+        },
+        {
+          "name": "registers_vectored_exception_handler",
+          "description": "Registers a vectored exception handler (VEH), possibly to hijack execution flow",
+          "severity": 2
+        },
+        {
+          "name": "reads_self",
+          "description": "Reads data out of its own binary image",
+          "severity": 2
+        },
+        {
+          "name": "stealth_window",
+          "description": "A process created a hidden window",
+          "severity": 2
+        },
+        {
+          "name": "terminates_remote_process",
+          "description": "Terminates another process",
+          "severity": 2
+        },
+        {
+          "name": "pe_section_vsize_rsize_anomaly",
+          "description": "A PE section has a virtual size significantly larger than its raw size, consistent with packed code expanding into virtual memory at runtime",
+          "severity": 2
+        },
+        {
+          "name": "packer_unknown_pe_section_name",
+          "description": "The binary contains an unknown PE section name indicative of packing",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "get_clipboard_data",
+          "description": "Get clipboard data.",
+          "severity": 2
+        },
+        {
+          "name": "exception_driven_execution",
+          "description": "Registered a Vectored Exception Handler (VEH) and intentionally triggered exceptions or manipulated thread contexts. May be used to hijack the OS error dispatcher to execute a payload or shellcode",
+          "severity": 3
+        },
+        {
+          "name": "interprocess_comms_mutex",
+          "description": "Inter-process synchronization via mutexes, possibly for routing local C2 traffic or injection",
+          "severity": 3
+        },
+        {
+          "name": "persistence_autorun",
+          "description": "Installs itself for autorun at Windows startup",
+          "severity": 3
+        },
+        {
+          "name": "ransomware_file_modifications",
+          "description": "Exhibits possible ransomware or wiper file modification behavior: suspicious_file_moves, appends_new_extensions_to_files(.exe,.hb), composite_ransomware_file_behaviour",
+          "severity": 3
+        },
+        {
+          "name": "static_pe_anomaly",
+          "description": "Anomalous binary characteristics",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [
+          "voidrat.st",
+          "ntfy.sh"
+        ],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [
+          {
+            "type": "A",
+            "request": "voidrat.st"
+          },
+          {
+            "type": "A",
+            "request": "ntfy.sh"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "voidrat.st",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "ntfy.sh",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          }
+        ]
+      },
+      "files": {
+        "dropped": [
+          {
+            "sha256": "2e3413b24aae1fbb3b6c4d25ff178ebbb60950de11207db1025cedfd4d6f6689",
+            "name": ".pnagent_go_cfd8db8e157b_0000bc2411b80a22.pid",
+            "type": "ASCII text",
+            "size": 89
+          },
+          {
+            "sha256": "505bdd2cf876b3c03610984472ed54aec3a438db6b43c5c47f567161a715bbaf",
+            "name": "health.hb",
+            "type": "ASCII text, with no line terminators",
+            "size": 15
+          },
+          {
+            "sha256": "825f11613c4f2f302f0680b1939e665db3422e33cd0336067dcd170933bb39d6",
+            "name": "health.wd.pid",
+            "type": "ASCII text, with no line terminators",
+            "size": 4
+          }
+        ],
+        "written": [
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\EdgeUpdateHealth.exe.new",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\EdgeUpdateHealth.exe",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\.pnagent_go_cfd8db8e157b_0000bc2411b80a22.pid",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\health.hb.tmp",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\health.hb",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\health.wd.pid",
+          "\\Device\\Afd\\Endpoint"
+        ],
+        "deleted": [
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\health.stop",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\EdgeUpdateHealth.exe.new",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\health.hb.tmp"
+        ]
+      },
+      "registry_written": [
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\EdgeUpdateHealth_cfd8db8e157b",
+        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\EdgeUpdateHealth_cfd8db8e157b",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\EdgeUpdateHealthWD_cfd8db8e157b",
+        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\\EdgeUpdateHealthWD_cfd8db8e157b"
+      ],
+      "mutexes": [
+        "Local\\VoidAgentGo_cfd8db8e157b",
+        "Local\\VoidAgentGoWatchdog_cfd8db8e157b"
+      ],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\fa92e7703b0a1b739828.exe\"",
+        "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\EdgeUpdateHealth.exe",
+        "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\EdgeUpdateHealth.exe --watchdog C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\EdgeUpdateHealth.exe",
+        "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\EdgeUpdate\\vcfd8db8e157b\\EdgeUpdateHealth.exe --resume"
+      ],
+      "totals": {
+        "processes": 4,
+        "written": 7,
+        "deleted": 3,
+        "registry_written": 4,
+        "mutexes": 2
+      },
+      "background": {
+        "written": {
+          "count": 2,
+          "list": [
+            "\\??\\NUL",
+            "\\Device\\RasAcd"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "ssdeep": "98304:4ZzkKBjD1DjqbqHYufM3aWimtuUq9ew69eOLpSYIEE:qQe7HZMiBew69eOLIYh",
+        "imphash": "4e2bd2c481372f7ab13b83b63b424e97",
+        "type": "PE32+ executable (GUI) x86-64 (stripped to external PDB), for MS Windows, 9 sections",
+        "kind": "executable",
+        "entry": "0x89f60",
+        "compiled": "2025-04-10T18:03:01Z",
+        "subsystem": "graphical",
+        "linker": "14.29",
+        "arch": "x86_64",
+        "tlsh": "T102B66C03E85726D7C0A8E130D56586123A69BF486B2BE3D79740B6342E76BE05F7D3C8",
+        "compiler": [
+          "Go 1.27.5"
+        ],
+        "libraries": [
+          "kernel32.dll"
+        ],
+        "overlay": 0,
+        "sections_total": 9,
+        "imports_total": 48,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 3570176,
+            "virtual_size": 3569937,
+            "entropy": 6.21,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 3597312,
+            "virtual_size": 3597152,
+            "entropy": 5.71,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 4008448,
+            "virtual_size": 37919936,
+            "entropy": 6.42,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 78336,
+            "virtual_size": 78324,
+            "entropy": 5.66,
+            "flags": "r"
+          },
+          {
+            "name": ".xdata",
+            "size": 512,
+            "virtual_size": 180,
+            "entropy": 1.79,
+            "flags": "r"
+          },
+          {
+            "name": ".rdata",
+            "size": 1536,
+            "virtual_size": 1404,
+            "entropy": 4.25,
+            "flags": "rw"
+          },
+          {
+            "name": ".reloc",
+            "size": 66560,
+            "virtual_size": 66192,
+            "entropy": 5.45,
+            "flags": "r"
+          },
+          {
+            "name": ".symtab",
+            "size": 512,
+            "virtual_size": 4,
+            "entropy": 0.02,
+            "flags": "r"
+          },
+          {
+            "name": ".rsrc",
+            "size": 2560,
+            "virtual_size": 2120,
+            "entropy": 4.22,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "kernel32.dll",
+            "count": 48,
+            "names": [
+              "WriteFile",
+              "WriteConsoleW",
+              "WerSetFlags",
+              "WerGetFlags",
+              "WaitForMultipleObjects",
+              "WaitForSingleObject",
+              "VirtualQuery",
+              "VirtualFree",
+              "VirtualAlloc",
+              "TlsAlloc",
+              "SwitchToThread",
+              "SuspendThread",
+              "SetWaitableTimer",
+              "SetProcessPriorityBoost",
+              "SetEvent",
+              "SetErrorMode",
+              "SetConsoleCtrlHandler",
+              "RtlVirtualUnwind",
+              "RtlLookupFunctionEntry",
+              "ResumeThread",
+              "RaiseFailFastException",
+              "QueryPerformanceCounter",
+              "PostQueuedCompletionStatus",
+              "LoadLibraryExW",
+              "SetThreadContext",
+              "GetThreadContext",
+              "GetSystemInfo",
+              "GetSystemDirectoryA",
+              "GetStdHandle",
+              "GetQueuedCompletionStatusEx",
+              "GetProcessAffinityMask",
+              "GetProcAddress",
+              "GetErrorMode",
+              "GetEnvironmentStringsW",
+              "GetCurrentThreadId",
+              "GetConsoleMode",
+              "FreeEnvironmentStringsW",
+              "ExitProcess",
+              "DuplicateHandle",
+              "CreateWaitableTimerExW",
+              "CreateThread",
+              "CreateIoCompletionPort",
+              "CreateEventA",
+              "CloseHandle",
+              "AddVectoredExceptionHandler",
+              "AddVectoredContinueHandler",
+              "GetProcAddress",
+              "LoadLibraryExW"
+            ]
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/fa92e7703b0a1b7398284620cb368d0de790cf7f2534dda2739725924f7a38bb/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "fa92e7703b0a1b7398284620cb368d0de790cf7f2534dda2739725924f7a38bb-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
     {
       "sha256": "37e148bb991040fab66f4fd24ca60b241906d648a0b4f40b2f94d09cb1250f45",
       "md5": "c91e3405ca4264a0e487ccd403862f90",
@@ -14772,14 +15147,16 @@
         "2cb3d631fc860f3269ece6116ee3c078dfa8a749d858cde2be832b799d929027",
         "2e44cd37557321d7a03eae26b4c8f124c458c1771bb3c427774276d272ac6718",
         "5abaed14164005d872896de534a03d18aaae46445c932d657a4cda26da113150",
-        "e1711d12aadbf99d88134cbc9dcb9c9bb994fb201fc72e4ef48ee9c033b199f7"
+        "e1711d12aadbf99d88134cbc9dcb9c9bb994fb201fc72e4ef48ee9c033b199f7",
+        "fa92e7703b0a1b7398284620cb368d0de790cf7f2534dda2739725924f7a38bb"
       ],
       "families": [
         "AdaptixC2",
         "Mirai",
         "OMPHarvester",
         "OverlordRAT",
-        "Remus"
+        "Remus",
+        "VoidRAT"
       ],
       "shared": [
         "near-identical files (TLSH)",

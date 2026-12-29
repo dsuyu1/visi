@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-29T12:40:02Z",
+  "generated": "2026-12-29T18:40:11Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 60,
-    "families": 34
+    "detonations": 61,
+    "families": 35
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 3,
+      "detonations": 4,
       "linux": 0,
-      "windows": 3,
+      "windows": 4,
       "families": [
         {
           "name": "AgentTesla",
@@ -24,22 +24,26 @@
         {
           "name": "OverlordRAT",
           "count": 1
+        },
+        {
+          "name": "VoidRAT",
+          "count": 1
         }
       ],
       "techniques": [
         {
-          "id": "T1055",
-          "count": 1
+          "id": "T1547.001",
+          "count": 2
         },
         {
-          "id": "T1547.001",
+          "id": "T1055",
           "count": 1
         }
       ],
       "file_types": [
         {
           "type": "exe",
-          "count": 3
+          "count": 4
         }
       ]
     },
