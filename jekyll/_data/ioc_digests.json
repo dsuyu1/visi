@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "IoC digest Dec. 29, 2026",
+    "summary": "Sources reported 1,307 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 29. PrivaraUnmask, TAJAPPS and artex were the most common feed tags. Today's threat reports named AmcaStealer, Jayoraxed and Skuld, each in one report. CISA added 3 entries to the catalog on Dec. 28, affecting Six Apart Movable Type, SonicWall SMA1000 Appliances and Rocket Software Rocket Terminal Emulator.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-29.pdf",
+    "size_kb": 63,
+    "indicators": 1307,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-29.csv",
+    "csv_kb": 344,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-29.stix.json",
+    "stix_kb": 843,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-29.s1.csv",
+    "s1_kb": 209,
+    "exported": 1307,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-28",
     "title": "IoC digest Dec. 28, 2026",
     "summary": "Sources reported 10,764 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 28. DEVPOPPER, polinrider and TxDataHiding were the most common feed tags. 6 of the 25 highlighted indicators are on legitimate services (GitHub). Today's threat reports named BLINDINGCAN - S0520, ChatSDK and ChromElevator and 7 more, each in one report.",
@@ -824,15 +844,7 @@
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-29.pdf",
     "size_kb": 63,
     "indicators": 1750,
-    "author": "Damian Villarreal",
-    "csv": "/assets/threat-intel/ioc-digest-2026-11-29.csv",
-    "csv_kb": 1053,
-    "stix": "/assets/threat-intel/ioc-digest-2026-11-29.stix.json",
-    "stix_kb": 2524,
-    "exported": 4088,
-    "s1": "/assets/threat-intel/ioc-digest-2026-11-29.s1.csv",
-    "s1_kb": 690,
-    "score": "visi"
+    "author": "Damian Villarreal"
   },
   {
     "date": "2026-11-28",
