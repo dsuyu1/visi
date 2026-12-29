@@ -10,18 +10,22 @@
     - label: Blog
       url: /blog/
       icon: blog
+      hue: violet
       text: Workshop write-ups, lab notes and research from members.
     - label: Threat Intelligence
       url: /research/threat-intelligence/
       icon: eye
+      hue: pink
       text: Daily IoC digests and reports, free to share.
     - label: VISI Daily
       url: /newsletter/
       icon: email
+      hue: blue
       text: The day's top security stories by email, every morning.
     - label: VISI Wiki
       url: https://wiki.visiutrgv.org/
       icon: book
+      hue: lime
       text: How VISI's services work, workshops and reference pages.
 - label: Research
   url: /research/

@@ -66,7 +66,7 @@ wide: true
     </div>
     <div class="split-copy">
       <p class="statement-sm">Pull the indicators from our daily IoC digest into your SIEM, threat intelligence platform or firewall, over TAXII 2.1 or as blocklists. Free and TLP:CLEAR. Enter your email, verify it, and copy your key.</p>
-      {% if digest %}<a class="digest-row" href="/research/threat-intelligence/"><div class="meta"><span class="label">IoC digest</span><span class="meta-item">{{ digest.date | date: "%b %-d, %Y" }}</span></div><span class="digest-title">{{ digest.title | escape }}</span>{% include square-arrow.html %}</a>{% endif %}
+      {% if digest %}<a class="digest-row" href="/research/threat-intelligence/"><div class="meta"><span class="label" data-hue="blue">IoC digest</span><span class="meta-item">{{ digest.date | date: "%b %-d, %Y" }}</span></div><span class="digest-title">{{ digest.title | escape }}</span>{% include square-arrow.html %}</a>{% endif %}
     </div>
   </div>
 </section>
