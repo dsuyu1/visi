@@ -14,6 +14,16 @@ wide: true
     </dl>
   </div>
 </section>
+<section class="home-block" aria-labelledby="video-title">
+  <div class="container split split-video">
+    <div class="split-copy">
+      <h2 id="video-title">What is VISI?</h2>
+      <p>Who we are, what members do, and how to join, in one minute.</p>
+      <div class="btn-row"><a class="btn btn-ghost" href="/join/"><span class="btn-label">How to join</span>{% include arrow.html direction="right" icon_width=14 %}</a></div>
+    </div>
+    <video class="intro-video" controls playsinline preload="none" width="1920" height="1080" poster="/assets/video/what-is-visi.png" src="/assets/video/what-is-visi.mp4" aria-labelledby="video-title"></video>
+  </div>
+</section>
 {% include hub-showcase.html %}
 {% include hub-tools.html %}
 <section class="home-block" aria-labelledby="projects-title">
