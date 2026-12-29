@@ -1,7 +1,522 @@
 {
-  "generated": "2026-12-29T06:40:32Z",
+  "generated": "2026-12-29T12:40:07Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "37e148bb991040fab66f4fd24ca60b241906d648a0b4f40b2f94d09cb1250f45",
+      "md5": "c91e3405ca4264a0e487ccd403862f90",
+      "sha1": "71caa5f8e9702716f2b2888304bd97ba16dc3b90",
+      "file_type": "exe",
+      "size": 1784156,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-29",
+      "runs": 1,
+      "family": "AgentTesla",
+      "verdict": "malicious",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "CAPE took the AgentTesla configuration out of the program while it ran",
+          "It ran code inside another program (CAPE)",
+          "It ran code that exists only in memory (CAPE, 9 signatures)",
+          "CAPE's rules recognise the file or its memory as AgentTesla",
+          "It set a program to start again by itself",
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 4 signatures)",
+          "CAPE's own score for the run is high"
+        ]
+      },
+      "malscore": 10,
+      "attack": [
+        "T1055",
+        "T1547.001"
+      ],
+      "signatures": [
+        {
+          "name": "antivm_checks_available_memory",
+          "description": "Checks available memory",
+          "severity": 1
+        },
+        {
+          "name": "queries_computer_name",
+          "description": "Queries computer hostname",
+          "severity": 1
+        },
+        {
+          "name": "queries_user_name",
+          "description": "Queries the username",
+          "severity": 1
+        },
+        {
+          "name": "queries_keyboard_layout",
+          "description": "Queries the keyboard layout",
+          "severity": 1
+        },
+        {
+          "name": "queries_locale_api",
+          "description": "Queries the computer locale (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "overlay",
+          "description": "Sample contains Overlay data",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "dll_load_uncommon_file_types",
+          "description": "A file with an unusual extension was attempted to be loaded as a DLL.",
+          "severity": 1
+        },
+        {
+          "name": "infostealer_browser_dpapi",
+          "description": "Non-browser process accessed browser credential via DPAPI, likely to steal credentials",
+          "severity": 1
+        },
+        {
+          "name": "language_check_registry",
+          "description": "Checks system language via registry key (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "antisandbox_sleep",
+          "description": "A process attempted to delay the analysis task.",
+          "severity": 2
+        },
+        {
+          "name": "privilege_elevation_check",
+          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
+          "severity": 2
+        },
+        {
+          "name": "mountpoints_volume_discovery",
+          "description": "Queries the mount points and then resolves volume paths to enumerate storage devices",
+          "severity": 2
+        },
+        {
+          "name": "dllload_suspicious_directory",
+          "description": "A DLL was loaded from a suspicious directory",
+          "severity": 2
+        },
+        {
+          "name": "registers_vectored_exception_handler",
+          "description": "Registers a vectored exception handler (VEH), possibly to hijack execution flow",
+          "severity": 2
+        },
+        {
+          "name": "allocated_memory_protection_noaccess",
+          "description": "Allocated memory and changed its protection to PAGE_NOACCESS, may be used to hide payloads from memory scanners or to trigger an access violation for exception-driven execution",
+          "severity": 2
+        },
+        {
+          "name": "per_file_acl_token_check",
+          "description": "Performs high-volume NtQueryInformationToken calls for TokenUser and TokenGroups, indicative of wiper/ransomware checking whether it has write permission to each file",
+          "severity": 2
+        },
+        {
+          "name": "creates_suspended_process",
+          "description": "Creates a process in a suspended state, likely for injection",
+          "severity": 2
+        },
+        {
+          "name": "resumethread_remote_process",
+          "description": "Resumed a thread in another process",
+          "severity": 2
+        },
+        {
+          "name": "injection_write_process",
+          "description": "Writes to the memory another process",
+          "severity": 2
+        },
+        {
+          "name": "stealth_window",
+          "description": "A process created a hidden window",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "contains_pe_overlay",
+          "description": "The PE file contains an overlay",
+          "severity": 2
+        },
+        {
+          "name": "discover_registry_mount_points",
+          "description": "Queries registry mount points to identify historical or connected removable/network drives",
+          "severity": 2
+        },
+        {
+          "name": "injection_rwx",
+          "description": "Creates RWX memory",
+          "severity": 2
+        },
+        {
+          "name": "network_connection_via_suspicious_process",
+          "description": "Attempts to make a network connection via suspicious process",
+          "severity": 2
+        },
+        {
+          "name": "get_clipboard_data",
+          "description": "Get clipboard data.",
+          "severity": 2
+        },
+        {
+          "name": "uses_windows_utilities",
+          "description": "Uses Windows utilities for basic functionality",
+          "severity": 2
+        },
+        {
+          "name": "mountpoint_manager_access",
+          "description": "Repeatedly opens the MountPointManager device to enumerate drive letters and resolve volume paths to discover all attached drives and network shares",
+          "severity": 3
+        },
+        {
+          "name": "exception_driven_execution",
+          "description": "Registered a Vectored Exception Handler (VEH) and intentionally triggered exceptions or manipulated thread contexts. May be used to hijack the OS error dispatcher to execute a payload or shellcode",
+          "severity": 3
+        },
+        {
+          "name": "injection_write_exe_process",
+          "description": "Writes an executable to the memory of another process",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_privilege_escalation",
+          "description": "Enabled sensitive privileges (e.g. SeDebugPrivilege, SeTcbPrivilege) via token [redacted] from dynamically allocated (unbacked) memory, indicative of shellcode preparing for privileged operations",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_api_resolution",
+          "description": "Manually resolves API addresses from dynamically allocated (unbacked) memory, indicative of shellcode or an unpacker",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_dotnet_execution",
+          "description": "Attempted to load .NET DLLs or call CLR APIs from dynamically allocated (unbacked) memory, indicative of fileless .NET",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_library_load",
+          "description": "Loads a new DLL where the caller address originates from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_memory_protection_alteration",
+          "description": "Altered memory protections from dynamically allocated (unbacked) memory, indicative of self-modifying shellcode or memory patching",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_com_instantiation",
+          "description": "Attempted to use a COM object (CoCreateInstance) from dynamically allocated (unbacked) memory, possibly for WMI reconnaissance or DCOM lateral movement",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_delay_execution",
+          "description": "Paused execution (sleep/delay) in a thread executing in dynamically allocated (unbacked) memory, indicative of sandbox evasion or C2 sleeping between callbacks",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_process_enumeration",
+          "description": "Attempted to enumerate running processes from dynamically allocated (unbacked) memory",
+          "severity": 3
+        },
+        {
+          "name": "unbacked_token_manipulation",
+          "description": "Attempted to open, duplicate, or impersonate an access token [redacted] dynamically allocated (unbacked) memory, indicative of credential theft or lateral movement",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [
+          {
+            "sha256": "2370d904f3c18a68638b3aaedf17b2c68306e98a784eb1f21985c4e880ff1d2d",
+            "name": "rundll32.exe",
+            "type": "PE32+ executable (GUI) x86-64, for MS Windows",
+            "size": 98304
+          }
+        ],
+        "written": [
+          "C:\\Users\\<user>\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\37e148bb991040fab66f.exe.dll",
+          "C:\\Users\\<user>\\AppData\\Roaming\\Microsoft\\Windows\\Start Menu\\Programs\\Startup\\rundll32.exe",
+          "\\??\\DamCtrl",
+          "\\Device\\NamedPipe\\Sessions\\1\\AppContainerNamedObjects\\S-1-15-2-1312876954-3728250218-3694470604-4188764552-3197360367-780678243-3229644300"
+        ],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [
+        "Global\\ME3859DCB33AA115E"
+      ],
+      "processes": [
+        "\"C:\\WINDOWS\\sysnative\\rundll32.exe\" \"C:\\Users\\<user>\\AppData\\Local\\Temp\\37e148bb991040fab66f.exe.dll\",#1",
+        "\"C:\\WINDOWS\\Microsoft.NET\\Framework\\v4.0.30319\\ilasm.exe\"",
+        "\"C:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_424.1301.270.9_x64__cw5n1h2txyewy\\Dashboard\\widgetservice.exe\" -RegisterProcessAsComServer -Embedding",
+        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{69B7FE84-6361-4423-B948-1D64820B1E96}"
+      ],
+      "totals": {
+        "processes": 4,
+        "written": 4,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 1
+      },
+      "background": {
+        "processes": {
+          "count": 4,
+          "list": [
+            "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
+            "wmiadap.exe /F /T /R",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+          ]
+        },
+        "written": {
+          "count": 12,
+          "list": [
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\perfTMP.dat",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP",
+            "C:\\Windows\\System32\\PerfStringBackup.INI",
+            "\\??\\pipe\\PIPE_EVENTROOT\\CIMV2PROVIDERSUBSYSTEM",
+            "\\??\\WMIDataDevice",
+            "\\Device\\KsecDD"
+          ]
+        },
+        "deleted": {
+          "count": 12,
+          "list": [
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl",
+            "C:\\Windows\\INF\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP"
+          ]
+        },
+        "registry_written": {
+          "count": 39,
+          "list": [
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134430211670578510"
+          ]
+        },
+        "mutexes": {
+          "count": 27,
+          "list": [
+            "Local\\SM0:1472:304:WilStaging_02",
+            "Local\\SM0:6632:168:WilStaging_02",
+            "Local\\SM0:4184:304:WilStaging_02",
+            "Local\\SM0:4184:120:WilError_03",
+            "Local\\SM0:6716:304:WilStaging_02",
+            "Local\\SM0:6716:120:WilError_03",
+            "Local\\SM0:6096:304:WilStaging_02",
+            "Local\\SM0:6096:120:WilError_03",
+            "Local\\SM0:1716:304:WilStaging_02",
+            "Local\\SM0:1716:120:WilError_03",
+            "Local\\SM0:6032:304:WilStaging_02",
+            "Local\\SM0:6032:120:WilError_03",
+            "Local\\SM0:936:304:WilStaging_02",
+            "Global\\ADAP_WMI_ENTRY",
+            "Global\\RefreshRA_Mutex",
+            "Global\\RefreshRA_Mutex_Lib",
+            "Global\\RefreshRA_Mutex_Flag",
+            "Installing",
+            "Local\\SM0:6932:304:WilStaging_02",
+            "Local\\SM0:3236:304:WilStaging_02",
+            "Local\\SM0:3236:120:WilError_03",
+            "Local\\SM0:6868:304:WilStaging_02",
+            "Local\\SM0:6868:120:WilError_03",
+            "Local\\SM0:2584:304:WilStaging_02",
+            "Local\\SM0:2584:120:WilError_03",
+            "Local\\SM0:1152:304:WilStaging_02",
+            "Local\\SM0:1152:120:WilError_03"
+          ]
+        },
+        "dropped": {
+          "count": 2,
+          "list": [
+            "WmiApRpl.ini c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
+            "WmiApRpl.h ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "ssdeep": "12288:TjF1nJrhEsJ2/sTAx4S/1h7U+OLVymLE52k9J4u15OitG0HVKXW7B//NQkXgd3Dj:N1J8Ow1hmJilJ49ilHVsu//NQ5L4xjRW",
+        "imphash": "9d400b1858a137f156008ca03acfa087",
+        "type": "PE32+ executable (DLL) (GUI) x86-64, for MS Windows, 7 sections",
+        "kind": "DLL",
+        "entry": "0x1890",
+        "compiled": "2023-05-26T06:13:42Z",
+        "subsystem": "graphical",
+        "linker": "14.51",
+        "arch": "x86_64",
+        "tlsh": "T12F85CFCAD16E44D2DC053FF9A8142AC78B2546328A740028366FBD895F775FEC05EEE6",
+        "compiler": [
+          "Microsoft Visual C++, Visual Studio 2015 or later"
+        ],
+        "libraries": [
+          "KERNEL32.dll"
+        ],
+        "exports": 27,
+        "overlay": 1623900,
+        "sections_total": 7,
+        "imports_total": 2,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 45056,
+            "virtual_size": 44712,
+            "entropy": 6.22,
+            "flags": "rx"
+          },
+          {
+            "name": ".data",
+            "size": 109056,
+            "virtual_size": 176304,
+            "entropy": 0,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 1536,
+            "virtual_size": 1152,
+            "entropy": 3.39,
+            "flags": "r"
+          },
+          {
+            "name": ".idata",
+            "size": 512,
+            "virtual_size": 136,
+            "entropy": 1.08,
+            "flags": "r"
+          },
+          {
+            "name": ".reloc",
+            "size": 512,
+            "virtual_size": 44,
+            "entropy": 0.65,
+            "flags": "r"
+          },
+          {
+            "name": ".rsrc",
+            "size": 1024,
+            "virtual_size": 1024,
+            "entropy": 3.39,
+            "flags": "r"
+          },
+          {
+            "name": ".edata",
+            "size": 1536,
+            "virtual_size": 1274,
+            "entropy": 4.6,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "KERNEL32.dll",
+            "count": 2,
+            "names": [
+              "LoadLibraryExW",
+              "CreateThread"
+            ]
+          }
+        ],
+        "version_info": {
+          "CompanyName": "Microsoft Corporation",
+          "FileVersion": "10.0.26100.10068 (WinBuild.160101.0800)",
+          "ProductName": "Microsoft? Windows? Operating System",
+          "InternalName": "nlaapi.dll",
+          "LegalCopyright": "? Microsoft Corporation. All rights reserved.",
+          "FileDescription": "Network Location Awareness 2",
+          "OriginalFilename": "nlaapi.dll"
+        }
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/37e148bb991040fab66f4fd24ca60b241906d648a0b4f40b2f94d09cb1250f45/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "37e148bb991040fab66f4fd24ca60b241906d648a0b4f40b2f94d09cb1250f45-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
     {
       "sha256": "1a20364b8e116cbea9078fbd82647a2c1ebf4813a186f8046510afe27138cfae",
       "md5": "9021c324c66ebd359275a2d6a74113d7",
