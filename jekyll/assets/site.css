@@ -279,6 +279,8 @@ main:focus { outline: none; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px 64px; align-items: start; }
 .split-copy > p { margin-top: 16px; max-width: 560px; font-size: 16px; line-height: 1.5; }
 .split-copy > .statement-sm { margin-top: 0; }
+.split-video { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+.intro-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: 8px; background: var(--bg-2); }
 .statement { font-size: 36px; line-height: 1.1; }
 .statement-sm { color: #fff; font-size: 20px; line-height: 1.45; max-width: 623px; }
 .feature-cell { display: flex; flex-direction: column; gap: 16px; padding: 32px; border: 1px solid var(--line); }
