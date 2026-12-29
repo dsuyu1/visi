@@ -41,7 +41,7 @@
           <div class="nav-panel" id="nav-menu-{{ forloop.index }}" hidden>
             <ul>
               {% for child in item.children %}
-              <li><a href="{{ child.url }}"{% if current_url == child.url %} aria-current="page"{% endif %}><span class="nav-panel-icon">{% include icon.html name=child.icon px=18 %}</span><span class="nav-panel-copy"><strong>{{ child.label }}</strong><small>{{ child.text }}</small></span></a></li>
+              <li><a href="{{ child.url }}"{% if current_url == child.url %} aria-current="page"{% endif %}><span class="nav-panel-icon" data-hue="{{ child.hue }}">{% include icon.html name=child.icon px=18 %}</span><span class="nav-panel-copy"><strong>{{ child.label }}</strong><small>{{ child.text }}</small></span></a></li>
               {% endfor %}
             </ul>
             <a class="nav-panel-all" href="{{ item.url }}"{% if current_url == item.url %} aria-current="page"{% endif %}><span>All {{ item.label | downcase }}</span>{% include square-arrow.html %}</a>
@@ -124,12 +124,12 @@
           <h2>Recent posts</h2>
           <ul>
             {% for post in site.posts limit: 2 %}
-            <li><a href="{{ post.url }}">{{ post.title | escape }}</a><div class="meta"><span class="label">Blog</span><span class="meta-item">{{ post.date | date: "%b %-d, %Y" }}</span></div></li>
+            <li><a href="{{ post.url }}">{{ post.title | escape }}</a><div class="meta"><span class="label" data-hue="violet">Blog</span><span class="meta-item">{{ post.date | date: "%b %-d, %Y" }}</span></div></li>
             {% endfor %}
             {% assign weekly = site.data.weekly_reports | first %}
-            {% if weekly %}<li><a href="/research/threat-intelligence/#weekly-reports">{{ weekly.title | escape }}</a><div class="meta"><span class="label">Weekly report</span><span class="meta-item">{{ weekly.date | date: "%b %-d, %Y" }}</span></div></li>{% endif %}
+            {% if weekly %}<li><a href="/research/threat-intelligence/#weekly-reports">{{ weekly.title | escape }}</a><div class="meta"><span class="label" data-hue="lime">Weekly report</span><span class="meta-item">{{ weekly.date | date: "%b %-d, %Y" }}</span></div></li>{% endif %}
             {% assign digest = site.data.ioc_digests | first %}
-            {% if digest %}<li><a href="/research/threat-intelligence/">{{ digest.title | escape }}</a><div class="meta"><span class="label">IoC digest</span><span class="meta-item">{{ digest.date | date: "%b %-d, %Y" }}</span></div></li>{% endif %}
+            {% if digest %}<li><a href="/research/threat-intelligence/">{{ digest.title | escape }}</a><div class="meta"><span class="label" data-hue="blue">IoC digest</span><span class="meta-item">{{ digest.date | date: "%b %-d, %Y" }}</span></div></li>{% endif %}
           </ul>
         </div>
         <div class="foot-subscribe" id="stay-in-the-loop">
