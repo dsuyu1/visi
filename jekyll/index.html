@@ -17,7 +17,7 @@ wide: true
 <section class="home-block" aria-labelledby="video-title">
   <div class="container split split-video">
     <div class="split-copy">
-      <h2 id="video-title">What is VISI?</h2>
+      <h2 id="video-title">About VISI</h2>
       <p>Who we are, what members do, and how to join, in one minute.</p>
       <div class="btn-row"><a class="btn btn-ghost" href="/join/"><span class="btn-label">How to join</span>{% include arrow.html direction="right" icon_width=14 %}</a></div>
     </div>
@@ -29,7 +29,7 @@ wide: true
 <section class="home-block" aria-labelledby="projects-title">
   <div class="container split">
     <div class="split-copy">
-      <h2 id="projects-title">Build something.<br>Share what you learn.</h2>
+      <h2 id="projects-title">Projects</h2>
       <p>VISI connects students with peers and mentors to tackle security projects and contribute to the local cybersecurity community.</p>
     </div>
     {% assign featured = site.data.projects | first %}
@@ -48,16 +48,16 @@ wide: true
         <img class="icard-bg" src="/assets/photos/campus-tabling.webp" width="1000" height="750" alt="" loading="lazy">
         <div class="icard-box">
           <div class="meta"><span class="label">Community</span></div>
-          <h2 class="icard-title"><a class="stretched" href="/about/">Meet the people behind VISI.</a></h2>
+          <h2 class="icard-title"><a class="stretched" href="/about/">Our team</a></h2>
           <div class="icard-foot"><p>From student-led meetups to community events, we bring people together to ask questions, try ideas, and help each other grow.</p>{% include square-arrow.html cls="arrow-lg" %}</div>
         </div>
       </article>
       <article class="icard">
         {% include photo.html name="mission" cls="icard-bg" w=720 h=540 lazy=true %}
         <div class="icard-box">
-          <div class="meta"><span class="label">Our mission</span></div>
-          <h2 class="icard-title"><a class="stretched" href="/about/">Prepare the next generations of cybersecurity talent.</a></h2>
-          <div class="icard-foot"><p>Through research, projects, and mentorship.</p>{% include square-arrow.html cls="arrow-lg" %}</div>
+          <div class="meta"><span class="label">About VISI</span></div>
+          <h2 class="icard-title"><a class="stretched" href="/about/">Our mission</a></h2>
+          <div class="icard-foot"><p>Prepare the next generations of cybersecurity talent through research, projects, and mentorship.</p>{% include square-arrow.html cls="arrow-lg" %}</div>
         </div>
       </article>
     </div>
@@ -67,7 +67,7 @@ wide: true
 <section class="home-block" aria-labelledby="feed-title">
   <div class="container split">
     <div class="split-copy">
-      <h2 id="feed-title">Threat intelligence<br>for your defenses.</h2>
+      <h2 id="feed-title">Threat intelligence</h2>
       <div class="btn-row">
         {% capture key_url %}{{ site.hub_url }}/feed/key{% endcapture %}
         <a class="btn btn-white" href="{{ key_url }}"><span class="btn-label">Get an API key</span>{% include arrow.html direction="right" icon_width=14 %}</a>
@@ -83,7 +83,7 @@ wide: true
 <section class="home-block" aria-labelledby="faq-title">
   <div class="container split">
     <div class="split-copy">
-      <h2 id="faq-title">Getting involved</h2>
+      <h2 id="faq-title">Questions</h2>
       <div class="btn-row"><a class="btn btn-ghost" href="/support/?topic=general"><span class="btn-label">Ask a question</span>{% include arrow.html direction="right" icon_width=14 %}</a></div>
     </div>
     <div class="faq-list">
@@ -95,7 +95,7 @@ wide: true
 </section>
 <section class="closing" aria-labelledby="closing-title">
   <div class="container closing-inner">
-    <h2 id="closing-title">Ready to get involved?</h2>
+    <h2 id="closing-title">Get involved</h2>
     <div>
       <p>Meet the community and tell us what you’d like to build or learn.</p>
       <div class="btn-row"><a class="btn btn-accent" href="/join/"><span class="btn-label">Get involved</span>{% include arrow.html direction="right" icon_width=14 %}</a></div>

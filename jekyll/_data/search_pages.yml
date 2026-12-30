@@ -4,11 +4,11 @@
 - { url: "/", title: VISI home, text: "The Vaquero Information Security Initiative, a Texas nonprofit", words: "homepage, main site, vaquero information security initiative" }
 - { url: "/about/", title: About VISI, text: "Our mission, our pillars and who we are", words: "who we are, mission, team, nonprofit, officers" }
 - { url: "/join/", title: Join VISI, text: "How to become a member. It's free", words: "sign up, membership, member, register, account, get involved, volunteer" }
-- { url: "/events/", title: Events and workshops, text: "What's coming up, and what we've done", words: "event, workshop, meeting, calendar, workshops, meetings, schedule" }
+- { url: "/events/", title: Events, text: "What's coming up, and what we've done", words: "event, workshop, meeting, calendar, workshops, meetings, schedule" }
 - { url: "/resources/", title: Resources, text: "The blog, threat intelligence, VISI Daily and the wiki", words: "learn, guides" }
 - { url: "/blog/", title: Blog, text: "Write-ups, lab notes and research from members", words: "posts, articles, news" }
 - { url: "/newsletter/", title: VISI Daily, text: "The day's top security stories by email, every morning", words: "newsletter, subscribe, email, news, issues" }
 - { url: "/partners/", title: Partners, text: "Who we work with, and how to work with us", words: "sponsors, sponsorship, partnership, donate" }
-- { url: "/support/", title: Contact and support, text: "Questions, partnerships, clinic requests and range help", words: "contact, help, email, ticket, clinic, range" }
+- { url: "/support/", title: Contact us, text: "Questions, partnerships, clinic requests and range help", words: "contact, help, email, ticket, clinic, range" }
 - { url: "/privacy/", title: Privacy, text: "What we collect, and how to have it deleted", words: "privacy policy, privacy notice, data, cookies, delete" }
 - { url: "https://wiki.visiutrgv.org/", title: VISI Wiki, text: "How our services work, workshops and reference pages", words: "docs, documentation, guides, tutorials" }
