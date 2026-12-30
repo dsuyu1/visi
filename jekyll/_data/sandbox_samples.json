@@ -1,7 +1,1139 @@
 {
-  "generated": "2026-12-30T06:40:16Z",
+  "generated": "2026-12-30T12:40:16Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "2a1065663ce4c7d0da94ae5b25cecf0a30b04cc14fd4ccb2d6220fd1fa28e01c",
+      "md5": "f771a22e722ec23ff12de02b73ff93ba",
+      "sha1": "95f0a88beb6ebdf307003ab04390e3e32baa6ec4",
+      "file_type": "exe",
+      "size": 87415607,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-30",
+      "runs": 1,
+      "family": "AkiraStealer",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "suspicious",
+      "assessment": {
+        "result": "suspicious",
+        "ran": true,
+        "why": "Something here is unusual for an ordinary program, but it is not enough to call it malware.",
+        "reasons": [
+          "It looked for signs of a sandbox or a virtual machine (CAPE, 8 signatures)",
+          "CAPE's YARA rules matched the file or its memory",
+          "CAPE's own score for the run is high"
+        ]
+      },
+      "malscore": 9,
+      "attack": [
+        "T1012",
+        "T1082"
+      ],
+      "signatures": [
+        {
+          "name": "antivm_checks_available_memory",
+          "description": "Checks available memory",
+          "severity": 1
+        },
+        {
+          "name": "dead_connect",
+          "description": "Attempts to connect to a dead IP:Port (2 unique times)",
+          "severity": 1
+        },
+        {
+          "name": "queries_keyboard_layout",
+          "description": "Queries the keyboard layout",
+          "severity": 1
+        },
+        {
+          "name": "queries_locale_api",
+          "description": "Queries the computer locale (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "overlay",
+          "description": "Sample contains Overlay data",
+          "severity": 1
+        },
+        {
+          "name": "accesses_public_folder",
+          "description": "A file was accessed within the Public folder.",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "antivm_network_adapters",
+          "description": "Checks adapter addresses which can be used to detect virtual network interfaces",
+          "severity": 1
+        },
+        {
+          "name": "dll_load_uncommon_file_types",
+          "description": "A file with an unusual extension was attempted to be loaded as a DLL.",
+          "severity": 1
+        },
+        {
+          "name": "driver_filtermanager",
+          "description": "Attempts to make use of the Filter Manager",
+          "severity": 1
+        },
+        {
+          "name": "language_check_registry",
+          "description": "Checks system language via registry key (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "uiautomationcore_load",
+          "description": "Process loads UIAutomationCore.dll, potentially for evasion or execution.",
+          "severity": 1
+        },
+        {
+          "name": "anomalous_deletefile",
+          "description": "Anomalous file deletion behavior detected (10+)",
+          "severity": 2
+        },
+        {
+          "name": "mouse_movement_detect",
+          "description": "Checks for mouse movement",
+          "severity": 2
+        },
+        {
+          "name": "antisandbox_system_parameters_info",
+          "description": "Queries or modifies system parameters associated with user presence detection or sandbox evasion",
+          "severity": 2
+        },
+        {
+          "name": "privilege_elevation_check",
+          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
+          "severity": 2
+        },
+        {
+          "name": "mountpoints_volume_discovery",
+          "description": "Queries the mount points and then resolves volume paths to enumerate storage devices",
+          "severity": 2
+        },
+        {
+          "name": "dllload_suspicious_directory",
+          "description": "A DLL was loaded from a suspicious directory",
+          "severity": 2
+        },
+        {
+          "name": "allocated_memory_protection_noaccess",
+          "description": "Allocated memory and changed its protection to PAGE_NOACCESS, may be used to hide payloads from memory scanners or to trigger an access violation for exception-driven execution",
+          "severity": 2
+        },
+        {
+          "name": "per_file_acl_token_check",
+          "description": "Performs high-volume NtQueryInformationToken calls for TokenUser and TokenGroups, indicative of wiper/ransomware checking whether it has write permission to each file",
+          "severity": 2
+        },
+        {
+          "name": "creates_suspended_process",
+          "description": "Creates a process in a suspended state, likely for injection",
+          "severity": 2
+        },
+        {
+          "name": "resumethread_remote_process",
+          "description": "Resumed a thread in another process",
+          "severity": 2
+        },
+        {
+          "name": "injection_write_process",
+          "description": "Writes to the memory another process",
+          "severity": 2
+        },
+        {
+          "name": "reads_memory_remote_process",
+          "description": "Reads from the memory of another process",
+          "severity": 2
+        },
+        {
+          "name": "reads_self",
+          "description": "Reads data out of its own binary image",
+          "severity": 2
+        },
+        {
+          "name": "accesses_recyclebin",
+          "description": "Manipulates data from or to the Recycle Bin",
+          "severity": 2
+        },
+        {
+          "name": "stealth_window",
+          "description": "A process created a hidden window",
+          "severity": 2
+        },
+        {
+          "name": "terminates_remote_process",
+          "description": "Terminates another process",
+          "severity": 2
+        },
+        {
+          "name": "pe_section_vsize_rsize_anomaly",
+          "description": "A PE section has a virtual size significantly larger than its raw size, consistent with packed code expanding into virtual memory at runtime",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "contains_pe_overlay",
+          "description": "The PE file contains an overlay",
+          "severity": 2
+        },
+        {
+          "name": "discover_registry_mount_points",
+          "description": "Queries registry mount points to identify historical or connected removable/network drives",
+          "severity": 2
+        },
+        {
+          "name": "injection_rwx",
+          "description": "Creates RWX memory",
+          "severity": 2
+        },
+        {
+          "name": "hardware_id_profiling",
+          "description": "Queries the Volume Serial Number or Physical Hardware ID, possibly for anti-sandbox, <user> profiling or environmental keying",
+          "severity": 3
+        },
+        {
+          "name": "antisandbox_windows_activation",
+          "description": "Queries Windows licensing, activation, or genuine status, possibly to detect unactivated sandbox or analysis environments.",
+          "severity": 3
+        },
+        {
+          "name": "antivm_display",
+          "description": "Attempts to query display device information, possibly to determine if the process is running in a virtualized environment",
+          "severity": 3
+        },
+        {
+          "name": "antivm_generic_system",
+          "description": "Checks the system manufacturer, likely for anti-virtualization",
+          "severity": 3
+        },
+        {
+          "name": "physical_drive_access",
+          "description": "Attempted to write directly to a physical drive",
+          "severity": 3
+        },
+        {
+          "name": "suspicious_iocontrol_codes",
+          "description": "Uses suspicious IO control codes, indicative of disk enumeration or a bootkit/wiper",
+          "severity": 3
+        },
+        {
+          "name": "mountpoint_manager_access",
+          "description": "Repeatedly opens the MountPointManager device to enumerate drive letters and resolve volume paths to discover all attached drives and network shares",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [
+          "postprocesser.com"
+        ],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [
+          {
+            "type": "A",
+            "request": "postprocesser.com"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "postprocesser.com",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          }
+        ]
+      },
+      "files": {
+        "dropped": [
+          {
+            "sha256": "b393f05e8ff919ef071181050e1873c9a776e1a0ae8329aefff7007d0cadf592",
+            "name": "nsis7z.dll",
+            "type": "PE32 executable (DLL) (GUI) Intel 80386, for MS Windows",
+            "size": 434176
+          },
+          {
+            "sha256": "aad01123ea1a607efc9b4b523c268a92d33e7f10a9e17026840c1a909c81f26e",
+            "name": "app-64.7z",
+            "type": "7-zip archive data, version 0.4",
+            "size": 86973199
+          },
+          {
+            "sha256": "c16ee3cc1aa0d1669a839428ef26869d7a3844a43df505377b85077e1db14396",
+            "name": "LICENSES.chromium.html",
+            "type": "HTML document text HTML document, ASCII text",
+            "size": 15102119
+          },
+          {
+            "sha256": "5070de99fbd8a48378543511fb7a072f85bf36f94b4f4e1d420d54be1435d6f1",
+            "name": "icudtl.dat",
+            "type": "data",
+            "size": 10467680
+          },
+          {
+            "sha256": "2bc35d18af85b3c7004a6e1e02591f5db4430a2f334f5c4be3c0a0e04837d9ae",
+            "name": "ml.pak",
+            "type": "data",
+            "size": 1620930
+          },
+          {
+            "sha256": "76938de8f9377f9dff4672d7f43e233e42bc2053b17e2764115b18f8de47bfa7",
+            "name": "kn.pak",
+            "type": "data",
+            "size": 1569200
+          },
+          {
+            "sha256": "bb19f47ad91101332c37cb7820a527342b705a6e1863f54edb66c032e993061b",
+            "name": "hi.pak",
+            "type": "data",
+            "size": 1449271
+          },
+          {
+            "sha256": "b4ada9665be5c9d9fe4254bff291978dfb50c2b22a7149faf9b9c3f470f0d32f",
+            "name": "bn.pak",
+            "type": "data",
+            "size": 1388484
+          },
+          {
+            "sha256": "11e4ab3cfa421ea0d4d0971b038a6e7a254094fa6dfe9b8f65fd1572f36bcabb",
+            "name": "gu.pak",
+            "type": "data",
+            "size": 1370481
+          },
+          {
+            "sha256": "5dee369e9366bfcc4fc95aec6c58b915933efd72c718d56802e35e8af5a880a0",
+            "name": "mr.pak",
+            "type": "data",
+            "size": 1341039
+          },
+          {
+            "sha256": "dc27d24e9afd24124abca6dca1a362462851267902fe6493ff3165a1c5aab69f",
+            "name": "el.pak",
+            "type": "data",
+            "size": 1183448
+          },
+          {
+            "sha256": "447e788b9d36e6219ba1319a0831d4ea1c1e5e90c7db88bd7a6e6845d2a27d44",
+            "name": "ru.pak",
+            "type": "data",
+            "size": 1099996
+          },
+          {
+            "sha256": "f2a46c4ee04330ef49f6acc62c26ed7ec57dfe124aa386e08c5b582832c4000e",
+            "name": "bg.pak",
+            "type": "data",
+            "size": 1076101
+          },
+          {
+            "sha256": "9f496fc52f3eb9287ccb2898bed7284bac9f0f8a05cf27a448bf1f3d8d0486b0",
+            "name": "iconcache_32.db",
+            "type": "data",
+            "size": 1048576
+          },
+          {
+            "sha256": "6b050deccd06de33dfc9abe68dd2e256b0838be7bd91f926c03f4edfc6b32cf6",
+            "name": "ar.pak",
+            "type": "data",
+            "size": 1041368
+          },
+          {
+            "sha256": "495d6d9570cd7a4d8099968b6f315b80d13719d822cedf6d7c3dc00ae85efb56",
+            "name": "fa.pak",
+            "type": "data",
+            "size": 969338
+          },
+          {
+            "sha256": "c348b68d8a552f5b7c074d424ecb54ab19aac93e17b61295b36ac10315da5ced",
+            "name": "am.pak",
+            "type": "data",
+            "size": 943438
+          },
+          {
+            "sha256": "3bf33db3a0232d8e7306450254a452b0f731bb6ed2bdd76979d8fafd65416900",
+            "name": "he.pak",
+            "type": "data",
+            "size": 849479
+          },
+          {
+            "sha256": "0369673208ec4758abfed3094e5be0331877fe66af0c1beef6f9d8e7883b769c",
+            "name": "ja.pak",
+            "type": "data",
+            "size": 772317
+          },
+          {
+            "sha256": "6d648211ff3a6801e049c9a3931afaf3007857b2872e55ae11e19849180d19da",
+            "name": "lt.pak",
+            "type": "data",
+            "size": 711093
+          },
+          {
+            "sha256": "b16771adf895df173370d3f3e7411545d01d5ffa0bea4f5061a2a1ded9dcefe7",
+            "name": "lv.pak",
+            "type": "data",
+            "size": 708778
+          },
+          {
+            "sha256": "501569c5e74285231b41d067e0ea28972ef0ab7b269886485cf1b42cd78cbd1d",
+            "name": "hu.pak",
+            "type": "data",
+            "size": 701137
+          },
+          {
+            "sha256": "9ff765a541603297f1c1ad2ddc53d282e30f185b2eda4ea981c84d2127bfd31d",
+            "name": "fr.pak",
+            "type": "data",
+            "size": 698781
+          },
+          {
+            "sha256": "abdebceb4dd71f603cea0e9362943ddc4eb4e65fa0ad417f0958121fc5b2660b",
+            "name": "sk.pak",
+            "type": "data",
+            "size": 691249
+          },
+          {
+            "sha256": "609f32e921928b33de0f007e7db6f0ff12f411fbbcb85b0596e4f674bcc6d399",
+            "name": "cs.pak",
+            "type": "data",
+            "size": 679853
+          },
+          {
+            "sha256": "d22e7666c9c66df8a5bee3b8040a0f9dafe15e9cf908b6712eb5a26812218a93",
+            "name": "pl.pak",
+            "type": "data",
+            "size": 679487
+          },
+          {
+            "sha256": "48884f90e800b0b0803ddaa0bbebbea1292bf8e1bb5ee8f035a79371bef7ac2b",
+            "name": "fil.pak",
+            "type": "data",
+            "size": 678665
+          },
+          {
+            "sha256": "205ea8cc0b368426f06c533b636a2845e66e3f7932aa6a680645e79de15edff3",
+            "name": "ro.pak",
+            "type": "data",
+            "size": 664148
+          },
+          {
+            "sha256": "52426fb8fc82d1ed28797ccb62b7fe14f123cddf011f5d5875b076cdb0c33695",
+            "name": "sl.pak",
+            "type": "data",
+            "size": 662044
+          },
+          {
+            "sha256": "06b1bba011530d78f5cd5d38c54f1e96d49dfb97d582112761002d8e99eddff8",
+            "name": "de.pak",
+            "type": "data",
+            "size": 656128
+          },
+          {
+            "sha256": "46a7488ffcb9d7d8b2d9b93ba035ec46fc950dc936a03617ab2606294851c650",
+            "name": "ca.pak",
+            "type": "data",
+            "size": 655698
+          },
+          {
+            "sha256": "b8ecd18ce8601686ef64129c77f5307d0c60656d27eede7a23b4f3947647b302",
+            "name": "ko.pak",
+            "type": "data",
+            "size": 655475
+          },
+          {
+            "sha256": "fe9ef06fbd137dd08a78661ac242a716e9efba4a2ecb0e8ddaf15b65c524f956",
+            "name": "hr.pak",
+            "type": "data",
+            "size": 654778
+          },
+          {
+            "sha256": "fcff3af49b63faf72e07c36240887420a0041f27645bad58c5462c29b471988c",
+            "name": "es-419.pak",
+            "type": "data",
+            "size": 646211
+          },
+          {
+            "sha256": "0668fe4b1abb52581cbd0068cb9ee71023dc844e2f830e531a6302de24933bbf",
+            "name": "es.pak",
+            "type": "data",
+            "size": 643823
+          },
+          {
+            "sha256": "b727b377a6ccf25952189c59ef175c213dd1e29e896b6b5fdfacd024c711ac93",
+            "name": "pt-PT.pak",
+            "type": "data",
+            "size": 640581
+          },
+          {
+            "sha256": "d5370596d47bad2a2c930688e7f67970381e63b3ae37384b77fd0b631eec3725",
+            "name": "pt-BR.pak",
+            "type": "data",
+            "size": 636897
+          },
+          {
+            "sha256": "fb06883d2e2986f407c2fda6fb9a582d7b3a3d32f8864cb5d6655018f908c20f",
+            "name": "it.pak",
+            "type": "data",
+            "size": 634809
+          },
+          {
+            "sha256": "3f33e371a8be4ec3946a6cd484d73260abad36c29560773158f03028be444a8b",
+            "name": "da.pak",
+            "type": "data",
+            "size": 612505
+          },
+          {
+            "sha256": "5af99080b311e15a19f9988779a1cdd939a7fb9b98bf093fca324eeb58b39602",
+            "name": "ms.pak",
+            "type": "data",
+            "size": 609653
+          }
+        ],
+        "written": [
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\System.dll",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\app-64.7z",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\nsis7z.dll",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\resources",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\chrome_100_percent.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\chrome_200_percent.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\icudtl.dat",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\LICENSE.electron.txt",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\LICENSES.chromium.html",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\af.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\am.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ar.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\bg.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\bn.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ca.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\cs.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\da.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\de.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\el.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\en-GB.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\en-US.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\es-419.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\es.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\et.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\fa.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\fi.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\fil.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\fr.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\gu.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\he.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\hi.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\hr.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\hu.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\id.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\it.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ja.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\kn.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ko.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\lt.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\lv.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ml.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\mr.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ms.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\nb.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\nl.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\pl.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\pt-BR.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\pt-PT.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ro.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ru.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\sk.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\sl.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\sr.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\sv.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\sw.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\ta.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\te.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\th.pak",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp\\7z-out\\locales\\tr.pak"
+        ],
+        "deleted": [
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nsmA554.tmp",
+          "C:\\Users\\<user>\\AppData\\Local\\Temp\\nshA620.tmp",
+          "C:\\Users\\<user>\\AppData\\Roaming\\index\\8e072e08-357c-4410-9306-e688e8a60667.tmp",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\CloudStore\\windows.data.apps.packagedproducts\\data.dat",
+          "C:\\Users\\<user>\\AppData\\Local\\Packages\\Microsoft.XboxGamingOverlay_8wekyb3d8bbwe\\LocalCache\\KnownGameList.bin",
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\GameDVR\\KnownGameList.update"
+        ]
+      },
+      "registry_written": [
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Shell Extensions\\Cached\\{40DD6E20-7C17-11CE-A804-00AA003CA9F6} {000214FC-0000-0000-C000-000000000046} 0xFFFF",
+        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\SystemProtectedUserData\\S-1-5-21-1307227024-2560622824-3020216-1002\\AnyoneRead\\ScaleFactors\\ScaleFactors",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\53851394\\{1D440466-2022-4657-91A3-D7C94B5C3576}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\53851394\\{1D440466-2022-4657-91A3-D7C94B5C3576}\\data",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Applets\\SysTray\\Services",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{E5779DD5-AF79-451C-BE64-E3294511BC43}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{E5779DD5-AF79-451C-BE64-E3294511BC43}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{E5779DD5-AF79-451C-BE64-E3294511BC43}\\data",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\Cloud\\default$windows.data.apps.packagedproducts\\windows.data.apps.packagedproducts",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\Cloud\\default$windows.data.apps.packagedproducts\\windows.data.apps.packagedproducts\\Data",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Cortana\\IsAvailable",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\AggregateResults\\10.0.26200.6584\\data",
+        "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\15126255376247904255\\Publisher",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\StuckRects3\\Settings",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Streams\\Desktop\\TaskbarWinXP",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\FFlags",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\Mode",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\LogicalViewMode",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\IconSize",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\Sort",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\GroupView",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\GroupByKey:FMTID",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\GroupByKey:PID",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\GroupByDirection",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{5D9BC4C3-C4A3-40C1-8D17-B4FAD11043CC}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{5D9BC4C3-C4A3-40C1-8D17-B4FAD11043CC}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{5D9BC4C3-C4A3-40C1-8D17-B4FAD11043CC}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{00A31FE6-D677-4C82-A2FF-FD01E97054BC}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{00A31FE6-D677-4C82-A2FF-FD01E97054BC}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{00A31FE6-D677-4C82-A2FF-FD01E97054BC}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{06F1E9B3-0FE1-413D-AA11-0D3EA9BB2F6B}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{06F1E9B3-0FE1-413D-AA11-0D3EA9BB2F6B}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{06F1E9B3-0FE1-413D-AA11-0D3EA9BB2F6B}\\data",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced\\TaskbarStateLastRun",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Discardable\\PostSetup\\Component Categories64\\{00021492-0000-0000-C000-000000000046}\\Enum\\Implementing",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Security and Maintenance\\Checks\\{852FB1F8-5CC6-4567-9C0E-7C330F8807C2}.check.100\\CheckSetting",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Security and Maintenance\\Checks\\{C8E6F269-B90A-4053-A3BE-499AFCEC98C4}.check.0\\CheckSetting",
+        "HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\SyncMgr\\StartAtLogin",
+        "HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\SyncMgr\\HandlerInstances\\{750FDF10-2A26-11D1-A3EA-080036587F03}\\SyncTime",
+        "HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\SyncMgr\\HandlerInstances\\{750FDF10-2A26-11D1-A3EA-080036587F03}\\Enabled",
+        "HKEY_CURRENT_USER\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\CurrentVersion\\SyncMgr\\HandlerInstances\\{750FDF10-2A26-11D1-A3EA-080036587F03}\\Connected",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{A77225D6-DD2A-4BB2-BB36-9560243336E8}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{A77225D6-DD2A-4BB2-BB36-9560243336E8}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{2E8614E6-4933-48F7-9483-8E2D7350030A}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{2E8614E6-4933-48F7-9483-8E2D7350030A}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{2E8614E6-4933-48F7-9483-8E2D7350030A}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\53851394\\{5E973D87-1F19-4093-9BEB-BA1325BFA2B8}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\53851394\\{5E973D87-1F19-4093-9BEB-BA1325BFA2B8}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{8B363464-3467-4409-A314-45B1928EDCA8}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{8B363464-3467-4409-A314-45B1928EDCA8}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{8B363464-3467-4409-A314-45B1928EDCA8}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{33653138-9783-44D1-B28D-26B49D6D6691}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{33653138-9783-44D1-B28D-26B49D6D6691}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{33653138-9783-44D1-B28D-26B49D6D6691}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{4508847E-04B3-4084-981C-F7CBDC749C1C}",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{4508847E-04B3-4084-981C-F7CBDC749C1C}\\(Default)",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{4508847E-04B3-4084-981C-F7CBDC749C1C}\\data",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\AggregateResults\\10.0.26200.6584",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\Software\\Microsoft\\TIP\\TestResults\\41982798\\{61D620EF-FD8C-45AF-A113-EBACC71617DE}"
+      ],
+      "mutexes": [
+        "Local\\TIP:53851394:{1D440466-2022-4657-91A3-D7C94B5C3576}",
+        "69884752-95BE-4032-8AF1-B300F0E2CB97-Mutex",
+        "Local\\TIP:41982798:{E5779DD5-AF79-451C-BE64-E3294511BC43}",
+        "\\Sessions\\1\\BaseNamedObjects\\CDPUserSvc_Ready_db7a3b24-68b7-4c2e-8335-533dd99ee0f6_S-1-5-21-1307227024-2560622824-3020216-1002",
+        "StoreCacheInit_Mutex",
+        "__OMADM_NAMED_MUTEX__",
+        "Microsoft.Windows.Health.TestInProduction.RegistryStore.AggregateResults",
+        "CDBurnNotify",
+        "Global\\CDBurnExclusive",
+        "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_idx.db!IconCacheInit",
+        "Local\\TIP:41982798:{5D9BC4C3-C4A3-40C1-8D17-B4FAD11043CC}",
+        "Local\\TIP:41982798:{00A31FE6-D677-4C82-A2FF-FD01E97054BC}",
+        "Local\\TIP:41982798:{06F1E9B3-0FE1-413D-AA11-0D3EA9BB2F6B}",
+        "Local\\SyncServiceThread"
+      ],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\2a1065663ce4c7d0da94.exe\"",
+        "C:\\Users\\<user>\\AppData\\Local\\Temp\\37NRiq2qxFG7TaO5nwBgrdjCAOp\\index.exe",
+        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{69B7FE84-6361-4423-B948-1D64820B1E96}",
+        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{133EAC4F-5891-4D04-BADA-D84870380A80}",
+        "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{67448A91-FEE7-410C-A286-966FF69C1469}",
+        "\"C:\\Program Files\\WindowsApps\\MicrosoftWindows.Client.WebExperience_424.1301.270.9_x64__cw5n1h2txyewy\\Dashboard\\Widgets.exe\" -ServerName:Microsoft.Windows.DashboardServer",
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\37NRiq2qxFG7TaO5nwBgrdjCAOp\\index.exe\" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --user-data-dir=\"C:\\Users\\<user>\\AppData\\Roaming\\index\" --field-trial-handle=1820,i,3899317344821643963,3874603708023356353,262144 --enable-features=EnableTransparentHwndEnlargement,PdfUseShowSaveFilePicker --disable-features=LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGet",
+        "C:\\WINDOWS\\System32\\mobsync.exe -Embedding",
+        "C:\\WINDOWS\\system32\\WerFault.exe -u -p 1140 -s 2632"
+      ],
+      "totals": {
+        "processes": 9,
+        "written": 150,
+        "deleted": 6,
+        "registry_written": 71,
+        "mutexes": 14
+      },
+      "background": {
+        "processes": {
+          "count": 7,
+          "list": [
+            "C:\\WINDOWS\\system32\\svchost.exe -k DcomLaunch -p",
+            "C:\\WINDOWS\\Explorer.EXE",
+            "C:\\WINDOWS\\system32\\DllHost.exe /Processid:{AB8902B4-09CA-4BB6-B78D-A8F59079A8D5}",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -secured -Embedding",
+            "C:\\WINDOWS\\system32\\svchost.exe -k netsvcs -p",
+            "wmiadap.exe /F /T /R",
+            "C:\\WINDOWS\\system32\\wbem\\wmiprvse.exe -Embedding"
+          ]
+        },
+        "deleted": {
+          "count": 14,
+          "list": [
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x000000000000000c.db",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.h",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\wbem\\Performance\\WmiApRpl_new.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\0009",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl",
+            "C:\\Windows\\INF\\WmiApRpl.ini",
+            "C:\\Windows\\INF\\WmiApRpl\\WmiApRpl.h\\WmiApRpl.ini",
+            "C:\\Windows\\System32\\PerfStringBackup.TMP",
+            "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\Caches\\{3DA71D5A-20CC-432F-A115-DFE92379E91F}.3.ver0x000000000000000d.db"
+          ]
+        },
+        "registry_written": {
+          "count": 44,
+          "list": [
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\IconLayouts",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\Shell\\Bags\\1\\Desktop\\IconNameVersion",
+            "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\CloudStore\\Store\\DefaultAccount\\CloudCacheInvalidator\\6afe800c-34c4-1cab-5a87-6a6cd4905647",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\15126255376247904255\\ExecutablePath",
+            "HKEY_CURRENT_USER\\Control Panel\\NotifyIconSettings\\10185496632332922706\\ExecutablePath",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Updating",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Perflib\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\First Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Counter",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\Last Help",
+            "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Services\\WmiApRpl\\Performance\\PerfIniFile",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Data",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\WDM\\DREDGE",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\DREDGE\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refresh",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\PROVIDERS\\Performance\\Performance Refreshed",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\kernelbase.dll[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\en-US\\kernelbase.dll.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\ACPI.sys[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\ACPI.sys.mui[ACPIMOFResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\vioscsi.inf_amd64_24727626b1893093\\vioscsi.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\ndis.sys[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\system32\\drivers\\en-US\\ndis.sys.mui[MofResourceName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\pacer.sys[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\pacer.sys.mui[PschedMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\mssmbios.sys[MofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\HDAudBus.sys[HDAudioMofName]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\processr.sys[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\en-US\\processr.sys.mui[PROCESSORWMI]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\DriverStore\\FileRepository\\netkvm.inf_amd64_9549f21367c38756\\netkvm.sys[NdisMofResource]",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\WDM\\C:\\WINDOWS\\System32\\drivers\\monitor.sys[MonitorWMI]",
+            "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\WBEM\\Tracing\\Providers\\WMIProv @ root/wmi",
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Wbem\\Tracing\\Providers\\WMIProv @ root/wmi\\134431076454182347"
+          ]
+        },
+        "mutexes": {
+          "count": 66,
+          "list": [
+            "Local\\SM0:7140:168:WilStaging_02",
+            "Local\\SM0:7140:64:WilError_03",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwWriterMutex",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_16.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_32.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_48.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_96.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_256.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_768.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_1280.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_1920.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_2560.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_sr.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_wide.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_exif.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_wide_alternate.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_custom_stream.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!ThumbnailCacheInit",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!rwReaderRefs",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!4a0",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!4f8",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!418",
+            "Local\\SM0:7040:304:WilStaging_02",
+            "Local\\SM0:1140:304:WilStaging_02",
+            "CicLoadWinStaWinSta0",
+            "Local\\MSCTF.CtfMonitorInstMutexDefault1",
+            "Local\\SM0:2880:304:WilStaging_02",
+            "Local\\SM0:3848:304:WilStaging_02",
+            "Local\\SM0:3848:120:WilError_03",
+            "Local\\SM0:2232:304:WilStaging_02",
+            "Local\\SM0:6708:304:WilStaging_02",
+            "Local\\SM0:6312:120:WilError_03",
+            "Local\\SM0:6312:304:WilStaging_02",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_idx.db!rwWriterMutex",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_16.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_32.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_48.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_96.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_256.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_768.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_1280.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_1920.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_2560.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_sr.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_wide.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_exif.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_wide_alternate.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_custom_stream.db!dfMaintainer",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:iconcache_idx.db!rwReaderRefs",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!127d8",
+            "Global\\C::Users:<user>:AppData:Local:Microsoft:Windows:Explorer:thumbcache_idx.db!131c8",
+            "Local\\SM0:2712:304:WilStaging_02",
+            "Local\\SM0:6080:304:WilStaging_02",
+            "Local\\SM0:352:304:WilStaging_02",
+            "Local\\SM0:6796:304:WilStaging_02",
+            "Local\\SM0:2256:304:WilStaging_02",
+            "Local\\SM0:6972:304:WilStaging_02",
+            "Local\\SM0:3556:304:WilStaging_02",
+            "Local\\SM0:6152:304:WilStaging_02",
+            "Local\\SM0:5012:304:WilStaging_02",
+            "Local\\SM0:2532:304:WilStaging_02",
+            "Local\\SM0:6592:304:WilStaging_02",
+            "Local\\SM0:7092:304:WilStaging_02",
+            "Global\\ADAP_WMI_ENTRY",
+            "Global\\RefreshRA_Mutex",
+            "Global\\RefreshRA_Mutex_Lib"
+          ]
+        },
+        "dropped": {
+          "count": 5,
+          "list": [
+            "thumbcache_256.db 80105efd25c5cff69aae3c7b02c9ec8566ffb794d7205df22a98fb769f4ed93b",
+            "thumbcache_32.db 5b535fb9eafee23609ef39493240d794bdcf485a0cc4dcdc6726f6ca5612ac9f",
+            "WmiApRpl.ini c20b11dff802aa472265f4e9f330244ec4aca81b0009f6efcb2cf8a36086f390",
+            "thumbcache_idx.db d45d43295f4c1a879b8460d7ec93c4350bacf76b8a16000a56f49d724b0610d0",
+            "WmiApRpl.h ae2b6236d3eeb4822835714ae9444e5dcd21bc60f7a909f2962c43bc743c7b15"
+          ]
+        }
+      },
+      "cut": [
+        "written",
+        "mutexes"
+      ],
+      "details": {
+        "ssdeep": "1572864:SYxcOLGCLFKT4frjjVGe0s5N9TTVizaqpYlnaqunBEQXTmwRWDGA7:1JJhKk0ezBTViznWZaFnBuIub7",
+        "imphash": "b34f154ec913d2d2c435cbd644e91687",
+        "type": "PE32 executable (GUI) Intel 80386, for MS Windows, Nullsoft Installer self-extracting archive, 5 sections",
+        "kind": "executable",
+        "entry": "0x338f",
+        "compiled": "2018-12-15T22:26:14Z",
+        "subsystem": "graphical",
+        "linker": "6.0",
+        "arch": "x86",
+        "tlsh": "T1D91833D0CEF06160C532B337B840793C3AE85E4EAD8580B54E6FF45D359C2D5AAAE71A",
+        "compiler": [
+          "Microsoft Visual C++, Visual Studio 6.0"
+        ],
+        "libraries": [
+          "KERNEL32.dll",
+          "USER32.dll",
+          "GDI32.dll",
+          "SHELL32.dll",
+          "ADVAPI32.dll",
+          "COMCTL32.dll",
+          "ole32.dll"
+        ],
+        "packer": [
+          "NSIS installer"
+        ],
+        "overlay": 87273271,
+        "sections_total": 5,
+        "imports_total": 165,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 26624,
+            "virtual_size": 26151,
+            "entropy": 6.45,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 5632,
+            "virtual_size": 5282,
+            "entropy": 5.03,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 1536,
+            "virtual_size": 462840,
+            "entropy": 4.04,
+            "flags": "rw"
+          },
+          {
+            "name": ".ndata",
+            "size": 0,
+            "virtual_size": 589824,
+            "entropy": 0,
+            "flags": "rw"
+          },
+          {
+            "name": ".rsrc",
+            "size": 107520,
+            "virtual_size": 107184,
+            "entropy": 3.81,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "KERNEL32.dll",
+            "count": 65,
+            "names": [
+              "SetEnvironmentVariableW",
+              "SetFileAttributesW",
+              "Sleep",
+              "GetTickCount",
+              "GetFileSize",
+              "GetModuleFileNameW",
+              "GetCurrentProcess",
+              "CopyFileW",
+              "SetCurrentDirectoryW",
+              "GetFileAttributesW",
+              "GetWindowsDirectoryW",
+              "GetTempPathW",
+              "GetCommandLineW",
+              "GetVersion",
+              "SetErrorMode",
+              "lstrlenW",
+              "lstrcpynW",
+              "GetDiskFreeSpaceW",
+              "ExitProcess",
+              "GetShortPathNameW",
+              "CreateThread",
+              "GetLastError",
+              "CreateDirectoryW",
+              "CreateProcessW",
+              "RemoveDirectoryW",
+              "lstrcmpiA",
+              "CreateFileW",
+              "GetTempFileNameW",
+              "WriteFile",
+              "lstrcpyA",
+              "MoveFileExW",
+              "lstrcatW",
+              "GetSystemDirectoryW",
+              "GetProcAddress",
+              "GetModuleHandleA",
+              "GetExitCodeProcess",
+              "WaitForSingleObject",
+              "lstrcmpiW",
+              "MoveFileW",
+              "GetFullPathNameW",
+              "SetFileTime",
+              "SearchPathW",
+              "CompareFileTime",
+              "lstrcmpW",
+              "CloseHandle",
+              "ExpandEnvironmentStringsW",
+              "GlobalFree",
+              "GlobalLock",
+              "GlobalUnlock",
+              "GlobalAlloc",
+              "FindFirstFileW",
+              "FindNextFileW",
+              "DeleteFileW",
+              "SetFilePointer",
+              "ReadFile",
+              "FindClose",
+              "lstrlenA",
+              "MulDiv",
+              "MultiByteToWideChar",
+              "WideCharToMultiByte",
+              "GetPrivateProfileStringW",
+              "WritePrivateProfileStringW",
+              "FreeLibrary",
+              "LoadLibraryExW",
+              "GetModuleHandleW"
+            ]
+          },
+          {
+            "library": "USER32.dll",
+            "count": 65,
+            "names": [
+              "GetSystemMenu",
+              "SetClassLongW",
+              "EnableMenuItem",
+              "IsWindowEnabled",
+              "SetWindowPos",
+              "GetSysColor",
+              "GetWindowLongW",
+              "SetCursor",
+              "LoadCursorW",
+              "CheckDlgButton",
+              "GetMessagePos",
+              "LoadBitmapW",
+              "CallWindowProcW",
+              "IsWindowVisible",
+              "CloseClipboard",
+              "SetClipboardData",
+              "EmptyClipboard",
+              "OpenClipboard",
+              "ScreenToClient",
+              "GetWindowRect",
+              "GetDlgItem",
+              "GetSystemMetrics",
+              "SetDlgItemTextW",
+              "GetDlgItemTextW",
+              "MessageBoxIndirectW",
+              "CharPrevW",
+              "CharNextA",
+              "wsprintfA",
+              "DispatchMessageW",
+              "PeekMessageW",
+              "ReleaseDC",
+              "EnableWindow",
+              "InvalidateRect",
+              "SendMessageW",
+              "DefWindowProcW",
+              "BeginPaint",
+              "GetClientRect",
+              "FillRect",
+              "DrawTextW",
+              "EndDialog",
+              "RegisterClassW",
+              "SystemParametersInfoW",
+              "CreateWindowExW",
+              "GetClassInfoW",
+              "DialogBoxParamW",
+              "CharNextW",
+              "ExitWindowsEx",
+              "DestroyWindow",
+              "GetDC",
+              "SetTimer",
+              "SetWindowTextW",
+              "LoadImageW",
+              "SetForegroundWindow",
+              "ShowWindow",
+              "IsWindow",
+              "SetWindowLongW",
+              "FindWindowExW",
+              "TrackPopupMenu",
+              "AppendMenuW",
+              "CreatePopupMenu",
+              "EndPaint",
+              "CreateDialogParamW",
+              "SendMessageTimeoutW",
+              "wsprintfW",
+              "PostQuitMessage"
+            ]
+          },
+          {
+            "library": "GDI32.dll",
+            "count": 8,
+            "names": [
+              "SelectObject",
+              "SetBkMode",
+              "CreateFontIndirectW",
+              "SetTextColor",
+              "DeleteObject",
+              "GetDeviceCaps",
+              "CreateBrushIndirect",
+              "SetBkColor"
+            ]
+          },
+          {
+            "library": "SHELL32.dll",
+            "count": 6,
+            "names": [
+              "SHGetSpecialFolderLocation",
+              "ShellExecuteExW",
+              "SHGetPathFromIDListW",
+              "SHBrowseForFolderW",
+              "SHGetFileInfoW",
+              "SHFileOperationW"
+            ]
+          },
+          {
+            "library": "ADVAPI32.dll",
+            "count": 13,
+            "names": [
+              "AdjustTokenPrivileges",
+              "RegCreateKeyExW",
+              "RegOpenKeyExW",
+              "SetFileSecurityW",
+              "OpenProcessToken",
+              "LookupPrivilegeValueW"
+            ]
+          },
+          {
+            "library": "COMCTL32.dll",
+            "count": 4,
+            "names": []
+          },
+          {
+            "library": "ole32.dll",
+            "count": 4,
+            "names": []
+          }
+        ],
+        "version_info": {
+          "FileVersion": "1.0.0",
+          "ProductName": "index",
+          "LegalCopyright": "Copyright ? 2025 index"
+        }
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/2a1065663ce4c7d0da94ae5b25cecf0a30b04cc14fd4ccb2d6220fd1fa28e01c/",
+      "screens": {
+        "changed": true,
+        "list": [
+          {
+            "file": "2a1065663ce4c7d0da94ae5b25cecf0a30b04cc14fd4ccb2d6220fd1fa28e01c-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "2a29316e767bdd0dd691980d91fc9d21eecb78e73975f6c85c5c2e326e78a00b"
+          },
+          {
+            "file": "2a1065663ce4c7d0da94ae5b25cecf0a30b04cc14fd4ccb2d6220fd1fa28e01c-2.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "d0f798969383dc2d3c1faa6110aeed6c49379a6d8e337503b8539159bb73844b"
+          },
+          {
+            "file": "2a1065663ce4c7d0da94ae5b25cecf0a30b04cc14fd4ccb2d6220fd1fa28e01c-3.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "de01f789b394ef72e37e6714036dc7c41e5c6e834a769b6ba3279da08346bd70"
+          },
+          {
+            "file": "2a1065663ce4c7d0da94ae5b25cecf0a30b04cc14fd4ccb2d6220fd1fa28e01c-4.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "743e871a303029f1acaa73cbad81d1bc0d5e65e2b7169c7084624abd93131f53"
+          }
+        ]
+      }
+    },
     {
       "sha256": "cc2c7377a23928aa9e68e48d1f282dd2c77ccf7aaad98fa445f215b8c097e742",
       "md5": "cdbe0feb82b1caf164c7da42cb9a20be",
