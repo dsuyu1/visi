@@ -1,20 +1,24 @@
 {
-  "generated": "2026-12-30T06:40:11Z",
+  "generated": "2026-12-30T12:40:11Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 66,
-    "families": 40
+    "detonations": 67,
+    "families": 41
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 9,
+      "detonations": 10,
       "linux": 1,
-      "windows": 8,
+      "windows": 9,
       "families": [
         {
           "name": "AgentTesla",
+          "count": 1
+        },
+        {
+          "name": "AkiraStealer",
           "count": 1
         },
         {
@@ -56,14 +60,22 @@
           "count": 3
         },
         {
+          "id": "T1012",
+          "count": 1
+        },
+        {
           "id": "T1055",
+          "count": 1
+        },
+        {
+          "id": "T1082",
           "count": 1
         }
       ],
       "file_types": [
         {
           "type": "exe",
-          "count": 8
+          "count": 9
         },
         {
           "type": "elf",
