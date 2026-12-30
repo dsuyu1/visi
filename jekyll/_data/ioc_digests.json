@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "IoC digest Dec. 30, 2026",
+    "summary": "Sources reported 1,200 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 30. artex, PrivaraUnmask and TAJAPPS were the most common feed tags. CISA added 4 entries to the catalog on Dec. 29, affecting GLPI Project / Teclib GLPI, CAREL boss Supervisors, Validator Nu.Validator and pluginsGLPI GenericObject.",
+    "pdf": "/assets/threat-intel/ioc-digest-2026-12-30.pdf",
+    "size_kb": 61,
+    "indicators": 1200,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2026-12-30.csv",
+    "csv_kb": 303,
+    "stix": "/assets/threat-intel/ioc-digest-2026-12-30.stix.json",
+    "stix_kb": 761,
+    "s1": "/assets/threat-intel/ioc-digest-2026-12-30.s1.csv",
+    "s1_kb": 179,
+    "exported": 1200,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-29",
     "title": "IoC digest Dec. 29, 2026",
     "summary": "Sources reported 1,307 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 29. PrivaraUnmask, TAJAPPS and artex were the most common feed tags. Today's threat reports named AmcaStealer, Jayoraxed and Skuld, each in one report. CISA added 3 entries to the catalog on Dec. 28, affecting Six Apart Movable Type, SonicWall SMA1000 Appliances and Rocket Software Rocket Terminal Emulator.",
@@ -827,15 +847,7 @@
     "pdf": "/assets/threat-intel/ioc-digest-2026-11-30.pdf",
     "size_kb": 415,
     "indicators": 642,
-    "author": "Damian Villarreal",
-    "csv": "/assets/threat-intel/ioc-digest-2026-11-30.csv",
-    "csv_kb": 538,
-    "stix": "/assets/threat-intel/ioc-digest-2026-11-30.stix.json",
-    "stix_kb": 1246,
-    "exported": 1975,
-    "s1": "/assets/threat-intel/ioc-digest-2026-11-30.s1.csv",
-    "s1_kb": 328,
-    "score": "visi"
+    "author": "Damian Villarreal"
   },
   {
     "date": "2026-11-29",
