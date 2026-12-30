@@ -58,7 +58,7 @@
     };
     section('Top stories', issue.stories, storyItem, 'ol');
     section('Advisories', issue.advisories, linkItem, 'ul');
-    section('From the labs', issue.research, linkItem, 'ul');
+    section('Research', issue.research, linkItem, 'ul');
     return body;
   }
 

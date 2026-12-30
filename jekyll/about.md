@@ -11,8 +11,8 @@ wide: true
     </div>
     <div class="article-hero-body">
       <div class="article-hero-copy">
-        <h1 id="page-title">We’re a community-first cyber group.</h1>
-        <p class="lede">The Vaquero Information Security Initiative (VISI) is a cybersecurity student organization and 501(c)(3) nonprofit based in the Rio Grande Valley. We help students build practical skills, find mentorship, and give back to their communities.</p>
+        <h1 id="page-title">About VISI</h1>
+        <p class="lede">We’re a community-first cyber group. The Vaquero Information Security Initiative (VISI) is a cybersecurity student organization and 501(c)(3) nonprofit based in the Rio Grande Valley. We help students build practical skills, find mentorship, and give back to their communities.</p>
       </div>
       <div class="article-hero-media"><div class="hero-art"><img src="/home/group-photo.jpg" width="1080" height="810" alt="VISI members gathered for a group photo" fetchpriority="high"></div></div>
     </div>

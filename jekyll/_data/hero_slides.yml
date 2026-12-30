@@ -9,21 +9,21 @@
   secondary_url: /events/
 
 - label: VISI Hub
-  title: Build and learn in VISI Hub.
+  title: Remote labs
   description: Open a remote lab desktop, practice detection engineering, and find the tools you need for your next security project.
   image: hub/lab.webp
   action: Explore Hub services
   url: /#hub-title
 
 - label: Events
-  title: Learn alongside the VISI community.
+  title: Meet us
   description: Join a workshop, attend a student meetup, or connect with the cybersecurity community across the Rio Grande Valley.
   image: workshop-banner.webp
   action: Explore events
   url: /events/
 
 - label: VISI News
-  title: Follow what’s happening in security.
+  title: Security news
   description: Catch up on cybersecurity reporting, research, and advisories in the VISI Hub.
   image: hub/news-reading.webp
   action: Read VISI News
