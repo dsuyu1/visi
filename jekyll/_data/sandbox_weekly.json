@@ -1,20 +1,32 @@
 {
-  "generated": "2026-12-29T18:40:11Z",
+  "generated": "2026-12-30T06:40:11Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 61,
-    "families": 35
+    "detonations": 66,
+    "families": 40
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 4,
-      "linux": 0,
-      "windows": 4,
+      "detonations": 9,
+      "linux": 1,
+      "windows": 8,
       "families": [
         {
           "name": "AgentTesla",
+          "count": 1
+        },
+        {
+          "name": "BTMobRat",
+          "count": 1
+        },
+        {
+          "name": "GhostRAT",
+          "count": 1
+        },
+        {
+          "name": "Golroted",
           "count": 1
         },
         {
@@ -22,7 +34,15 @@
           "count": 1
         },
         {
+          "name": "Nemesis",
+          "count": 1
+        },
+        {
           "name": "OverlordRAT",
+          "count": 1
+        },
+        {
+          "name": "QuantLoader",
           "count": 1
         },
         {
@@ -33,7 +53,7 @@
       "techniques": [
         {
           "id": "T1547.001",
-          "count": 2
+          "count": 3
         },
         {
           "id": "T1055",
@@ -43,7 +63,11 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 4
+          "count": 8
+        },
+        {
+          "type": "elf",
+          "count": 1
         }
       ]
     },
