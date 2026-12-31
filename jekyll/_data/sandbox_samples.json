@@ -1,7 +1,585 @@
 {
-  "generated": "2026-12-30T12:40:16Z",
+  "generated": "2026-12-31T04:40:07Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4",
+      "md5": "f969491e75a9ffce6025666ad98c9b62",
+      "sha1": "465a19fe3bcdaf848052c64e1bbd37f35191d3d5",
+      "file_type": "elf",
+      "size": 1716004,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-30",
+      "runs": 1,
+      "family": "Tsunami",
+      "verdict": "malicious",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the Mirai configuration out of the file",
+          "It set a program in a temporary folder to start by itself",
+          "It set a program to start again by itself",
+          "It contacted a public address written into it, with no name lookup",
+          "It kept running in the background after it had seemed to finish"
+        ]
+      },
+      "malscore": null,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [
+          "45.63.64.249",
+          "129.213.23.99",
+          "138.197.78.18",
+          "106.14.242.136",
+          "46.149.233.35",
+          "14.116.153.82"
+        ],
+        "domains": [
+          "v.deutschland-zahlung.net",
+          "v.deutschland-zahlung.eu",
+          "rnd.exposedbotnets.ru",
+          "irc.shadow-mods.net",
+          "irc.de-zahlung.eu",
+          "p.shadow-mods.net",
+          "osboxes.org"
+        ],
+        "urls": [],
+        "contacted": [
+          "129.213.23.99:8080"
+        ],
+        "http": [],
+        "dns": [],
+        "indicators": [
+          {
+            "type": "ip",
+            "value": "45.63.64.249",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "ip",
+            "value": "129.213.23.99",
+            "sources": [
+              "configuration",
+              "network"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "ip",
+            "value": "138.197.78.18",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "ip",
+            "value": "106.14.242.136",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "ip",
+            "value": "46.149.233.35",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "ip",
+            "value": "14.116.153.82",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "v.deutschland-zahlung.net",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "v.deutschland-zahlung.eu",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "rnd.exposedbotnets.ru",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "irc.shadow-mods.net",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "irc.de-zahlung.eu",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "p.shadow-mods.net",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "osboxes.org",
+            "sources": [
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          }
+        ]
+      },
+      "files": {
+        "dropped": [],
+        "written": [
+          "/dev/shm/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+          "/run/lock/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+          "/tmp/.bawtz",
+          "/var/spool/cron/crontabs/tmp.7bui6u",
+          "/var/spool/cron/crontabs/tmp.GVitKX",
+          "/var/spool/cron/crontabs/tmp.M84LTK",
+          "/var/spool/cron/crontabs/tmp.RIp7jS",
+          "/var/tmp/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf"
+        ],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/libexec/qemu-binfmt/arm-binfmt-P <sample> <sample>",
+        "pidof -x strace",
+        "pidof -x tcpdump",
+        "grep <sample>",
+        "crontab -r",
+        "crontab -",
+        "cp -f <sample> /dev/shm/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "sh -c pidof -x strace &gt; /dev/null",
+        "sh -c pidof -x tcpdump &gt; /dev/null",
+        "sh -c crontab -r",
+        "sh -c crontab -l | grep <sample> | grep -v \"no cron\" || (crontab -l ; echo \"* * * * * <sample> &gt; /dev/null 2&gt;&amp;1 &amp;\")",
+        "sh -c cp -f <sample> /dev/shm/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "grep -v no cron",
+        "sh -c (echo \"nameserver 8.8.8.8\" &gt; /etc/resolv.conf) &gt; /dev/null 2&gt;&amp;1 &amp;",
+        "sh -c /bin/uname -n",
+        "/bin/uname -n",
+        "crontab -l",
+        "sh -c cp -f <sample> /var/tmp/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "cp -f <sample> /var/tmp/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "sh -c crontab -l | grep /dev/shm/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf | grep -v \"no cron\" || (crontab -l ; echo \"* * * * * /dev/shm/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf &gt; /dev/null 2&gt;&amp;1 &amp;\") | crontab -",
+        "sh -c cp -f <sample> /var/lock/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "sh -c crontab -l | grep /var/tmp/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf | grep -v \"no cron\" || (crontab -l ; echo \"* * * * * /var/tmp/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf &gt; /dev/null 2&gt;&amp;1 &amp;\") | crontab -",
+        "grep /dev/shm/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "grep /var/tmp/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "cp -f <sample> /var/lock/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "grep /var/lock/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf",
+        "sh -c crontab -l | grep /var/lock/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf | grep -v \"no cron\" || (crontab -l ; echo \"* * * * * /var/lock/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4.elf &gt; /dev/null 2&gt;&amp;1 &amp;\") | crontab -"
+      ],
+      "totals": {
+        "processes": 27,
+        "written": 8,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "ssdeep": "24576:iSiMtlatwCbCO4/L5Ky8ApwwG1Y239P6o3hODVqjzQiVA63dTV61fNvFDK:iSD/L5J2QVqPHA6tTINVK",
+        "telfhash": "t1ecd02b54aa80006555c0c11e0276b8350971a5a505d329f512d1bbcbe1cadd61592431",
+        "type": "ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV)",
+        "kind": "executable",
+        "entry": "0x82d8",
+        "linking": "static",
+        "arch": "arm, 32-bit little-endian",
+        "tlsh": "T1F0855B96FC81CF56D5E026BAFB1EE28933131B78E2DB31069A145730A7D799B0E3B501",
+        "sections_total": 0,
+        "imports_total": 0,
+        "stripped": true
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4/"
+    },
+    {
+      "sha256": "1a44bd2eae1c43f2ee12935754a25e3699287d6f167ee3d3d897e3599b9e3b49",
+      "md5": "23d1c77fda951022efe07a18e464d4d8",
+      "sha1": "5ebca53ddb154aeb53b783530fc64fb9dd5fef54",
+      "file_type": "elf",
+      "size": 9800,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2026-12-30",
+      "runs": 1,
+      "family": "Snowlight",
+      "verdict": "malicious",
+      "verdict_by": "sandbox",
+      "sandbox_verdict": "malicious",
+      "assessment": {
+        "result": "malicious",
+        "ran": true,
+        "why": "The evidence points to malware.",
+        "reasons": [
+          "Our reader took the VShell configuration out of the file"
+        ]
+      },
+      "malscore": null,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [
+          "jianzhimaao.com"
+        ],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [
+          {
+            "type": "A",
+            "request": "jianzhimaao.com"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "jianzhimaao.com",
+            "sources": [
+              "network",
+              "configuration"
+            ],
+            "confidence": "high",
+            "shared_service": false
+          }
+        ]
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "<sample>"
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "96:GqTVJWWGXzS6fH5ML09V1J9G8YmL+hrsrwegVekrf7mxaamBFBp8sBRnsH5vZAC:GqnWWHoZMWT1YmahrsnurfjTr8sbnsl",
+        "telfhash": "t112b09b025470515d9bf561781c2588971245c1a3c5415f505d51f7549a3f48d905cb55",
+        "type": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV)",
+        "kind": "executable",
+        "entry": "0x400b4c",
+        "linking": "dynamic",
+        "interpreter": "/lib64/ld-linux-x86-64.so.2",
+        "arch": "x86_64, 64-bit little-endian",
+        "tlsh": "T190122F47A2D0CE3FC8D953384467122472B794BEDF629723064915B53F427E81E6EB8B",
+        "compiler": [
+          "GCC: (GNU) 4.9.4",
+          "GCC: (Debian 4.8.4-1) 4.8.4"
+        ],
+        "libraries": [
+          "libc.so.6"
+        ],
+        "sections_total": 28,
+        "imports_total": 18,
+        "stripped": false,
+        "sections": [
+          {
+            "name": ".interp",
+            "size": 28,
+            "virtual_size": 28,
+            "entropy": 3.94,
+            "flags": "a"
+          },
+          {
+            "name": ".note.ABI-tag",
+            "size": 32,
+            "virtual_size": 32,
+            "entropy": 1.75,
+            "flags": "a"
+          },
+          {
+            "name": ".hash",
+            "size": 164,
+            "virtual_size": 164,
+            "entropy": 1.21,
+            "flags": "a"
+          },
+          {
+            "name": ".dynsym",
+            "size": 528,
+            "virtual_size": 528,
+            "entropy": 0.91,
+            "flags": "a"
+          },
+          {
+            "name": ".dynstr",
+            "size": 198,
+            "virtual_size": 198,
+            "entropy": 4.49,
+            "flags": "a"
+          },
+          {
+            "name": ".gnu.version",
+            "size": 44,
+            "virtual_size": 44,
+            "entropy": 1.12,
+            "flags": "a"
+          },
+          {
+            "name": ".gnu.version_r",
+            "size": 48,
+            "virtual_size": 48,
+            "entropy": 2.16,
+            "flags": "a"
+          },
+          {
+            "name": ".rela.dyn",
+            "size": 48,
+            "virtual_size": 48,
+            "entropy": 1.35,
+            "flags": "a"
+          },
+          {
+            "name": ".rela.plt",
+            "size": 432,
+            "virtual_size": 432,
+            "entropy": 1.53,
+            "flags": "a"
+          },
+          {
+            "name": ".init",
+            "size": 26,
+            "virtual_size": 26,
+            "entropy": 3.85,
+            "flags": "ax"
+          },
+          {
+            "name": ".plt",
+            "size": 304,
+            "virtual_size": 304,
+            "entropy": 3.8,
+            "flags": "ax"
+          },
+          {
+            "name": ".text",
+            "size": 882,
+            "virtual_size": 882,
+            "entropy": 5.86,
+            "flags": "ax"
+          },
+          {
+            "name": ".fini",
+            "size": 9,
+            "virtual_size": 9,
+            "entropy": 2.5,
+            "flags": "ax"
+          },
+          {
+            "name": ".rodata",
+            "size": 81,
+            "virtual_size": 81,
+            "entropy": 4.21,
+            "flags": "a"
+          },
+          {
+            "name": ".eh_frame_hdr",
+            "size": 52,
+            "virtual_size": 52,
+            "entropy": 3.04,
+            "flags": "a"
+          },
+          {
+            "name": ".eh_frame",
+            "size": 276,
+            "virtual_size": 276,
+            "entropy": 4.45,
+            "flags": "a"
+          },
+          {
+            "name": ".init_array",
+            "size": 8,
+            "virtual_size": 8,
+            "entropy": 1.55,
+            "flags": "wa"
+          },
+          {
+            "name": ".fini_array",
+            "size": 8,
+            "virtual_size": 8,
+            "entropy": 1.06,
+            "flags": "wa"
+          },
+          {
+            "name": ".jcr",
+            "size": 8,
+            "virtual_size": 8,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".dynamic",
+            "size": 464,
+            "virtual_size": 464,
+            "entropy": 1.45,
+            "flags": "wa"
+          },
+          {
+            "name": ".got",
+            "size": 8,
+            "virtual_size": 8,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".got.plt",
+            "size": 168,
+            "virtual_size": 168,
+            "entropy": 2.08,
+            "flags": "wa"
+          },
+          {
+            "name": ".data",
+            "size": 16,
+            "virtual_size": 16,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".bss",
+            "size": 0,
+            "virtual_size": 16,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".comment",
+            "size": 45,
+            "virtual_size": 45,
+            "entropy": 4.04,
+            "flags": ""
+          },
+          {
+            "name": ".shstrtab",
+            "size": 241,
+            "virtual_size": 241,
+            "entropy": 4.25,
+            "flags": ""
+          },
+          {
+            "name": ".symtab",
+            "size": 1944,
+            "virtual_size": 1944,
+            "entropy": 1.81,
+            "flags": ""
+          },
+          {
+            "name": ".strtab",
+            "size": 931,
+            "virtual_size": 931,
+            "entropy": 4.9,
+            "flags": ""
+          }
+        ],
+        "imports": [
+          {
+            "library": "",
+            "count": 18,
+            "names": [
+              "__gmon_start__",
+              "__libc_start_main",
+              "access",
+              "close",
+              "connect",
+              "exit",
+              "fexecve",
+              "gethostbyname",
+              "inet_addr",
+              "realpath",
+              "recv",
+              "send",
+              "setenv",
+              "setsockopt",
+              "sleep",
+              "socket",
+              "syscall",
+              "write"
+            ]
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/1a44bd2eae1c43f2ee12935754a25e3699287d6f167ee3d3d897e3599b9e3b49/"
+    },
     {
       "sha256": "2a1065663ce4c7d0da94ae5b25cecf0a30b04cc14fd4ccb2d6220fd1fa28e01c",
       "md5": "f771a22e722ec23ff12de02b73ff93ba",
@@ -18360,6 +18938,11 @@
       "owner": "Gigabit Hosting Sdn Bhd",
       "country": "MY"
     },
+    "106.14.242.136": {
+      "asn": 37963,
+      "owner": "Hangzhou Alibaba Advertising Co.,Ltd.",
+      "country": "CN"
+    },
     "109.225.2.126": {
       "asn": 12389,
       "owner": "PJSC Rostelecom",
@@ -18370,14 +18953,29 @@
       "owner": "Chinanet",
       "country": "CN"
     },
+    "129.213.23.99": {
+      "asn": 31898,
+      "owner": "Oracle Corporation",
+      "country": "US"
+    },
     "134.35.247.37": {
       "asn": 30873,
       "owner": "Public Telecommunication Corporation",
       "country": "YE"
     },
+    "138.197.78.18": {
+      "asn": 14061,
+      "owner": "DigitalOcean, LLC",
+      "country": "US"
+    },
     "139.199.95.128": {
       "asn": 45090,
       "owner": "Shenzhen Tencent Computer Systems Company Limited",
+      "country": "CN"
+    },
+    "14.116.153.82": {
+      "asn": 4134,
+      "owner": "Chinanet",
       "country": "CN"
     },
     "172.235.164.185": {
@@ -18517,6 +19115,16 @@
       "asn": 139659,
       "owner": "LUCIDACLOUD LIMITED",
       "country": "HK"
+    },
+    "45.63.64.249": {
+      "asn": 20473,
+      "owner": "The Constant Company, LLC",
+      "country": "US"
+    },
+    "46.149.233.35": {
+      "asn": 52175,
+      "owner": "Magellan Telecom Kuzbass Ltd.",
+      "country": "RU"
     },
     "46.36.134.119": {
       "asn": 39824,
@@ -18680,6 +19288,11 @@
       "domain": "valve.city",
       "registered": "2026-03-27",
       "registrar": "Cloudflare, Inc"
+    },
+    "osboxes.org": {
+      "domain": "osboxes.org",
+      "registered": "2014-09-11",
+      "registrar": "Dynadot Inc"
     },
     "poly.api.pocket.network": {
       "domain": "pocket.network",

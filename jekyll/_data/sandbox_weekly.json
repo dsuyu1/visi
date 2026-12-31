@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-30T12:40:11Z",
+  "generated": "2026-12-31T04:40:02Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 67,
-    "families": 41
+    "detonations": 69,
+    "families": 43
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 10,
-      "linux": 1,
+      "detonations": 12,
+      "linux": 3,
       "windows": 9,
       "families": [
         {
@@ -50,6 +50,14 @@
           "count": 1
         },
         {
+          "name": "Snowlight",
+          "count": 1
+        },
+        {
+          "name": "Tsunami",
+          "count": 1
+        },
+        {
           "name": "VoidRAT",
           "count": 1
         }
@@ -79,7 +87,7 @@
         },
         {
           "type": "elf",
-          "count": 1
+          "count": 3
         }
       ]
     },
