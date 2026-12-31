@@ -1,7 +1,1993 @@
 {
-  "generated": "2026-12-31T04:40:07Z",
+  "generated": "2026-12-31T10:40:26Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "75a32b223949d32aef13e7df81e05c71824a73e9040e89e5ed3a544680e6cf68",
+      "md5": "c76e720c103fb797ed47ac6ef0b56c8f",
+      "sha1": "4aaf33f7df0201a73f8c6d4e208cb9a1bf77f4cf",
+      "file_type": "exe",
+      "size": 1293312,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-31",
+      "runs": 1,
+      "family": "HijackLoader",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but did next to nothing, so there was too little to judge.",
+        "reasons": []
+      },
+      "malscore": 1.5,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "static_pe_pdbpath",
+          "description": "The PE file contains a PDB path",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "privilege_elevation_check",
+          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
+          "severity": 2
+        },
+        {
+          "name": "pe_tls_callbacks",
+          "description": "The PE file contains TLS callbacks which execute before the entry point and before debugger attachment, commonly used by packers for anti-analysis or pre-EP decryption",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "pe_deep_entrypoint",
+          "description": "The PE entry point is located unusually far into its section, indicative of an appended packer stub",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\WINDOWS\\sysnative\\rundll32.exe\" \"C:\\Users\\<user>\\AppData\\Local\\Temp\\75a32b223949d32aef13.exe.dll\",#1"
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "24576:tUSQfOjK7qPSn+ZedM3i9tE7X6k3f6lJT6k+:efOj+AnZea+lJT",
+        "imphash": "39723ea16524ab5739502f20e5a4dfeb",
+        "type": "PE32+ executable (DLL) (GUI) x86-64, for MS Windows, 6 sections",
+        "kind": "DLL",
+        "entry": "0xa8284",
+        "compiled": "2020-11-03T16:20:17Z",
+        "subsystem": "graphical",
+        "linker": "14.16",
+        "arch": "x86_64",
+        "tlsh": "T10F556C677F7C809AC1B6C27CD99BCA41F7B2B8544B309BD70990922E2E37BE4597D210",
+        "compiler": [
+          "Microsoft Visual C++, Visual Studio 2015 or later"
+        ],
+        "libraries": [
+          "WS2_32.dll",
+          "WINHTTP.dll",
+          "boost_regex.dll",
+          "boost_system.dll",
+          "boost_filesystem.dll",
+          "boost_date_time.dll",
+          "boost_threads.dll",
+          "dvaunittesting.dll",
+          "dvacore.dll",
+          "KERNEL32.dll",
+          "ole32.dll",
+          "MSVCP140.dll",
+          "MSWSOCK.dll",
+          "VCRUNTIME140.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "api-ms-win-crt-utility-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-time-l1-1-0.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll"
+        ],
+        "exports": 791,
+        "overlay": 0,
+        "sections_total": 6,
+        "imports_total": 446,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 785408,
+            "virtual_size": 785300,
+            "entropy": 6.25,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 410624,
+            "virtual_size": 410512,
+            "entropy": 5.23,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 48640,
+            "virtual_size": 54608,
+            "entropy": 4.78,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 40960,
+            "virtual_size": 40752,
+            "entropy": 5.87,
+            "flags": "r"
+          },
+          {
+            "name": ".rsrc",
+            "size": 1536,
+            "virtual_size": 1352,
+            "entropy": 3.76,
+            "flags": "r"
+          },
+          {
+            "name": ".reloc",
+            "size": 5120,
+            "virtual_size": 4992,
+            "entropy": 5.41,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "WS2_32.dll",
+            "count": 26,
+            "names": [
+              "listen",
+              "getsockname",
+              "bind",
+              "getsockopt",
+              "getpeername",
+              "WSARecv",
+              "shutdown",
+              "WSAAddressToStringW",
+              "ntohs",
+              "ntohl",
+              "htons",
+              "htonl",
+              "WSASendTo",
+              "getnameinfo",
+              "getaddrinfo",
+              "WSASend",
+              "WSAGetLastError",
+              "WSASetLastError",
+              "WSACleanup",
+              "freeaddrinfo",
+              "closesocket",
+              "WSAStartup",
+              "setsockopt",
+              "select",
+              "ioctlsocket",
+              "WSASocketW"
+            ]
+          },
+          {
+            "library": "WINHTTP.dll",
+            "count": 15,
+            "names": [
+              "WinHttpSetCredentials",
+              "WinHttpSendRequest",
+              "WinHttpQueryHeaders",
+              "WinHttpOpenRequest",
+              "WinHttpSetTimeouts",
+              "WinHttpSetOption",
+              "WinHttpAddRequestHeaders",
+              "WinHttpReceiveResponse",
+              "WinHttpReadData",
+              "WinHttpConnect",
+              "WinHttpCloseHandle",
+              "WinHttpOpen",
+              "WinHttpCrackUrl",
+              "WinHttpSetStatusCallback",
+              "WinHttpQueryDataAvailable"
+            ]
+          },
+          {
+            "library": "boost_regex.dll",
+            "count": 4,
+            "names": [
+              "?find@?$perl_matcher@V?$_String_const_iterator@V?$_String_val@U?$_Simple_types@D",
+              "?construct_init@?$perl_matcher@V?$_String_const_iterator@V?$_String_val@U?$_Simp",
+              "?do_assign@?$basic_regex@DU?$regex_traits@DV?$cpp_regex_traits@D@boost@@@boost@@",
+              "?match@?$perl_matcher@V?$_String_const_iterator@V?$_String_val@U?$_Simple_types@"
+            ]
+          },
+          {
+            "library": "boost_system.dll",
+            "count": 2,
+            "names": [
+              "?generic_category@system@boost@@YAAEBVerror_category@12@XZ",
+              "?system_category@system@boost@@YAAEBVerror_category@12@XZ"
+            ]
+          },
+          {
+            "library": "boost_filesystem.dll",
+            "count": 24,
+            "names": [
+              "??0directory_entry@filesystem@boost@@QEAA@XZ",
+              "?system_complete@detail@filesystem@boost@@YA?AVpath@23@AEBV423@PEAVerror_code@sy",
+              "?status@detail@filesystem@boost@@YA?AVfile_status@23@AEBVpath@23@PEAVerror_code@",
+              "?type@file_status@filesystem@boost@@QEBA?AW4file_type@23@XZ",
+              "??1path@filesystem@boost@@QEAA@XZ",
+              "?m_erase_redundant_separator@path@filesystem@boost@@AEAAX_K@Z",
+              "?m_append_separator_if_needed@path@filesystem@boost@@AEAA_KXZ",
+              "?codecvt@path@filesystem@boost@@SAAEBV?$codecvt@_WDU_Mbstatet@@@std@@XZ",
+              "?extension@path@filesystem@boost@@QEBA?AV123@XZ",
+              "?stem@path@filesystem@boost@@QEBA?AV123@XZ",
+              "?filename@path@filesystem@boost@@QEBA?AV123@XZ",
+              "?string@path@filesystem@boost@@QEBA?BV?$basic_string@DU?$char_traits@D@std@@V?$a",
+              "??_0path@filesystem@boost@@QEAAAEAV012@AEBV012@@Z",
+              "??4path@filesystem@boost@@QEAAAEAV012@$$QEAV012@@Z",
+              "??0path@filesystem@boost@@QEAA@AEBV012@@Z",
+              "?convert@path_traits@filesystem@boost@@YAXPEBD0AEAV?$basic_string@_WU?$char_trai",
+              "?dir_itr_close@detail@filesystem@boost@@YA?AVerror_code@system@3@AEAPEAX@Z",
+              "??1directory_entry@filesystem@boost@@QEAA@XZ",
+              "??Bdirectory_entry@filesystem@boost@@QEBAAEBVpath@12@XZ",
+              "?directory_iterator_construct@detail@filesystem@boost@@YAXAEAVdirectory_iterator",
+              "?normalize@path@filesystem@boost@@QEAAAEAV123@XZ",
+              "?make_preferred@path@filesystem@boost@@QEAAAEAV123@XZ",
+              "?directory_iterator_increment@detail@filesystem@boost@@YAXAEAVdirectory_iterator",
+              "?path@directory_entry@filesystem@boost@@QEBAAEBV023@XZ"
+            ]
+          },
+          {
+            "library": "boost_date_time.dll",
+            "count": 5,
+            "names": [
+              "?as_number@greg_month@gregorian@boost@@QEBAGXZ",
+              "??0greg_month@gregorian@boost@@QEAA@G@Z",
+              "??Bgreg_month@gregorian@boost@@QEBAGXZ",
+              "??0greg_weekday@gregorian@boost@@QEAA@G@Z",
+              "??B?$constrained_value@V?$simple_exception_policy@G$0A@$05Ubad_weekday@gregorian"
+            ]
+          },
+          {
+            "library": "boost_threads.dll",
+            "count": 17,
+            "names": [
+              "??4handle_manager@win32@detail@boost@@QEAAAEAV0123@PEAX@Z",
+              "??Bhandle_manager@win32@detail@boost@@QEBAPEAXXZ",
+              "??7handle_manager@win32@detail@boost@@QEBA_NXZ",
+              "??1handle_manager@win32@detail@boost@@QEAA@XZ",
+              "??0handle_manager@win32@detail@boost@@QEAA@PEAX@Z",
+              "??0thread@boost@@QEAA@XZ",
+              "??1thread@boost@@QEAA@XZ",
+              "?join@thread@boost@@QEAAXXZ",
+              "??9thread@boost@@QEBA_NAEBV01@@Z",
+              "?sleep@thread@boost@@SAXAEBVptime@posix_time@2@@Z",
+              "?duplicate@handle_manager@win32@detail@boost@@QEBAPEAXXZ",
+              "?interruptible_wait@this_thread@boost@@YA_NPEAXUtimeout@detail@2@@Z",
+              "??0thread_data_base@detail@boost@@QEAA@XZ",
+              "??1thread_data_base@detail@boost@@UEAA@XZ",
+              "?start_thread@thread@boost@@AEAAXXZ",
+              "?notify_all_at_thread_exit@thread_data_base@detail@boost@@UEAAXPEAVcondition_var",
+              "??0handle_manager@win32@detail@boost@@QEAA@XZ"
+            ]
+          },
+          {
+            "library": "dvaunittesting.dll",
+            "count": 3,
+            "names": [
+              "??0TestSuite@dvaunittesting@@QEAA@AEBV?$basic_string@DU?$char_traits@D@std@@V?$a",
+              "?AddTest@TestSuite@dvaunittesting@@QEAAXPEAVTest@2@@Z",
+              "?RegisterTest@TestRegistry@dvaunittesting@@YAXAEBV?$basic_string@DU?$char_traits"
+            ]
+          },
+          {
+            "library": "dvacore.dll",
+            "count": 92,
+            "names": [
+              "?setstate@?$basic_ios@EU?$char_traits@E@std@@@std@@QEAAXH_N@Z",
+              "?Dispose@SmallBlockAllocator@allocator@dvacore@@YAXPEAX_K@Z",
+              "?Allocate@SmallBlockAllocator@allocator@dvacore@@YAPEAX_K@Z",
+              "??6?$basic_ostream@EU?$char_traits@E@std@@@std@@QEAAAEAV01@G@Z",
+              "?sNullString@ImmutableString@utility@dvacore@@0QBEB",
+              "?Allocate@MemoryRecycler@allocator@dvacore@@YAPEAX_KAEA_K@Z",
+              "?GetMasterTraceHandler@debug@dvacore@@YAPEAVTraceHandler@12@XZ",
+              "?_Osfx@?$basic_ostream@EU?$char_traits@E@std@@@std@@QEAAXXZ",
+              "??6?$basic_ostream@EU?$char_traits@E@std@@@std@@QEAAAEAV01@_K@Z",
+              "?flush@?$basic_ostream@EU?$char_traits@E@std@@@std@@QEAAAEAV12@XZ",
+              "?str@?$basic_ostringstream@EU?$char_traits@E@std@@U?$SBAAllocator@E@allocator@dv",
+              "??0oUTF8StringStream@dvacore@@QEAA@XZ",
+              "??_DoUTF8StringStream@dvacore@@QEAAXXZ",
+              "?CreateUnique@Guid@utility@dvacore@@SA?AV123@XZ",
+              "?AsUTF8String@Guid@utility@dvacore@@QEBA?AV?$basic_string@EU?$char_traits@E@std@",
+              "?TraceEnabled@debug@dvacore@@YA_NPEBEH_N@Z",
+              "?Trace@debug@dvacore@@YAXHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator",
+              "?TraceChangeCount@debug@dvacore@@YAHXZ",
+              "?UTF16to8@string@dvacore@@YA?AV?$basic_string@EU?$char_traits@E@std@@U?$SBAAlloc",
+              "?Instance@DebugDatabase@debug@dvacore@@SAAEAV123@XZ",
+              "?ConvertToNanos@HighPrecisionTime@utility@dvacore@@SA_J_K@Z",
+              "?GetCurrentTimeStamp@HighPrecisionTime@utility@dvacore@@SA_KXZ",
+              "?CreateIOBoundExecutor@threads@dvacore@@YA?AV?$shared_ptr@VAsyncExecutor@threads",
+              "??0ImmutableString@utility@dvacore@@QEAA@AEBV012@@Z",
+              "?GetEntry@DebugDatabase@debug@dvacore@@QEBA?AV?$basic_string@EU?$char_traits@E@s",
+              "?Recycle@MemoryRecycler@allocator@dvacore@@YAXPEAX_K@Z",
+              "?HashMessageTypeNameToMessageID@messaging@dvacore@@YAIPEBD@Z",
+              "?BroadcastMessage@messaging@dvacore@@YAXAEBVImmutableString@utility@2@AEBVMessag",
+              "?PostMessageToUIThread@messaging@dvacore@@YAXAEBVImmutableString@utility@2@AEBVM",
+              "?RegisterUniqueStation@messaging@dvacore@@YA?AVImmutableString@utility@2@XZ",
+              "?DisposeStation@messaging@dvacore@@YAXAEBVImmutableString@utility@2@@Z",
+              "?RemoveMasterTraceHandler@debug@dvacore@@YAXXZ",
+              "?GetClientName@config@dvacore@@YAAEBV?$basic_string@_WU?$char_traits@_W@std@@U?$",
+              "?CreateStatic@ImmutableString@utility@dvacore@@SA?AV123@PEBD@Z",
+              "?RemoveEntry@DebugDatabase@debug@dvacore@@QEAAXAEBV?$basic_string@EU?$char_trait",
+              "??0InitializerRegistrar@config@dvacore@@QEAA@PEBDW4EInitializerContextFlags@12@A",
+              "??1InitializerRegistrar@config@dvacore@@UEAA@XZ",
+              "?StringToGUID@Guid@utility@dvacore@@CA?AU_GUID@@PEBD_K@Z",
+              "?IsDebuggerAttached@debug@dvacore@@YA_NXZ",
+              "?BreakAfterAssertDialog@debug@dvacore@@YA_NAEA_NPEBDPEBE1H1_N@Z",
+              "?GetCurrentThreadID@threads@dvacore@@YAIXZ",
+              "?Free@RecycledMemory@allocator@dvacore@@QEAAXXZ",
+              "?Create@RecycledMemory@allocator@dvacore@@SA?AV?$shared_ptr@VRecycledMemory@allo",
+              "?PushBytes@CompressedStream@utility@dvacore@@QEAA_NPEBDI@Z",
+              "?GetUncompressedSize@CompressedStream@utility@dvacore@@QEBA_KXZ",
+              "?GetCompressedData@CompressedStream@utility@dvacore@@QEAA?AV?$shared_ptr@VRecycl",
+              "?GenerateStackTrace@debug@dvacore@@YA_KPEAPEAX_K1@Z",
+              "?GetJSONUTF8String@serialization@dvacore@@YA?AV?$basic_string@EU?$char_traits@E@",
+              "?LoggingIsEnabled@logging@dvacore@@YA_NXZ",
+              "?Log@logging@dvacore@@YAXV?$shared_ptr@ULogMessage@logging@dvacore@@@boost@@@Z",
+              "??0ImmutableString@utility@dvacore@@QEAA@$$QEAV012@@Z",
+              "?CreateDynamic@ImmutableString@utility@dvacore@@SA?AV123@PEBD@Z",
+              "?CompressRecycledMemory@utility@dvacore@@YA_NV?$shared_ptr@$$CBVRecycledMemory@a",
+              "?DecompressRecycledMemory@utility@dvacore@@YA_NV?$shared_ptr@$$CBVRecycledMemory"
+            ]
+          },
+          {
+            "library": "KERNEL32.dll",
+            "count": 66,
+            "names": []
+          },
+          {
+            "library": "ole32.dll",
+            "count": 3,
+            "names": []
+          },
+          {
+            "library": "MSVCP140.dll",
+            "count": 122,
+            "names": []
+          },
+          {
+            "library": "MSWSOCK.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "VCRUNTIME140.dll",
+            "count": 18,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+            "count": 13,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-heap-l1-1-0.dll",
+            "count": 4,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-utility-l1-1-0.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+            "count": 13,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-string-l1-1-0.dll",
+            "count": 6,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-time-l1-1-0.dll",
+            "count": 3,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-convert-l1-1-0.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-math-l1-1-0.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-filesystem-l1-1-0.dll",
+            "count": 2,
+            "names": []
+          }
+        ],
+        "version_info": {
+          "CompanyName": "Adobe",
+          "FileVersion": "14.0.0.0",
+          "ProductName": "dynamiclinkmediaserver",
+          "InternalName": "dvanet",
+          "LegalCopyright": "Copyright 2020 Adobe. All rights reserved.",
+          "FileDescription": "dynamiclinkmediaserver",
+          "OriginalFilename": "dvanet.dll"
+        }
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/75a32b223949d32aef13e7df81e05c71824a73e9040e89e5ed3a544680e6cf68/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "75a32b223949d32aef13e7df81e05c71824a73e9040e89e5ed3a544680e6cf68-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "de6fb5a8a96b9eb4b44d6d40b2b6d9ddff56c963128b6f583ca229ea8dea3c97",
+      "md5": "bfb40ca14df911498a46a8d01c9f383c",
+      "sha1": "9070421f9b9b738ec5b758647afe465f70470c99",
+      "file_type": "exe",
+      "size": 1139712,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-31",
+      "runs": 1,
+      "family": "SilentNet",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "nothing_found",
+        "ran": true,
+        "why": "It ran, and nothing we saw points to malware. That does not prove it is harmless.",
+        "reasons": []
+      },
+      "malscore": 6,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "dead_connect",
+          "description": "Attempts to connect to a dead IP:Port (1 unique times)",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "language_check_registry",
+          "description": "Checks system language via registry key (possible geofencing)",
+          "severity": 1
+        },
+        {
+          "name": "stealth_window",
+          "description": "A process created a hidden window",
+          "severity": 2
+        },
+        {
+          "name": "antianalysis_tls_section",
+          "description": "Contains .tls (Thread Local Storage) section",
+          "severity": 2
+        },
+        {
+          "name": "pe_tls_callbacks",
+          "description": "The PE file contains TLS callbacks which execute before the entry point and before debugger attachment, commonly used by packers for anti-analysis or pre-EP decryption",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "network_cnc_https_generic",
+          "description": "Establishes an encrypted HTTPS connection",
+          "severity": 2
+        },
+        {
+          "name": "suspicious_tld",
+          "description": "Resolves a suspicious Top Level Domain (TLD)",
+          "severity": 2
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [
+          "polygon-rpc.com",
+          "rpc-mainnet.matic.quiknode.pro",
+          "polygon-public.nodies.app",
+          "1rpc.io",
+          "polygon-bor-rpc.publicnode.com",
+          "api.zan.top",
+          "polygon.rpc.subquery.network",
+          "endpoints.omniatech.io",
+          "www.python.org"
+        ],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [
+          {
+            "type": "A",
+            "request": "polygon-rpc.com"
+          },
+          {
+            "type": "A",
+            "request": "rpc-mainnet.matic.quiknode.pro"
+          },
+          {
+            "type": "A",
+            "request": "polygon-public.nodies.app"
+          },
+          {
+            "type": "A",
+            "request": "1rpc.io"
+          },
+          {
+            "type": "A",
+            "request": "polygon-bor-rpc.publicnode.com"
+          },
+          {
+            "type": "A",
+            "request": "api.zan.top"
+          },
+          {
+            "type": "A",
+            "request": "polygon.rpc.subquery.network"
+          },
+          {
+            "type": "A",
+            "request": "endpoints.omniatech.io"
+          },
+          {
+            "type": "A",
+            "request": "www.python.org"
+          }
+        ],
+        "indicators": [
+          {
+            "type": "domain",
+            "value": "polygon-rpc.com",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "rpc-mainnet.matic.quiknode.pro",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "polygon-public.nodies.app",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "1rpc.io",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "polygon-bor-rpc.publicnode.com",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "api.zan.top",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "polygon.rpc.subquery.network",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "endpoints.omniatech.io",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          },
+          {
+            "type": "domain",
+            "value": "www.python.org",
+            "sources": [
+              "network"
+            ],
+            "confidence": "medium",
+            "shared_service": false
+          }
+        ]
+      },
+      "files": {
+        "dropped": [
+          {
+            "sha256": "f0a3eec2709682107edae2372e8984e15bd3b2b7e3de9878ba76cd69cc556ce0",
+            "name": "python.zip.downloading",
+            "type": "HTML document, ASCII text",
+            "size": 258
+          }
+        ],
+        "written": [
+          "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\NtProfileIndex\\python.zip.downloading"
+        ],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\de6fb5a8a96b9eb4b44d.exe\"",
+        "\"curl\" \"-k\" \"-L\" \"-s\" \"-o\" \"C:\\Users\\<user>\\AppData\\Local\\Microsoft\\Windows\\NtProfileIndex\\python.zip.downloading\" \"https://www.python.org/ftp/python/3.12.7/python-3.12.7-embed-amd64.zip\""
+      ],
+      "totals": {
+        "processes": 2,
+        "written": 1,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "12288:Ibs/m0E54jwaFXGc8lEBBBHGBKq2IZwDvvfqItNqdg:IbOVE5ifGPRZwbvf3fd",
+        "imphash": "73f461c771aef77ec43d53a0c54f0c8d",
+        "type": "PE32+ executable (GUI) x86-64, for MS Windows, 7 sections",
+        "kind": "executable",
+        "entry": "0x1000",
+        "compiled": "2026-12-27T04:53:30Z",
+        "subsystem": "graphical",
+        "linker": "14.0",
+        "arch": "x86_64",
+        "tlsh": "T180357C83E7A385D8C116C9B5534BF137F9627C8E4B157197ABC41E633A67BA4E22CB00",
+        "libraries": [
+          "ntdll.dll",
+          "KERNEL32.dll",
+          "ADVAPI32.dll",
+          "CRYPT32.dll",
+          "WS2_32.dll"
+        ],
+        "overlay": 0,
+        "sections_total": 7,
+        "imports_total": 48,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 480256,
+            "virtual_size": 479878,
+            "entropy": 6.37,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 640512,
+            "virtual_size": 640416,
+            "entropy": 1.09,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 2048,
+            "virtual_size": 1920,
+            "entropy": 4.76,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 5120,
+            "virtual_size": 5112,
+            "entropy": 5.8,
+            "flags": "r"
+          },
+          {
+            "name": ".CRT",
+            "size": 512,
+            "virtual_size": 16,
+            "entropy": 0,
+            "flags": "r"
+          },
+          {
+            "name": ".tls",
+            "size": 9216,
+            "virtual_size": 8729,
+            "entropy": 0.01,
+            "flags": "rw"
+          },
+          {
+            "name": ".reloc",
+            "size": 1024,
+            "virtual_size": 700,
+            "entropy": 4.12,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "ntdll.dll",
+            "count": 10,
+            "names": [
+              "NtClose",
+              "NtCreateFile",
+              "NtDeviceIoControlFile",
+              "NtLockFile",
+              "NtQueryObject",
+              "NtSetInformationFile",
+              "RtlEqualUnicodeString",
+              "RtlExitUserProcess",
+              "RtlGetFullPathName_U",
+              "RtlWaitOnAddress"
+            ]
+          },
+          {
+            "library": "KERNEL32.dll",
+            "count": 24,
+            "names": [
+              "AcquireSRWLockExclusive",
+              "CloseHandle",
+              "CreateProcessW",
+              "ExitProcess",
+              "GetCurrentThreadId",
+              "GetDiskFreeSpaceExW",
+              "GetExitCodeProcess",
+              "GetFileAttributesW",
+              "GetLastError",
+              "GetSystemInfo",
+              "GetSystemTimeAsFileTime",
+              "GetTickCount64",
+              "GlobalMemoryStatusEx",
+              "MoveFileW",
+              "MultiByteToWideChar",
+              "ReadFile",
+              "ReleaseSRWLockExclusive",
+              "SetEnvironmentVariableA",
+              "SetFilePointerEx",
+              "Sleep",
+              "VirtualAlloc",
+              "VirtualFree",
+              "WaitForSingleObject",
+              "WriteFile"
+            ]
+          },
+          {
+            "library": "ADVAPI32.dll",
+            "count": 4,
+            "names": [
+              "RegCloseKey",
+              "RegOpenKeyExA",
+              "RegQueryValueExA",
+              "SystemFunction036"
+            ]
+          },
+          {
+            "library": "CRYPT32.dll",
+            "count": 3,
+            "names": [
+              "CertCloseStore",
+              "CertEnumCertificatesInStore",
+              "CertOpenSystemStoreW"
+            ]
+          },
+          {
+            "library": "WS2_32.dll",
+            "count": 7,
+            "names": [
+              "WSAGetLastError",
+              "WSASocketW",
+              "WSAStartup",
+              "closesocket",
+              "connect",
+              "freeaddrinfo",
+              "getaddrinfo"
+            ]
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/de6fb5a8a96b9eb4b44d6d40b2b6d9ddff56c963128b6f583ca229ea8dea3c97/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "de6fb5a8a96b9eb4b44d6d40b2b6d9ddff56c963128b6f583ca229ea8dea3c97-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "79c6c6fbd1670a6c7d34c530f37fec4b24b681983979f16acc34314e7d1a289f",
+      "md5": "0b98def8810be8779cf0f47240d7fe76",
+      "sha1": "c73bb6b7c69213be6adcfd55892b14e84374b3cf",
+      "file_type": "exe",
+      "size": 1492992,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-31",
+      "runs": 1,
+      "family": "ChromElevator",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but showed too little to judge: harmless programs show these signs too.",
+        "reasons": [
+          "The file is packed, which hides its code"
+        ]
+      },
+      "malscore": 0.4,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "stealth_timeout",
+          "description": "Possible date expiration check, exits too soon after checking local time",
+          "severity": 1
+        },
+        {
+          "name": "packer_unknown_pe_section_name",
+          "description": "The binary contains an unknown PE section name indicative of packing",
+          "severity": 2
+        },
+        {
+          "name": "packer_entropy",
+          "description": "The binary likely contains encrypted or compressed data",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "pe_deep_entrypoint",
+          "description": "The PE entry point is located unusually far into its section, indicative of an appended packer stub",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\79c6c6fbd1670a6c7d34.exe\""
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "24576:naNWbQynPxEa5Vw6N8B9I9NcSu1j5CO5O7Y/Kq5O6ZRi4i2jmmSOFsI03RMIhbll:naMnPZ5Vw6SBEtuxcO5OM/KqIvmmmrzc",
+        "imphash": "89e4e4cfcd1affe5a1c378340f008f72",
+        "type": "PE32+ executable (console) x86-64, for MS Windows, 6 sections",
+        "kind": "executable",
+        "entry": "0x13db20",
+        "compiled": "2026-11-26T20:36:37Z",
+        "subsystem": "console",
+        "linker": "14.52",
+        "arch": "x86_64",
+        "tlsh": "T125650256A7A601F9E2B7D174CD675802EB72F8164F64AACF039809D61F277E04D3EB20",
+        "compiler": [
+          "Microsoft Visual C++, Visual Studio 2015 or later"
+        ],
+        "libraries": [
+          "VERSION.dll",
+          "KERNEL32.dll"
+        ],
+        "overlay": 0,
+        "sections_total": 6,
+        "imports_total": 105,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 1465344,
+            "virtual_size": 1465052,
+            "entropy": 7.83,
+            "flags": "rx"
+          },
+          {
+            "name": ".data",
+            "size": 5632,
+            "virtual_size": 10708,
+            "entropy": 2.91,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 13312,
+            "virtual_size": 13236,
+            "entropy": 5.7,
+            "flags": "r"
+          },
+          {
+            "name": ".idata",
+            "size": 4096,
+            "virtual_size": 3838,
+            "entropy": 4.53,
+            "flags": "r"
+          },
+          {
+            "name": ".fptable",
+            "size": 512,
+            "virtual_size": 256,
+            "entropy": 0,
+            "flags": "rw"
+          },
+          {
+            "name": ".reloc",
+            "size": 3072,
+            "virtual_size": 2744,
+            "entropy": 5.19,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "VERSION.dll",
+            "count": 3,
+            "names": [
+              "GetFileVersionInfoW",
+              "VerQueryValueW",
+              "GetFileVersionInfoSizeW"
+            ]
+          },
+          {
+            "library": "KERNEL32.dll",
+            "count": 102,
+            "names": [
+              "LCMapStringEx",
+              "WriteConsoleW",
+              "HeapSize",
+              "SetStdHandle",
+              "GetProcessHeap",
+              "SetEnvironmentVariableW",
+              "FreeEnvironmentStringsW",
+              "GetConsoleScreenBufferInfo",
+              "SetConsoleTextAttribute",
+              "GetStdHandle",
+              "Sleep",
+              "CloseHandle",
+              "WideCharToMultiByte",
+              "SetConsoleOutputCP",
+              "ExpandEnvironmentStringsW",
+              "WaitForSingleObject",
+              "ReadFile",
+              "SetFilePointer",
+              "CreateFileW",
+              "GetLastError",
+              "CreateProcessW",
+              "WriteFile",
+              "CreateNamedPipeW",
+              "PeekNamedPipe",
+              "GetCurrentThreadId",
+              "GetCurrentProcessId",
+              "GetTickCount",
+              "ConnectNamedPipe",
+              "GetModuleHandleW",
+              "GetCurrentDirectoryW",
+              "CreateDirectoryW",
+              "FindClose",
+              "FindFirstFileW",
+              "FindFirstFileExW",
+              "FindNextFileW",
+              "GetFileAttributesExW",
+              "CreateFile2",
+              "AreFileApisANSI",
+              "GetProcAddress",
+              "GetFileInformationByHandleEx",
+              "MultiByteToWideChar",
+              "LocalFree",
+              "FormatMessageA",
+              "GetLocaleInfoEx",
+              "EnterCriticalSection",
+              "LeaveCriticalSection",
+              "InitializeCriticalSectionEx",
+              "DeleteCriticalSection",
+              "EncodePointer",
+              "DecodePointer",
+              "GetStringTypeW",
+              "RtlUnwind",
+              "GetCPInfo",
+              "SetUnhandledExceptionFilter",
+              "GetStartupInfoW",
+              "QueryPerformanceCounter",
+              "GetSystemTimeAsFileTime",
+              "InitializeSListHead",
+              "IsProcessorFeaturePresent",
+              "GetEnvironmentStringsW",
+              "RtlLookupFunctionEntry",
+              "RtlUnwindEx",
+              "RtlPcToFileHeader",
+              "RaiseException",
+              "SetLastError",
+              "FlsAlloc",
+              "FlsGetValue",
+              "FlsSetValue",
+              "FlsFree",
+              "GetCurrentProcess",
+              "ExitProcess",
+              "TerminateProcess",
+              "FreeLibrary",
+              "GetModuleHandleExW",
+              "GetModuleFileNameW",
+              "GetCommandLineA",
+              "GetCommandLineW",
+              "HeapAlloc",
+              "RtlCaptureContext",
+              "RtlVirtualUnwind",
+              "IsDebuggerPresent",
+              "UnhandledExceptionFilter",
+              "HeapFree",
+              "GetFileType",
+              "VirtualProtect",
+              "LoadLibraryExW",
+              "CompareStringW",
+              "LCMapStringW",
+              "GetLocaleInfoW",
+              "IsValidLocale",
+              "GetUserDefaultLCID",
+              "EnumSystemLocalesW",
+              "FlushFileBuffers",
+              "GetConsoleOutputCP",
+              "GetConsoleMode",
+              "GetFileSizeEx",
+              "SetFilePointerEx",
+              "ReadConsoleW",
+              "IsValidCodePage",
+              "GetACP",
+              "GetOEMCP",
+              "HeapReAlloc"
+            ]
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/79c6c6fbd1670a6c7d34c530f37fec4b24b681983979f16acc34314e7d1a289f/",
+      "screens": {
+        "changed": true,
+        "list": [
+          {
+            "file": "79c6c6fbd1670a6c7d34c530f37fec4b24b681983979f16acc34314e7d1a289f-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "dd4b61bd79bcbe0feb21d6644056eb5da20bdb5a1c326d544540ccf78cfa81b3"
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "c8a40e6a4e4b65eb8ad255a6475c38042512c4c6582dd22d0d78dfbf043c683f",
+      "md5": "7e3fdeb99e52f7debb4c5083b06bbc8d",
+      "sha1": "d283c6c8e063246ebae1c5ee86c523d601922c5c",
+      "file_type": "exe",
+      "size": 488448,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-30",
+      "runs": 1,
+      "family": "HijackLoader",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but did next to nothing, so there was too little to judge.",
+        "reasons": []
+      },
+      "malscore": 1.5,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "privilege_elevation_check",
+          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
+          "severity": 2
+        },
+        {
+          "name": "pe_tls_callbacks",
+          "description": "The PE file contains TLS callbacks which execute before the entry point and before debugger attachment, commonly used by packers for anti-analysis or pre-EP decryption",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "pe_deep_entrypoint",
+          "description": "The PE entry point is located unusually far into its section, indicative of an appended packer stub",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\WINDOWS\\sysnative\\rundll32.exe\" \"C:\\Users\\<user>\\AppData\\Local\\Temp\\c8a40e6a4e4b65eb8ad2.exe.dll\",#1"
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "6144:Ys3Ngib7qQ/IguH5S5AleL3Dx3J5AWVnCeYwfil6wlM/7:Kib7qQbuZfleL3DJc64",
+        "imphash": "2ba64fa7849bc1fe5faf04b7b58326f9",
+        "type": "PE32+ executable (DLL) (GUI) x86-64, for MS Windows, 6 sections",
+        "kind": "DLL",
+        "entry": "0x35668",
+        "compiled": "2025-04-28T06:33:08Z",
+        "subsystem": "graphical",
+        "linker": "14.43",
+        "arch": "x86_64",
+        "tlsh": "T1BDA44947B96840E2F1A6817889778E17F7B5FC4817548ACB22E4739E2F77BD49E38210",
+        "compiler": [
+          "Microsoft Visual C++, Visual Studio 2015 or later"
+        ],
+        "libraries": [
+          "gdiplus.dll",
+          "KERNEL32.dll",
+          "USER32.dll",
+          "Language.dll",
+          "Settings.dll",
+          "MSVCP140.dll",
+          "UxTheme.dll",
+          "VCRUNTIME140_1.dll",
+          "VCRUNTIME140.dll",
+          "api-ms-win-crt-runtime-l1-1-0.dll",
+          "api-ms-win-crt-locale-l1-1-0.dll",
+          "api-ms-win-crt-string-l1-1-0.dll",
+          "api-ms-win-crt-convert-l1-1-0.dll",
+          "api-ms-win-crt-stdio-l1-1-0.dll",
+          "api-ms-win-crt-heap-l1-1-0.dll",
+          "MSIMG32.dll",
+          "SHLWAPI.dll",
+          "GDI32.dll",
+          "COMDLG32.dll",
+          "SHELL32.dll",
+          "ole32.dll",
+          "api-ms-win-crt-filesystem-l1-1-0.dll",
+          "api-ms-win-crt-math-l1-1-0.dll"
+        ],
+        "exports": 1,
+        "overlay": 0,
+        "sections_total": 6,
+        "imports_total": 300,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 229888,
+            "virtual_size": 229531,
+            "entropy": 6.24,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 106496,
+            "virtual_size": 106336,
+            "entropy": 4.71,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 9728,
+            "virtual_size": 11552,
+            "entropy": 3.94,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 12800,
+            "virtual_size": 12576,
+            "entropy": 5.44,
+            "flags": "r"
+          },
+          {
+            "name": ".rsrc",
+            "size": 117760,
+            "virtual_size": 117376,
+            "entropy": 4.39,
+            "flags": "r"
+          },
+          {
+            "name": ".reloc",
+            "size": 10752,
+            "virtual_size": 10460,
+            "entropy": 5.41,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "gdiplus.dll",
+            "count": 28,
+            "names": [
+              "GdipScaleTextureTransform",
+              "GdipDisposeImage",
+              "GdipGetImageHeight",
+              "GdipGetImageWidth",
+              "GdipDeleteGraphics",
+              "GdipDrawImageRectI",
+              "GdipGetImageEncodersSize",
+              "GdipGetImageEncoders",
+              "GdipGetPropertyItemSize",
+              "GdipCloneImage",
+              "GdipSaveImageToStream",
+              "GdipCreateBitmapFromStream",
+              "GdipLoadImageFromFile",
+              "GdipCreateLineBrushFromRectI",
+              "GdiplusShutdown",
+              "GdipDeleteBrush",
+              "GdipAlloc",
+              "GdipCreateFromHDC",
+              "GdipFillRectangleI",
+              "GdipImageSelectActiveFrame",
+              "GdipImageGetFrameDimensionsCount",
+              "GdipImageGetFrameDimensionsList",
+              "GdipGetPropertyItem",
+              "GdipFree",
+              "GdipImageGetFrameCount",
+              "GdipCreateTexture",
+              "GdipTranslateTextureTransform",
+              "GdiplusStartup"
+            ]
+          },
+          {
+            "library": "KERNEL32.dll",
+            "count": 48,
+            "names": [
+              "OutputDebugStringW",
+              "InitializeSListHead",
+              "GetSystemTimeAsFileTime",
+              "GetCurrentThreadId",
+              "GetCurrentProcessId",
+              "QueryPerformanceCounter",
+              "IsDebuggerPresent",
+              "IsProcessorFeaturePresent",
+              "TerminateProcess",
+              "SetUnhandledExceptionFilter",
+              "UnhandledExceptionFilter",
+              "RtlVirtualUnwind",
+              "RtlLookupFunctionEntry",
+              "RtlCaptureContext",
+              "SleepConditionVariableSRW",
+              "WakeAllConditionVariable",
+              "AcquireSRWLockExclusive",
+              "ReleaseSRWLockExclusive",
+              "LoadResource",
+              "GetModuleFileNameW",
+              "GetTickCount64",
+              "FindResourceW",
+              "LoadLibraryW",
+              "MultiByteToWideChar",
+              "InitializeCriticalSectionEx",
+              "GetLastError",
+              "DeleteCriticalSection",
+              "Sleep",
+              "LockResource",
+              "GetModuleHandleW",
+              "FreeLibrary",
+              "FindFirstFileW",
+              "RemoveDirectoryW",
+              "GetFileSizeEx",
+              "DeleteFileW",
+              "GetTickCount",
+              "CreateFileW",
+              "FindClose",
+              "FindNextFileW",
+              "InitializeCriticalSection",
+              "CloseHandle",
+              "GlobalFree",
+              "GlobalAlloc",
+              "GetCurrentProcess",
+              "GlobalLock",
+              "GlobalSize",
+              "GlobalUnlock",
+              "SizeofResource"
+            ]
+          },
+          {
+            "library": "USER32.dll",
+            "count": 95,
+            "names": [
+              "LoadImageW",
+              "LoadIconW",
+              "LoadMenuW",
+              "LoadBitmapW",
+              "DialogBoxParamW",
+              "MoveWindow",
+              "GetWindowLongPtrW",
+              "SetWindowTextW",
+              "EndDialog",
+              "GetParent",
+              "GetDC",
+              "GetWindowDC",
+              "ReleaseDC",
+              "DestroyWindow",
+              "ShowWindow",
+              "GetWindowRect",
+              "GetScrollBarInfo",
+              "GetClientRect",
+              "MapWindowPoints",
+              "SetParent",
+              "SetScrollRange",
+              "SetScrollPos",
+              "SetScrollInfo",
+              "GetScrollInfo",
+              "ShowScrollBar",
+              "EnableScrollBar",
+              "GetScrollPos",
+              "GetDlgCtrlID",
+              "SendMessageW",
+              "PostMessageW",
+              "DefWindowProcW",
+              "SetFocus",
+              "ClientToScreen",
+              "ScreenToClient",
+              "IsWindowVisible",
+              "IsWindow",
+              "SetWindowLongPtrW",
+              "SetCapture",
+              "ReleaseCapture",
+              "GetCapture",
+              "BringWindowToTop",
+              "SetForegroundWindow",
+              "SwitchToThisWindow",
+              "SetWindowPos",
+              "GetSystemMetrics",
+              "SetTimer",
+              "KillTimer",
+              "SetDlgItemTextW",
+              "IsDlgButtonChecked",
+              "SendDlgItemMessageW",
+              "GetDlgItem",
+              "CreateDialogParamW",
+              "SetWindowPlacement",
+              "GetWindowPlacement",
+              "GetClassNameW",
+              "UpdateWindow",
+              "RedrawWindow",
+              "InvalidateRect",
+              "GetMenu",
+              "SetMenu",
+              "GetTopWindow",
+              "IsChild",
+              "IsZoomed",
+              "IsIconic",
+              "GetActiveWindow",
+              "GetForegroundWindow",
+              "EnableWindow",
+              "SetCursor",
+              "SetRect",
+              "CreateWindowExW",
+              "AdjustWindowRectEx",
+              "GetDesktopWindow",
+              "GetCursorPos",
+              "LoadCursorW"
+            ]
+          },
+          {
+            "library": "Language.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "Settings.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "MSVCP140.dll",
+            "count": 28,
+            "names": []
+          },
+          {
+            "library": "UxTheme.dll",
+            "count": 3,
+            "names": []
+          },
+          {
+            "library": "VCRUNTIME140_1.dll",
+            "count": 1,
+            "names": []
+          },
+          {
+            "library": "VCRUNTIME140.dll",
+            "count": 13,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+            "count": 12,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-locale-l1-1-0.dll",
+            "count": 1,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-string-l1-1-0.dll",
+            "count": 7,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-convert-l1-1-0.dll",
+            "count": 3,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+            "count": 14,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-heap-l1-1-0.dll",
+            "count": 3,
+            "names": []
+          },
+          {
+            "library": "MSIMG32.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "SHLWAPI.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "GDI32.dll",
+            "count": 25,
+            "names": []
+          },
+          {
+            "library": "COMDLG32.dll",
+            "count": 1,
+            "names": []
+          },
+          {
+            "library": "SHELL32.dll",
+            "count": 4,
+            "names": []
+          },
+          {
+            "library": "ole32.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-filesystem-l1-1-0.dll",
+            "count": 2,
+            "names": []
+          },
+          {
+            "library": "api-ms-win-crt-math-l1-1-0.dll",
+            "count": 2,
+            "names": []
+          }
+        ],
+        "version_info": {
+          "CompanyName": "geek software GmbH",
+          "FileVersion": "11.25.1",
+          "ProductName": "PDF24 Creator",
+          "InternalName": "About",
+          "LegalCopyright": "geek software GmbH",
+          "FileDescription": "About",
+          "OriginalFilename": "About.dll"
+        }
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/c8a40e6a4e4b65eb8ad255a6475c38042512c4c6582dd22d0d78dfbf043c683f/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "c8a40e6a4e4b65eb8ad255a6475c38042512c4c6582dd22d0d78dfbf043c683f-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "366b90cd1d99372b916495cc07f1b8aac8d24b1149ac63c37d9c0f5a6e9a2324",
+      "md5": "0d88c8d45d8b749955520ce2c0f1a7e4",
+      "sha1": "22e5f5b61f2b875f33a9fa8ab059bd1b892c222a",
+      "file_type": "exe",
+      "size": 754688,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-30",
+      "runs": 1,
+      "family": "JuicyPotato",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but showed too little to judge: harmless programs show these signs too.",
+        "reasons": [
+          "The file is packed, which hides its code"
+        ]
+      },
+      "malscore": 2,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "packer_entropy",
+          "description": "The binary likely contains encrypted or compressed data",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "static_pe_anomaly",
+          "description": "Anomalous binary characteristics",
+          "severity": 3
+        },
+        {
+          "name": "pe_compile_timestomping",
+          "description": "Binary compilation timestomping detected",
+          "severity": 3
+        }
+      ],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\Users\\<user>\\AppData\\Local\\Temp\\366b90cd1d99372b9164.exe\""
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "12288:eM8jjIQK0woqzq3auKuMO7En++Yp0t+tN/4gdxGQuO+eR+/yr7zhRUrZNDBYyVES:e1moq9xzO7En+Tp0tSBfdxuO+eRIyPzE",
+        "type": "PE32+ executable (console) x86-64 Mono/.Net assembly, for MS Windows, 2 sections",
+        "kind": "executable",
+        "entry": "0x0",
+        "subsystem": "console",
+        "linker": "48.0",
+        "arch": "x86_64",
+        "tlsh": "T190F4AE178E7F42DBDC8960F45D51D2CD07D89C06B81D26BF4E84A9BC1ED722A20ABCD6",
+        "compiler": [
+          ".NET v4.0.30319"
+        ],
+        "overlay": 0,
+        "sections_total": 2,
+        "imports_total": 0,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 752640,
+            "virtual_size": 752216,
+            "entropy": 7.21,
+            "flags": "rx"
+          },
+          {
+            "name": ".rsrc",
+            "size": 1536,
+            "virtual_size": 1252,
+            "entropy": 3.78,
+            "flags": "r"
+          }
+        ],
+        "version_info": {
+          "InternalName": "st_gd64_d17.exe",
+          "OriginalFilename": "st_gd64_d17.exe"
+        }
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/366b90cd1d99372b916495cc07f1b8aac8d24b1149ac63c37d9c0f5a6e9a2324/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "366b90cd1d99372b916495cc07f1b8aac8d24b1149ac63c37d9c0f5a6e9a2324-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "3327e5e018c60aa2e2569cb523fd0b17aca51e323825e313ea685972e88b7d39",
+      "md5": "59bdcc42f60f300bfc1f9af473814ccc",
+      "sha1": "0aeab70affcab0f1e96c62c25dd41dc32d41e2ea",
+      "file_type": "exe",
+      "size": 25882,
+      "os": "windows",
+      "guest": "Windows 11",
+      "engine": "CAPEv2",
+      "date": "2026-12-30",
+      "runs": 1,
+      "family": "DiceLoader",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but did next to nothing, so there was too little to judge.",
+        "reasons": []
+      },
+      "malscore": 1.5,
+      "attack": [],
+      "signatures": [
+        {
+          "name": "stealth_network",
+          "description": "Network activity detected but not expressed in monitor API logs",
+          "severity": 1
+        },
+        {
+          "name": "overlay",
+          "description": "Sample contains Overlay data",
+          "severity": 1
+        },
+        {
+          "name": "antidebug_setunhandledexceptionfilter",
+          "description": "SetUnhandledExceptionFilter detected (possible anti-debug)",
+          "severity": 1
+        },
+        {
+          "name": "privilege_elevation_check",
+          "description": "Queries process token [redacted] to check for Administrator privileges or UAC elevation status",
+          "severity": 2
+        },
+        {
+          "name": "dllload_suspicious_directory",
+          "description": "A DLL was loaded from a suspicious directory",
+          "severity": 2
+        },
+        {
+          "name": "invalid_authenticode_signature",
+          "description": "Authenticode signature is invalid",
+          "severity": 2
+        },
+        {
+          "name": "contains_pe_overlay",
+          "description": "The PE file contains an overlay",
+          "severity": 2
+        }
+      ],
+      "network": {
+        "ips": [
+          "91.149.243.181",
+          "91.199.147.152"
+        ],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "\"C:\\WINDOWS\\sysnative\\rundll32.exe\" \"C:\\Users\\<user>\\AppData\\Local\\Temp\\3327e5e018c60aa2e256.exe.dll\",#1"
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {},
+      "cut": [],
+      "details": {
+        "ssdeep": "384:fbL37fBKnm8Cb2lLAXbmUl5ow1drIbov/gEvELhCuEjiTlg/mK/3AfVHWdE7q:fbnBKCrmmGI/Ldumalg/HaVHWoq",
+        "imphash": "37af5cd8fc35f39f0815827f7b80b304",
+        "type": "PE32+ executable (DLL) (GUI) x86-64, for MS Windows, 4 sections",
+        "kind": "DLL",
+        "entry": "0x16d8",
+        "compiled": "2022-08-10T12:08:06Z",
+        "subsystem": "graphical",
+        "linker": "14.29",
+        "arch": "x86_64",
+        "tlsh": "T10BC2BF2EBA4101E5DA7F44B589FF1B06C37770637236AA2F87B188099F33352722D648",
+        "compiler": [
+          "Microsoft Visual C++, Visual Studio 2015 or later"
+        ],
+        "libraries": [
+          "KERNEL32.dll",
+          "USER32.dll",
+          "ADVAPI32.dll",
+          "WS2_32.dll",
+          "IPHLPAPI.DLL"
+        ],
+        "exports": 1,
+        "overlay": 13082,
+        "sections_total": 4,
+        "imports_total": 45,
+        "signed": false,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 8192,
+            "virtual_size": 8096,
+            "entropy": 6.35,
+            "flags": "rx"
+          },
+          {
+            "name": ".rdata",
+            "size": 2560,
+            "virtual_size": 2360,
+            "entropy": 4.2,
+            "flags": "r"
+          },
+          {
+            "name": ".data",
+            "size": 512,
+            "virtual_size": 856,
+            "entropy": 5.88,
+            "flags": "rw"
+          },
+          {
+            "name": ".pdata",
+            "size": 512,
+            "virtual_size": 360,
+            "entropy": 2.95,
+            "flags": "r"
+          }
+        ],
+        "imports": [
+          {
+            "library": "KERNEL32.dll",
+            "count": 29,
+            "names": [
+              "CreateMutexA",
+              "WaitForSingleObject",
+              "ReleaseMutex",
+              "Sleep",
+              "GetLastError",
+              "SetEvent",
+              "lstrcpyA",
+              "CloseHandle",
+              "CreateThread",
+              "ResetEvent",
+              "GetCurrentProcessId",
+              "GetComputerNameExA",
+              "DeleteCriticalSection",
+              "VirtualFree",
+              "VirtualAlloc",
+              "WaitForMultipleObjects",
+              "GetQueuedCompletionStatus",
+              "PostQueuedCompletionStatus",
+              "CreateIoCompletionPort",
+              "HeapFree",
+              "EnterCriticalSection",
+              "HeapReAlloc",
+              "InitializeCriticalSection",
+              "LeaveCriticalSection",
+              "HeapAlloc",
+              "HeapDestroy",
+              "HeapCreate",
+              "lstrlenA",
+              "CreateEventA"
+            ]
+          },
+          {
+            "library": "USER32.dll",
+            "count": 1,
+            "names": [
+              "wsprintfA"
+            ]
+          },
+          {
+            "library": "ADVAPI32.dll",
+            "count": 2,
+            "names": [
+              "GetUserNameA",
+              "SystemFunction036"
+            ]
+          },
+          {
+            "library": "WS2_32.dll",
+            "count": 12,
+            "names": [
+              "inet_addr",
+              "select",
+              "gethostbyname",
+              "closesocket",
+              "socket",
+              "inet_ntoa",
+              "recv",
+              "htons",
+              "WSACleanup",
+              "WSAStartup",
+              "send",
+              "connect"
+            ]
+          },
+          {
+            "library": "IPHLPAPI.DLL",
+            "count": 1,
+            "names": [
+              "GetAdaptersInfo"
+            ]
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/3327e5e018c60aa2e2569cb523fd0b17aca51e323825e313ea685972e88b7d39/",
+      "screens": {
+        "changed": false,
+        "list": [
+          {
+            "file": "3327e5e018c60aa2e2569cb523fd0b17aca51e323825e313ea685972e88b7d39-1.png",
+            "width": 1280,
+            "height": 800,
+            "sha256": "c70b7589c1931cdc3f3ec31b39b9301126840b44d764a241e85fd2fcfdd12e7c"
+          }
+        ]
+      }
+    },
     {
       "sha256": "1eb733c7b1b601431e973ff77df245f7dffe0d91c701c61123133643b60f0fe4",
       "md5": "f969491e75a9ffce6025666ad98c9b62",
@@ -18825,6 +20811,20 @@
     {
       "basis": "operator",
       "samples": [
+        "32396226841dc6baf9780566853d5d0d20b331fdd175eb94ea5585b8eb6eea2b",
+        "de6fb5a8a96b9eb4b44d6d40b2b6d9ddff56c963128b6f583ca229ea8dea3c97"
+      ],
+      "families": [
+        "SalatStealer",
+        "SilentNet"
+      ],
+      "shared": [
+        "the same control server"
+      ]
+    },
+    {
+      "basis": "operator",
+      "samples": [
         "ae3d123f708cd522a71605e6038d02a7f0d1f7e26beb2807a0ec50ff1ffecd11",
         "e8ea1f088f39052cd5659e64e42ea3f2bcfee92133deeb79ba2ddc092ced2a92"
       ],
@@ -19214,6 +21214,16 @@
       "owner": "\"IST TELEKOM\" LLC",
       "country": "UZ"
     },
+    "91.149.243.181": {
+      "asn": 26383,
+      "owner": "Baxet Group Inc.",
+      "country": "ES"
+    },
+    "91.199.147.152": {
+      "asn": 62212,
+      "owner": "SmartApe OU",
+      "country": "CZ"
+    },
     "94.141.69.122": {
       "asn": 39032,
       "owner": "\"IST TELEKOM\" LLC",
@@ -19304,6 +21314,11 @@
       "registered": "2005-01-09",
       "registrar": "GoDaddy.com, LLC"
     },
+    "polygon.rpc.subquery.network": {
+      "domain": "subquery.network",
+      "registered": "2020-10-07",
+      "registrar": "Gandi SAS"
+    },
     "rpc-mainnet.matic.quiknode.pro": {
       "domain": "quiknode.pro",
       "registered": "2018-01-05",
@@ -19318,6 +21333,11 @@
       "domain": "uu8899.info",
       "registered": "2026-11-26",
       "registrar": "NameCheap, Inc."
+    },
+    "www.python.org": {
+      "domain": "python.org",
+      "registered": "1995-03-27",
+      "registrar": "Gandi SAS"
     }
   }
 }
