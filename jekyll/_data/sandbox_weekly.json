@@ -1,20 +1,32 @@
 {
-  "generated": "2027-01-01T04:40:09Z",
+  "generated": "2027-01-01T10:40:05Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 78,
-    "families": 51
+    "detonations": 83,
+    "families": 53
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 21,
-      "linux": 4,
-      "windows": 17,
+      "detonations": 26,
+      "linux": 6,
+      "windows": 20,
       "families": [
         {
+          "name": "Amadey",
+          "count": 2
+        },
+        {
+          "name": "HermesStealer",
+          "count": 2
+        },
+        {
           "name": "HijackLoader",
+          "count": 2
+        },
+        {
+          "name": "JackSkid",
           "count": 2
         },
         {
@@ -26,15 +38,15 @@
           "count": 1
         },
         {
-          "name": "Amadey",
-          "count": 1
-        },
-        {
           "name": "BTMobRat",
           "count": 1
         },
         {
           "name": "ChromElevator",
+          "count": 1
+        },
+        {
+          "name": "DanaBot",
           "count": 1
         },
         {
@@ -50,14 +62,6 @@
           "count": 1
         },
         {
-          "name": "HermesStealer",
-          "count": 1
-        },
-        {
-          "name": "JackSkid",
-          "count": 1
-        },
-        {
           "name": "JuicyPotato",
           "count": 1
         },
@@ -67,10 +71,6 @@
         },
         {
           "name": "Nemesis",
-          "count": 1
-        },
-        {
-          "name": "OverlordRAT",
           "count": 1
         }
       ],
@@ -88,6 +88,10 @@
           "count": 2
         },
         {
+          "id": "T1027",
+          "count": 1
+        },
+        {
           "id": "T1055",
           "count": 1
         },
@@ -99,11 +103,11 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 17
+          "count": 20
         },
         {
           "type": "elf",
-          "count": 4
+          "count": 6
         }
       ]
     },
