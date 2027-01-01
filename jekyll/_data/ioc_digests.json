@@ -1,5 +1,25 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "IoC digest Jan. 1, 2027",
+    "summary": "Sources reported 1,680 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Jan. 1. PrivaraUnmask, TAJAPPS and artex were the most common feed tags. Today's threat reports named ACRStealer, Aeternum and ClearFake and 4 more, each in one report. 1 CVE in today's reports is in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.8, affects DrayTek Multiple Vigor Routers. CISA added 1 entry to the catalog on Dec. 31, affecting Halo Service Solutions HaloPSA.",
+    "pdf": "/assets/threat-intel/ioc-digest-2027-01-01.pdf",
+    "size_kb": 68,
+    "indicators": 1680,
+    "author": "Damian Villarreal",
+    "selection": "visi55",
+    "score_version": "2",
+    "csv": "/assets/threat-intel/ioc-digest-2027-01-01.csv",
+    "csv_kb": 443,
+    "stix": "/assets/threat-intel/ioc-digest-2027-01-01.stix.json",
+    "stix_kb": 1087,
+    "s1": "/assets/threat-intel/ioc-digest-2027-01-01.s1.csv",
+    "s1_kb": 270,
+    "exported": 1680,
+    "score": "visi",
+    "files_version": "2"
+  },
+  {
     "date": "2026-12-31",
     "title": "IoC digest Dec. 31, 2026",
     "summary": "Sources reported 1,637 indicators with a VISI score of 55 or more in the 24 hours ending at 7:00 a.m. Central on Dec. 31. artex, validin and PrivaraUnmask were the most common feed tags. Today's threat reports named ACRStealer, Amatera and Coruna and 4 more, each in one report. 8 CVEs in today's reports are in CISA's Known Exploited Vulnerabilities catalog; the highest scoring, CVSS 9.9, affects Perforce Puppet Enterprise. CISA added 8 entries to the catalog on Dec. 30, affecting Trellix HX Console, Trellix HX Console, Trellix HX Console, Broadcom VMware vCenter, PaperCut NG/MF, PaperCut NG/MF, PaperCut MF and PaperCut NG/MF.",
@@ -833,15 +853,7 @@
     "pdf": "/assets/threat-intel/ioc-digest-2026-12-02.pdf",
     "size_kb": 419,
     "indicators": 1054,
-    "author": "Damian Villarreal",
-    "csv": "/assets/threat-intel/ioc-digest-2026-12-02.csv",
-    "csv_kb": 789,
-    "stix": "/assets/threat-intel/ioc-digest-2026-12-02.stix.json",
-    "stix_kb": 1880,
-    "exported": 3043,
-    "s1": "/assets/threat-intel/ioc-digest-2026-12-02.s1.csv",
-    "s1_kb": 517,
-    "score": "visi"
+    "author": "Damian Villarreal"
   },
   {
     "date": "2026-12-01",
