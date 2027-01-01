@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-31T10:40:20Z",
+  "generated": "2027-01-01T04:40:09Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 75,
-    "families": 48
+    "detonations": 78,
+    "families": 51
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 18,
-      "linux": 3,
-      "windows": 15,
+      "detonations": 21,
+      "linux": 4,
+      "windows": 17,
       "families": [
         {
           "name": "HijackLoader",
@@ -23,6 +23,10 @@
         },
         {
           "name": "AkiraStealer",
+          "count": 1
+        },
+        {
+          "name": "Amadey",
           "count": 1
         },
         {
@@ -46,6 +50,14 @@
           "count": 1
         },
         {
+          "name": "HermesStealer",
+          "count": 1
+        },
+        {
+          "name": "JackSkid",
+          "count": 1
+        },
+        {
           "name": "JuicyPotato",
           "count": 1
         },
@@ -60,18 +72,6 @@
         {
           "name": "OverlordRAT",
           "count": 1
-        },
-        {
-          "name": "QuantLoader",
-          "count": 1
-        },
-        {
-          "name": "SilentNet",
-          "count": 1
-        },
-        {
-          "name": "Snowlight",
-          "count": 1
         }
       ],
       "techniques": [
@@ -81,25 +81,29 @@
         },
         {
           "id": "T1012",
-          "count": 1
+          "count": 2
+        },
+        {
+          "id": "T1082",
+          "count": 2
         },
         {
           "id": "T1055",
           "count": 1
         },
         {
-          "id": "T1082",
+          "id": "T1518.001",
           "count": 1
         }
       ],
       "file_types": [
         {
           "type": "exe",
-          "count": 15
+          "count": 17
         },
         {
           "type": "elf",
-          "count": 3
+          "count": 4
         }
       ]
     },
