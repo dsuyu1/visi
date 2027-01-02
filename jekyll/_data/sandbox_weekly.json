@@ -1,20 +1,24 @@
 {
-  "generated": "2027-01-02T04:40:28Z",
+  "generated": "2027-01-02T10:40:11Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 85,
-    "families": 54
+    "detonations": 90,
+    "families": 57
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 28,
-      "linux": 8,
-      "windows": 20,
+      "detonations": 33,
+      "linux": 9,
+      "windows": 24,
       "families": [
         {
           "name": "Amadey",
+          "count": 2
+        },
+        {
+          "name": "Amatera",
           "count": 2
         },
         {
@@ -27,6 +31,10 @@
         },
         {
           "name": "JackSkid",
+          "count": 2
+        },
+        {
+          "name": "Kuiper",
           "count": 2
         },
         {
@@ -64,17 +72,13 @@
         {
           "name": "Golroted",
           "count": 1
-        },
-        {
-          "name": "JuicyPotato",
-          "count": 1
-        },
-        {
-          "name": "Kuiper",
-          "count": 1
         }
       ],
       "techniques": [
+        {
+          "id": "T1055",
+          "count": 3
+        },
         {
           "id": "T1547.001",
           "count": 3
@@ -92,7 +96,15 @@
           "count": 1
         },
         {
-          "id": "T1055",
+          "id": "T1047",
+          "count": 1
+        },
+        {
+          "id": "T1059",
+          "count": 1
+        },
+        {
+          "id": "T1112",
           "count": 1
         },
         {
@@ -103,11 +115,15 @@
       "file_types": [
         {
           "type": "exe",
-          "count": 20
+          "count": 23
         },
         {
           "type": "elf",
-          "count": 7
+          "count": 8
+        },
+        {
+          "type": "js",
+          "count": 1
         },
         {
           "type": "sh",
