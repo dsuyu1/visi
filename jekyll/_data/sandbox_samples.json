@@ -1,7 +1,246 @@
 {
-  "generated": "2027-01-02T10:40:18Z",
+  "generated": "2027-01-02T16:40:28Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "ffade2cc292eb158365e347bb4a69a8fbd123e7478eb8e7d6ff4ceae57e83647",
+      "md5": "b7613a4fc1ee2428bea915e3f5ddaf28",
+      "sha1": "baa7f4b36502a3d88b583e906c077692ea5148c1",
+      "file_type": "elf",
+      "size": 440500,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2027-01-02",
+      "runs": 1,
+      "family": "Mirai",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "did_not_run",
+        "ran": false,
+        "why": "It crashed before it did anything we could see.",
+        "reasons": []
+      },
+      "malscore": null,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [],
+        "deleted": []
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/libexec/qemu-binfmt/m68k-binfmt-P <sample> <sample>"
+      ],
+      "totals": {
+        "processes": 1,
+        "written": 0,
+        "deleted": 0,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "ssdeep": "6144:gYZTh/k7/AsKkDCbCgPcwEimsx3qf8mYR6dZfOqK9k/Tv/p6yAdXBC:gW/kssKWkDDdaUJwo0hfAdU",
+        "type": "ELF 32-bit MSB shared object, Motorola m68k, 68020, version 1 (SYSV)",
+        "kind": "shared object or position-independent executable",
+        "entry": "0x723c",
+        "linking": "dynamic",
+        "arch": "m68k, 32-bit big-endian",
+        "tlsh": "T149942B8872A9FBCEE196FE398211780B4C2D4F36B843754561AEF97313772460EF9861",
+        "compiler": [
+          "GCC: (GNU) 11.2.1 20211120"
+        ],
+        "sections_total": 22,
+        "imports_total": 0,
+        "stripped": true,
+        "sections": [
+          {
+            "name": ".hash",
+            "size": 200,
+            "virtual_size": 200,
+            "entropy": 1.38,
+            "flags": "a"
+          },
+          {
+            "name": ".gnu.hash",
+            "size": 232,
+            "virtual_size": 232,
+            "entropy": 5.39,
+            "flags": "a"
+          },
+          {
+            "name": ".dynsym",
+            "size": 496,
+            "virtual_size": 496,
+            "entropy": 3.33,
+            "flags": "a"
+          },
+          {
+            "name": ".dynstr",
+            "size": 324,
+            "virtual_size": 324,
+            "entropy": 4.42,
+            "flags": "a"
+          },
+          {
+            "name": ".rela.dyn",
+            "size": 22308,
+            "virtual_size": 22308,
+            "entropy": 4.49,
+            "flags": "a"
+          },
+          {
+            "name": ".rela.plt",
+            "size": 36,
+            "virtual_size": 36,
+            "entropy": 2.21,
+            "flags": "a"
+          },
+          {
+            "name": ".plt",
+            "size": 80,
+            "virtual_size": 80,
+            "entropy": 3.82,
+            "flags": "ax"
+          },
+          {
+            "name": ".text",
+            "size": 253606,
+            "virtual_size": 253606,
+            "entropy": 6.51,
+            "flags": "ax"
+          },
+          {
+            "name": ".rodata",
+            "size": 149882,
+            "virtual_size": 149882,
+            "entropy": 6.35,
+            "flags": "a"
+          },
+          {
+            "name": ".eh_frame_hdr",
+            "size": 44,
+            "virtual_size": 44,
+            "entropy": 3.22,
+            "flags": "a"
+          },
+          {
+            "name": ".eh_frame",
+            "size": 160,
+            "virtual_size": 160,
+            "entropy": 4.27,
+            "flags": "a"
+          },
+          {
+            "name": ".tbss",
+            "size": 0,
+            "virtual_size": 524,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".init_array",
+            "size": 4,
+            "virtual_size": 4,
+            "entropy": 1.5,
+            "flags": "wa"
+          },
+          {
+            "name": ".fini_array",
+            "size": 4,
+            "virtual_size": 4,
+            "entropy": 1.5,
+            "flags": "wa"
+          },
+          {
+            "name": ".data.rel.ro",
+            "size": 3274,
+            "virtual_size": 3274,
+            "entropy": 4.8,
+            "flags": "wa"
+          },
+          {
+            "name": ".dynamic",
+            "size": 216,
+            "virtual_size": 216,
+            "entropy": 2.61,
+            "flags": "wa"
+          },
+          {
+            "name": ".got",
+            "size": 4728,
+            "virtual_size": 4728,
+            "entropy": 5.71,
+            "flags": "wa"
+          },
+          {
+            "name": ".data",
+            "size": 434,
+            "virtual_size": 434,
+            "entropy": 2.56,
+            "flags": "wa"
+          },
+          {
+            "name": ".bothash",
+            "size": 32,
+            "virtual_size": 32,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".bss",
+            "size": 0,
+            "virtual_size": 4661720,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".comment",
+            "size": 27,
+            "virtual_size": 27,
+            "entropy": 3.41,
+            "flags": ""
+          },
+          {
+            "name": ".shstrtab",
+            "size": 181,
+            "virtual_size": 181,
+            "entropy": 4.08,
+            "flags": ""
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/ffade2cc292eb158365e347bb4a69a8fbd123e7478eb8e7d6ff4ceae57e83647/"
+    },
     {
       "sha256": "955ebe71979ecc26013632d86142e52f527441569a8e328383a3f8378382c95c",
       "md5": "66768efacf8bfb1bcb168b577c93b1ce",
