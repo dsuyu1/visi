@@ -1,7 +1,191 @@
 {
-  "generated": "2027-01-01T16:40:09Z",
+  "generated": "2027-01-02T04:40:34Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "samples": [
+    {
+      "sha256": "4e153342189a55ffed34a91f2a3f4440af1acbf7dc58135a165a06b4e657556a",
+      "md5": "56cabcf95add39a6feb09391ccc40dcd",
+      "sha1": "84c8921f18a6d7861e842e4edb9c0c96142b5f75",
+      "file_type": "elf",
+      "size": 2314240,
+      "os": "linux",
+      "guest": "Debian Linux",
+      "engine": "VISI Linux sandbox",
+      "date": "2027-01-01",
+      "runs": 1,
+      "family": "Kuiper",
+      "verdict": "malicious",
+      "verdict_by": "MalwareBazaar",
+      "sandbox_verdict": "unknown",
+      "assessment": {
+        "result": "too_little",
+        "ran": true,
+        "why": "It ran, but showed too little to judge: harmless programs show these signs too.",
+        "reasons": [
+          "It deleted its own file"
+        ]
+      },
+      "malscore": null,
+      "attack": [],
+      "signatures": [],
+      "network": {
+        "ips": [],
+        "domains": [],
+        "urls": [],
+        "contacted": [],
+        "http": [],
+        "dns": [],
+        "indicators": []
+      },
+      "files": {
+        "dropped": [],
+        "written": [
+          "<sample>"
+        ],
+        "deleted": [
+          "<sample>"
+        ]
+      },
+      "registry_written": [],
+      "mutexes": [],
+      "processes": [
+        "/usr/libexec/qemu-binfmt/i386-binfmt-P <sample> <sample>",
+        "/bin/bash -c reboot"
+      ],
+      "totals": {
+        "processes": 2,
+        "written": 1,
+        "deleted": 1,
+        "registry_written": 0,
+        "mutexes": 0
+      },
+      "background": {
+        "written": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        },
+        "deleted": {
+          "count": 1,
+          "list": [
+            "/run/udev/queue"
+          ]
+        }
+      },
+      "cut": [],
+      "details": {
+        "ssdeep": "49152:mNGaixLBzuog6dUWed4u0HPH94C05PxgeZq1:mN1idhu6dUW",
+        "telfhash": "t12f526a7319ad68e877f04411865a7220cee6e03726e0397309f7a880f772d035b7adb9",
+        "type": "ELF 32-bit LSB executable, Intel 80386, version 1 (SYSV)",
+        "kind": "executable",
+        "entry": "0x80a85d0",
+        "linking": "static",
+        "arch": "x86, 32-bit little-endian",
+        "tlsh": "T19DB52A51FECB90B6E5031E3144ABA2AF5B356D094F31EB87EA107F1AED37691193620C",
+        "compiler": [
+          "Go 1.18.1"
+        ],
+        "sections_total": 13,
+        "imports_total": 0,
+        "stripped": true,
+        "sections": [
+          {
+            "name": ".text",
+            "size": 1214841,
+            "virtual_size": 1214841,
+            "entropy": 6.06,
+            "flags": "ax"
+          },
+          {
+            "name": ".rodata",
+            "size": 349774,
+            "virtual_size": 349774,
+            "entropy": 4.8,
+            "flags": "a"
+          },
+          {
+            "name": ".shstrtab",
+            "size": 165,
+            "virtual_size": 165,
+            "entropy": 4.27,
+            "flags": ""
+          },
+          {
+            "name": ".typelink",
+            "size": 2196,
+            "virtual_size": 2196,
+            "entropy": 4.17,
+            "flags": "a"
+          },
+          {
+            "name": ".itablink",
+            "size": 236,
+            "virtual_size": 236,
+            "entropy": 3.91,
+            "flags": "a"
+          },
+          {
+            "name": ".gosymtab",
+            "size": 0,
+            "virtual_size": 0,
+            "entropy": 0,
+            "flags": "a"
+          },
+          {
+            "name": ".gopclntab",
+            "size": 622740,
+            "virtual_size": 622740,
+            "entropy": 6.04,
+            "flags": "a"
+          },
+          {
+            "name": ".go.buildinfo",
+            "size": 288,
+            "virtual_size": 288,
+            "entropy": 5.7,
+            "flags": "wa"
+          },
+          {
+            "name": ".noptrdata",
+            "size": 92000,
+            "virtual_size": 92000,
+            "entropy": 5.99,
+            "flags": "wa"
+          },
+          {
+            "name": ".data",
+            "size": 18344,
+            "virtual_size": 18344,
+            "entropy": 3.29,
+            "flags": "wa"
+          },
+          {
+            "name": ".bss",
+            "size": 0,
+            "virtual_size": 82044,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".noptrbss",
+            "size": 0,
+            "virtual_size": 17752,
+            "entropy": 0,
+            "flags": "wa"
+          },
+          {
+            "name": ".note.go.buildid",
+            "size": 60,
+            "virtual_size": 60,
+            "entropy": 4.51,
+            "flags": "a"
+          }
+        ]
+      },
+      "rules": [],
+      "bazaar_url": "https://bazaar.abuse.ch/sample/4e153342189a55ffed34a91f2a3f4440af1acbf7dc58135a165a06b4e657556a/"
+    },
     {
       "sha256": "d2749901f30ab256a4120ad0613ac4b3c932b6ec38042ff45e5912f32283edfb",
       "md5": "9cbb3b6080a23f828621343a12354f6c",

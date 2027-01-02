@@ -1,16 +1,16 @@
 {
-  "generated": "2027-01-01T16:40:02Z",
+  "generated": "2027-01-02T04:40:28Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 84,
-    "families": 53
+    "detonations": 85,
+    "families": 54
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 27,
-      "linux": 7,
+      "detonations": 28,
+      "linux": 8,
       "windows": 20,
       "families": [
         {
@@ -70,7 +70,7 @@
           "count": 1
         },
         {
-          "name": "MeterpreterStager",
+          "name": "Kuiper",
           "count": 1
         }
       ],
@@ -107,7 +107,7 @@
         },
         {
           "type": "elf",
-          "count": 6
+          "count": 7
         },
         {
           "type": "sh",
