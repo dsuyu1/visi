@@ -1,16 +1,16 @@
 {
-  "generated": "2027-01-02T10:40:11Z",
+  "generated": "2027-01-02T16:40:21Z",
   "source": "Public MalwareBazaar samples detonated in VISI's sealed sandbox (no internet; every connection answered inside the lab).",
   "totals": {
-    "detonations": 90,
+    "detonations": 91,
     "families": 57
   },
   "weeks": [
     {
       "week": "2027-01-04",
       "from": "2026-12-29",
-      "detonations": 33,
-      "linux": 9,
+      "detonations": 34,
+      "linux": 10,
       "windows": 24,
       "families": [
         {
@@ -119,7 +119,7 @@
         },
         {
           "type": "elf",
-          "count": 8
+          "count": 9
         },
         {
           "type": "js",
